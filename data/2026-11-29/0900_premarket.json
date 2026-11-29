@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-29",
+  "slot": "0900",
+  "generated_at_beijing": "2026-11-29T09:00:00+08:00",
+  "report_type": "market_closed_sunday",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周日美股现货休市；上一现货时段为 2026-11-27 黑五半日市（美东 09:30–13:00）。",
+  "market_overview": {
+    "last_cash_session": "2026-11-27",
+    "sp500_close": 7297.49,
+    "sp500_change_pct_session": 1.6,
+    "nasdaq_close": 24129.5,
+    "nasdaq_change_pct_session": 2.31,
+    "nq_futures_close": 26765.0,
+    "es_futures_close": 7308.25,
+    "qqq_close": 650.99,
+    "soxx_close": 134.07,
+    "vix_close": 23.81,
+    "us10y_pct": 4.936,
+    "dxy_close": 104.01,
+    "wti_futures_usd": 83.08,
+    "tech_sentiment": "黑五半日反弹，半导体跑赢但 NVDA 仍显著低于 20 日均线；小账户仍以风控不达标为主因观望。"
+  },
+  "week_in_review": {
+    "period": "2026-11-23 至 2026-11-27（感恩节短周）",
+    "recommendation_slots": 10,
+    "all_recommendations": "观望或休市空仓",
+    "hypothetical_pnl_usd": 0,
+    "actual_trades": 0,
+    "cash_usd": 1000,
+    "pdt_day_trades_last_5_days": 0,
+    "highlights": [
+      "11/24 NVDA 在治理/CEO 传闻情绪下巨幅波动后日内大涨，随后数日回吐。",
+      "11/26 感恩节现货全日休市；11/27 黑五提前收盘，三大指数收涨，SOXX 相对强势。",
+      "全周无任何挂单满足：最大风险 ≤ $20 且盈亏比 ≥ 1.5:1。"
+    ],
+    "weekly_change_vs_2026_11_20_close_pct": {
+      "NVDA": 19.88,
+      "QQQ": 6.99,
+      "INTC": 11.93,
+      "SOXX": 8.65,
+      "AAPL": 4.04
+    }
+  },
+  "technique_research": [
+    {
+      "name": "低于 SMA20 不追（弱势反弹过滤）",
+      "source": "Quant Brief, 2026-11-28",
+      "principle": "价格仍显著低于 20 日均线时，半日市反弹不足以确认趋势反转。",
+      "applicable": "filter_only",
+      "notes": "NVDA 收盘 $150.49 对 $167.82 EMA20 仍低约 10%；休市不挂单，周一盘前有量再评估。"
+    },
+    {
+      "name": "Bearish Hanging Man（统计语境）",
+      "source": "optiontrading.app / NVDA Candlestick Scanner, 2026-11-27",
+      "principle": "黑五 K 线形似吊颈线，历史统计显示 5 日后上涨频率较高，但并非交易信号。",
+      "applicable": "no",
+      "notes": "未采用为做空依据；半日成交量低，形态可靠性下降。"
+    },
+    {
+      "name": "META 纺锤线/十字星（震荡）",
+      "source": "TickerLevels, 2026-11-27",
+      "principle": "放量缺口上开后收纺锤线，短期方向不明，需等全日市确认。",
+      "applicable": "no",
+      "notes": "周末不匹配；且小账户未对 META 形成合规 RR。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "休市；下周 CRM/SNOW/MRVL 等财报前 IV 风险升高，继续禁止买入期权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": null,
+      "support": [54.55, 52.04, 49.16],
+      "resistance": [58.38, 60.02, 68.77],
+      "notes": "上一现货日收 $57.40（高 $58.38，低 $54.55）；仍低于 EMA20 $62.23、EMA50 $77.13。无 11/29 公司新稿。3 股、1×ATR 止损至当日高盈亏比约 0.21，不满足 1.5。",
+      "technique_basis": "Quant Brief 2026-11-28 均线下方过滤 — 仅观察"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "notes": "休市。收 $150.49，低 $145.39；2 股 1×ATR($15.35) 止损风险约 $30.7> $20。关键位：145.39 / 150.49 / 169 附近 20 日线。",
+      "technique_basis": "optiontrading.app 吊颈线 — 未采用"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "notes": "收 $650.99；1 股 1×ATR 风险 $23.32> $20。707.23 仍未在收盘留住。"
+    }
+  ],
+  "final_recommendation": "休市空仓",
+  "final_recommendation_detail": "今日不可交易。维持空仓；不预挂周一委托。145.39 / 141.17 / 54.55 不是新买单。",
+  "next_week_focus": [
+    "2026-11-30（周一）09:45 美东芝加哥 PMI；22:30 北京冬令时开盘。",
+    "2026-12-01 10:00 美东 ISM 制造业 PMI、JOLTS；盘后 MRVL 等。",
+    "2026-12-02 盘后 CRM、SNOW；科技 SaaS/半导体财报波动。",
+    "2026-12-03 08:30 初请、10:00 ISM 服务业；2026-12-04 08:30 非农。",
+    "关注 NVDA 东南亚出口许可头条是否有公司稿更新。"
+  ],
+  "follow_up": [
+    "周一 09:00 再出《今晚操作早报》，用有量盘前价重估。",
+    "今晚 21:00 北京时间仍为周日休市，不要改成交易计划。",
+    "未找到可变成买卖价的高置信度技巧匹配；以常规风控框架执行。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；当前近 5 日成交型日内 0 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-11-29T01:14:00Z",
+  "status": "closed_no_trade",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
