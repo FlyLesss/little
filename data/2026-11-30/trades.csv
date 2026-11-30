@@ -1,0 +1,4 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-11-30,0900,INTC,观望,,,,,0,0,watch,低,芝加哥PMI;月末调仓;财报周,21:00盘前重估,0,0,,plan_only,强制行 RR~0.34 不达标,leehotpot@outlook.com,2026-11-30T01:12:00Z
+2026-11-30,0900,NVDA,观望,,,,,0,0,watch,低,芝加哥PMI;月末调仓,枢轴149.29观察,0,0,,plan_only,2股ATR风险>20,leehotpot@outlook.com,2026-11-30T01:12:00Z
+2026-11-30,0900,QQQ,观望,,,,,0,0,watch,低,芝加哥PMI,652-660阻力,0,0,,plan_only,1股ATR风险>20,leehotpot@outlook.com,2026-11-30T01:12:00Z
