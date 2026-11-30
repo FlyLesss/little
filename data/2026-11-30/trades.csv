@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-11-30,2100,INTC,观望,,,,,0,0,watch,低,"芝加哥PMI;月末调仓;MRVL/CRM财报周","收复152.05后再评估",0,0,,plan_only,"强制行：RR0.14 不合格",leehotpot@outlook.com,2026-11-30T13:12:00Z
+2026-11-30,2100,NVDA,观望,,,,,0,0,avoid,低,"芝加哥PMI;NVDA证词新闻","146.61不是新买单",0,0,0.33,plan_only,"1股至盘前高RR不足",leehotpot@outlook.com,2026-11-30T13:12:00Z
+2026-11-30,2100,QQQ,观望,,,,,0,0,avoid,低,"芝加哥PMI","ORB需开盘后有量",0,0,,plan_only,"1股ATR风险>20",leehotpot@outlook.com,2026-11-30T13:12:00Z
+2026-11-30,2100,ALL,空仓,,,,,0,0,flat,中,"芝加哥PMI","无RR>=1.5标的",0,0,,plan_only,"最终建议观望空仓",leehotpot@outlook.com,2026-11-30T13:12:00Z
