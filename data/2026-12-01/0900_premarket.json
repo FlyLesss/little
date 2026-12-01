@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-01",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-01T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open",
+  "market_overview": {
+    "sp500_close": 7344.73,
+    "sp500_change_pct": 0.65,
+    "nasdaq_close": 24479.21,
+    "nasdaq_change_pct": 1.45,
+    "nq_futures": 27092.5,
+    "es_futures": null,
+    "qqq_close": 657.97,
+    "soxx_close": 138.27,
+    "vix_close": 21.96,
+    "us10y_pct": 4.923,
+    "dxy": 104.398,
+    "tech_sentiment": "周一半导体与纳指反弹，NVDA 仍显著低于 20 日均线；ISM 与盘后 MRVL 为日内催化剂。"
+  },
+  "events_today": [
+    "美东 10:00 11 月 ISM 制造业 PMI（共识约 48.6，前值 48.7）",
+    "美东 20:00 鲍威尔讲话（日程项，以美联储官网为准）",
+    "盘后 MRVL 等财报；12/2 盘后 CRM、SNOW"
+  ],
+  "technique_research": [
+    {
+      "name": "宏观数据后等待 15–30 分钟",
+      "source": "Trader Dan / edgeful, 2025-11-10 语境",
+      "principle": "8:30–10:00 宏观公布前后不追第一根 K，等波动消化后再定方向。",
+      "applicable": "filter_only",
+      "notes": "今日 10:00 ISM；早盘不预挂买单。"
+    },
+    {
+      "name": "NVDA 枢轴 P149.29 门禁",
+      "source": "Lord of TA, 2026-11-27",
+      "principle": "半日/反弹周需先收复枢轴再谈反转。",
+      "applicable": "filter_only",
+      "notes": "周一收 152.37 已高于 149.29，但不等于可追涨。"
+    },
+    {
+      "name": "IV crush 过滤器",
+      "source": "Barchart / ApexVol, 2026-11-30",
+      "principle": "财报前 IV 偏高时禁止买入期权。",
+      "applicable": "options_ban",
+      "notes": "MRVL 今晚盘后；CRM/SNOW 明晚。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "财报周 IV 升高；仅买入 Call/Put 且权利金≤$20，今日 0 笔。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": null,
+      "support": [57.52, 54.55, 52.04],
+      "resistance": [59.57, 62.23, 68.77],
+      "notes": "周一收 $59.12（低 $57.52）；仍低于 EMA20 $62.23、EMA50 $76.36。3 股至周一高测算 RR≈0.12。无 12/1 公司新稿。",
+      "technique_basis": "Quant Brief 均线下方过滤 — 仅观察"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "周一收 $152.37（低 $147.33）；2 股 1×ATR 止损风险约 $25.8>$20。跌破 $147.33 不把买单下移。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "1 股 1×ATR 风险约 $21.25>$20；至周一高 RR 不足 1.5。"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "空仓。无标的同时满足最大风险 ≤$20 且盈亏比 ≥1.5:1。",
+  "follow_up": [
+    "21:00 用有量盘前价重估。",
+    "核对 ISM 实际值与 MRVL 公司稿。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；近 5 日成交型日内 0 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-01T01:08:00Z",
+  "status": "plan_only",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
