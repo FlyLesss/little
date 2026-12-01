@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-01",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-01T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open_tonight",
+  "market_status_note": "写稿约 UTC 2026-12-01T01:05，美东仍为周一晚间；周二 04:00 ET 盘前尚未开始，个股盘前价不可用。",
+  "market_overview": {
+    "sp500_close": 7344.73,
+    "sp500_change_pct_session": 0.65,
+    "nasdaq_close": 24479.21,
+    "nasdaq_change_pct_session": 1.45,
+    "ndx_close": 27065.43,
+    "nq_futures_close": 27092.5,
+    "nq_futures_vs_friday_pct": 1.22,
+    "es_futures_close": 7361.5,
+    "qqq_close": 657.97,
+    "soxx_close": 138.27,
+    "vix_close": 21.96,
+    "us10y_pct": 4.923,
+    "dxy_close": 104.398,
+    "wti_futures_usd": 82.56,
+    "tech_sentiment": "周一科技反弹（纳指+1.45%，NVDA/QQQ 走强），但 NVDA 仍显著低于 20 日均线；VIX 回落至 22 下方，美元偏强。"
+  },
+  "last_session_recap": {
+    "session_date": "2026-11-30",
+    "source": "Yahoo Finance 1 分钟 RTH 聚合",
+    "NVDA": { "open": 148.71, "high": 153.467, "low": 147.33, "close": 152.37, "after_hours": 152.0 },
+    "QQQ": { "open": 655.78, "high": 661.76, "low": 653.39, "close": 657.97 },
+    "INTC": { "open": 58.14, "high": 59.57, "low": 57.52, "close": 59.12 },
+    "SOXX": { "close": 138.27, "high": 139.985, "low": 135.9462 }
+  },
+  "events_today": [
+    "美东 09:45：标普全球 11 月制造业 PMI 终值（前值/预期约 51.9，Briefing.com）",
+    "美东 10:00：ISM 制造业 PMI 11 月（共识约 49.0，前值 48.7）",
+    "美东晚间：美联储主席鲍威尔讲话（经济政策小组；二手源 Investopedia 2025-12-01）",
+    "美东盘后：Marvell (MRVL) 财报；TipRanks/Barchart 隐含波动约 ±11.6%–11.8%",
+    "本周稍后：12/02 盘后 CRWD、MRVL 相关同业；12/03 盘后 CRM、SNOW（IV crush 风险）"
+  ],
+  "technique_research": [
+    {
+      "name": "枢轴位 P149.29 防守过滤",
+      "source": "Lord of TA, 2026-11-27",
+      "principle": "NVDA 枢轴 P≈149.29 为短线多空分界；收复并守住才考虑顺势日内多单。",
+      "applicable": "filter",
+      "notes": "周一收盘 152.37 已在枢轴上方，但小账户用 1×ATR 止损仍无法满足 RR≥1.5，不据此追价。"
+    },
+    {
+      "name": "ISM/PMI 催化剂后再交易",
+      "source": "ZeroSum Opengamma, 2025-12-01；PropTraderz 宏观等待框架",
+      "principle": "10:00 ISM 公布前后易假突破，先等数据与首 30 分钟量能确认再挂单。",
+      "applicable": "yes",
+      "notes": "适用于今晚 22:30 北京开盘后的执行节奏，不是开盘价追单。"
+    },
+    {
+      "name": "财报隐含波动 IV crush 过滤",
+      "source": "Barchart, 2025-12-01；volmodel.com MRVL/CRM",
+      "principle": "财报前 IV 抬升，买入期权面临波动塌陷；卖出策略对小账户禁止。",
+      "applicable": "filter_options",
+      "notes": "MRVL 盘后、CRM/SNOW 本周盘后——禁止买入 Call/Put；正股亦不在财报前追价。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "MRVL 今日盘后财报，IV 高位；账户规则单笔权利金≤$20 且每日最多 1 笔，仍选择 0 笔。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 59.08,
+      "support": [57.52, 54.55, 52.04],
+      "resistance": [59.57, 62.23, 68.77],
+      "notes": "周一收 $59.12（高 $59.57，低 $57.52）；EMA20 $62.23、EMA50 $77.06、RSI 39.82、ATR 5.42。新闻：郭明錤评苹果可能测试 Intel 18A 代工（TraderTV 2025-12-01 转述）；盘前价不可用。3 股、止损 $57.52、目标 $59.57 盈亏比约 0.12。",
+      "technique_basis": "TraderTV 2025-12-01 Apple 代工叙事 — 情绪利多但结构未突破均线，仅观察"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 152.0,
+      "support": [147.33, 145.39, 141.17],
+      "resistance": [153.47, 167.82],
+      "notes": "周一收 $152.37；EMA20 $167.82、RSI 38.12、ATR 12.9。2 股 1×ATR 止损风险约 $25.8。Google TPU 竞争报道压制情绪（Benzinga 2025-12-01）。",
+      "technique_basis": "Lord of TA 枢轴 149.29 已收复 — 过滤成立但未形成 RR≥1.5 可执行价差"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收 $657.97；1 股 1×ATR 风险 $21.25> $20。707.23 长期结构仍未在收盘留住。",
+      "technique_basis": "ZeroSum 2025-12-01 ISM 前等待框架 — 适用今晚节奏，非现价买单"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "空仓。不预挂限价单。跌破 NVDA 147.33 不把买单下移。",
+  "follow_up": [
+    "北京时间 21:00 用有量盘前价发布《开盘前最终建议》。",
+    "核对 ISM/标普 PMI 实际值与 MRVL 盘后公司稿。",
+    "未采用 Gap-and-Go、Kicker；Lab Note 2025-12-01 ES 通道回抽框架只作指数风险过滤。"
+  ],
+  "pdt_reminder": "账户 < $25,000：近 5 日成交型日内交易 0 次，本周仍须避免第 4 次日内交易。",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "cash_usd": 1000,
+  "pdt_day_trades_last_5_days": 0,
+  "status": "no_trade",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-01T01:08:00Z",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}

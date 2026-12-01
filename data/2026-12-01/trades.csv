@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-01,0900,MARKET,flat,,,,,0,0,watch_flat,中,ISM制造业PMI 10:00 ET;盘后MRVL财报;晚间鲍威尔讲话,21:00用盘前价重估,0,0,,no_trade,无标的同时满足风险≤20且RR≥1.5,leehotpot@outlook.com,2026-12-01T01:08:00Z
+2026-12-01,0900,INTC,观望,,,,,0,0,watch,中,英特尔/苹果代工叙事延续,Barchart: MRVL周二盘后IV高,0,0,,no_trade,强制行;周一收59.12仍低于EMA20 62.23,leehotpot@outlook.com,2026-12-01T01:08:00Z
+2026-12-01,0900,NVDA,观望,,,,,0,0,watch,中,芯片竞争与出口许可头条,枢轴149.29防守观察,0,0,,no_trade,2股1×ATR止损风险约25.8>20,leehotpot@outlook.com,2026-12-01T01:08:00Z
+2026-12-01,0900,QQQ,观望,,,,,0,0,watch,中,指数反弹但1股ATR风险>20,707.23未在收盘留住,0,0,,no_trade,1股ATR风险21.25,leehotpot@outlook.com,2026-12-01T01:08:00Z
