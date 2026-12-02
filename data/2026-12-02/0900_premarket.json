@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-02",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-02T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "final_recommendation": "watch_empty",
+  "predicted_profit_usd": 0,
+  "market_overview": {
+    "prior_session": "2026-12-01",
+    "nvda_close": 156.63,
+    "qqq_close": 670.01,
+    "intc_close": 62.51,
+    "soxx_close": 144.89,
+    "nasdaq_change_pct": 1.31,
+    "sp500_change_pct": 0.81,
+    "vix_close": 19.26,
+    "us10y_pct": 5.054,
+    "nq_futures_approx": 27517,
+    "ism_manufacturing_pmi_nov": 55.4
+  },
+  "events_today": [
+    "美东 08:15 ADP；08:30 初请",
+    "盘后 CRM/SNOW 财报",
+    "NVDA 周四参议院听证"
+  ],
+  "technique_research": [
+    {
+      "name": "NQ 转折位过滤",
+      "source": "Borearis, 2026-12-02",
+      "applicable": "filter_only"
+    },
+    {
+      "name": "ADP 前等待",
+      "source": "Raspberry/PropTraderz, 2026-12-02",
+      "applicable": "yes"
+    }
+  ],
+  "final_recommendation_detail": "观望空仓；最高常规测算 MSFT 盈亏比 0.57，无标的同时满足风险≤$20 且 RR≥1.5",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-02T01:08:00Z"
+}

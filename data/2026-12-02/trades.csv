@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-02,2100,MARKET,flat,,,,,0,0,watch_empty,中,ADP/初请/盘后CRM SNOW,开盘后ORB与NVDA听证,0,0,,no_trade,无任何标的RR≥1.5且通过宏观过滤,leehotpot@outlook.com,2026-12-02T13:12:00Z
+2026-12-02,2100,NVDA,watch,,,,,0,0,watch,低,国会/export叙事,152.18/155.07,0,0,0.62,no_trade,2股盘前高低测算RR不足,leehotpot@outlook.com,2026-12-02T13:12:00Z
+2026-12-02,2100,QQQ,watch,,,,,0,0,watch,低,ADP,NQ期货走弱,0,0,1.27,no_trade,RR<1.5,leehotpot@outlook.com,2026-12-02T13:12:00Z
+2026-12-02,2100,INTC,watch,,,,,0,0,watch,低,ADP前,62.50阻力,0,0,4.31,no_trade,纸面RR达标但宏观/无量不挂单,leehotpot@outlook.com,2026-12-02T13:12:00Z
