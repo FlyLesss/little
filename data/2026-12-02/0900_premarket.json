@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-02",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-02T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_overview": {
+    "nasdaq_close": 24800.05,
+    "nasdaq_change_pct": 1.31,
+    "sp500_close": 7404.2,
+    "sp500_change_pct": 0.81,
+    "nq_futures_last": 27517.25,
+    "nq_futures_change_pct_vs_prev_settle": 1.54,
+    "es_futures_last": 7411.0,
+    "es_futures_change_pct_vs_prev_settle": 0.82,
+    "qqq_close": 670.01,
+    "soxx_close": 144.89,
+    "vix_close": 19.26,
+    "vix_prev_close": 21.96,
+    "us10y_pct": 5.054,
+    "dxy_close": 104.735,
+    "wti_futures_usd": 86.16,
+    "tech_sentiment": "周一 AI/半导体普涨（AMD、SOXX 领跑），七巨头分化（MSFT/AAPL 偏弱）；纳指期货夜盘续涨但 QQQ 仍低于 20/50 日均线，小账户风控下继续观望。"
+  },
+  "events_today": [
+    "美东 08:15 ADP 11 月私人就业（共识约 80K，前值的二手来源约 86K）",
+    "美东 10:00 EIA 原油库存等",
+    "美东 10:00 10 月 JOLTS 职位空缺（日历项）",
+    "美东 22:45 标普全球 11 月制造业 PMI 终值（格隆汇盘前日历）",
+    "盘后：CRM、SNOW、FIVE、NTSK 财报",
+    "昨已公布：ISM 制造业 PMI 11 月 55.4（ISM/PRNewswire，2026-12-01 10:00 ET），连续第 11 个月扩张"
+  ],
+  "technique_research": [
+    {
+      "name": "纳指 30 分钟转折位 26852 门禁",
+      "source": "Borearis, 2026-12-02",
+      "principle": "期货守在 26852 上方才看向 27810 短线目标；跌破则退回 26421。",
+      "applicable": "filter_only",
+      "notes": "写稿时 NQ 约 27517 高于该位，但现货 QQQ 仍在 EMA20 下方，不据此追高个股。"
+    },
+    {
+      "name": "宏观数据公布前降仓/等待",
+      "source": "Raspberry Trades / PropTraderz, 2026-12-02",
+      "principle": "期货偏强但指数中期趋势仍混合；ADP 公布前避免追涨开盘缺口。",
+      "applicable": "yes",
+      "notes": "适用今日 ADP 08:15 ET 环境，早盘建议空仓至数据落地后再在 21:00 档重估。"
+    },
+    {
+      "name": "INTC 62.50 二十日线阻力",
+      "source": "JournalArta, 2026-12-02",
+      "principle": "收盘站稳 62.50 才可能把超卖反弹延伸到更长周期；低于均线簇仍属空头结构。",
+      "applicable": "filter_only",
+      "notes": "周一收 62.51 勉强测试阻力；盘后也未能站稳，强制 INTC 行仍观望。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "盘后 CRM/SNOW 财报前 IV 升高（OptionScout/ApexVol 类来源），仅买入 Call/Put 且权利金≤$20 的约束下继续禁止买期权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 61.85,
+      "support": [59.64, 57.52, 54.55],
+      "resistance": [62.5, 63.08, 68.77],
+      "notes": "周一 RTH 收 $62.51（高 $63.08，低 $59.64），盘后约 $61.85。仍低于 EMA20 $61.94、EMA50 $76.35。3 股、1×ATR 止损至当日高盈亏比约 0.12。无 12-02 公司新稿。",
+      "technique_basis": "JournalArta 2026-12-02 62.50 阻力过滤 — 仅观察"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 156.75,
+      "notes": "周一收 $156.63（高 $159.98，低 $155.57），盘后约 $156.75。EMA20 $166.37。1 股 1×ATR 止损至当日高 RR≈0.23；2 股风险>$20。治理调查头条持续，不追 AI 板块普涨。",
+      "technique_basis": "Borearis 2026-12-02 NQ 转折位 — 指数过滤，不挂单"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid",
+      "notes": "收 $670.01（高 $671.00）；1 股 1×ATR($22.20) 风险>$20，至当日高 RR≈0.04。"
+    },
+    {
+      "ticker": "MSFT",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": 0.57,
+      "confidence": "低",
+      "recommendation": "reject",
+      "notes": "常规测算最高：1 股止损 1×ATR 至周一高 RR≈0.57，仍<1.5；且弱于大盘，不采用。"
+    }
+  ],
+  "final_recommendation": "观望空仓",
+  "final_recommendation_detail": "无任何标的同时满足最大风险≤$20 且盈亏比≥1.5（卖出目标仅用周一已出现高点，不采用更远阻力凑比例）。预测盈利基准 $0。",
+  "follow_up": [
+    "北京时间 21:00 用有量盘前价出《开盘前最终建议》；美东 04:00 盘前开始前本次无盘前价。",
+    "ADP 08:15 ET 落地后关注纳指期货是否守住 Borearis 26,852 一带（对应现货情绪）。",
+    "盘后 CRM/SNOW 反应与 IV crush；继续禁止买入期权。",
+    "NVDA 关键位：155.57 / 156.63 / 159.98；INTC：59.64 / 62.50 / 63.08。跌破 155.57 不把买单下移。"
+  ],
+  "pdt_reminder": "账户<$25,000：5个交易日内最多3次日内交易；近5日成交型日内交易0次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-02T01:18:00Z",
+  "status": "no_trade",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}

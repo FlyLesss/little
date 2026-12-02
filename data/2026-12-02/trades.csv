@@ -1,0 +1,4 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-02,0900,MARKET,flat,,,,,0,0,watch_empty,高,ADP 08:15;CRM/SNOW盘后,21:00最终建议,0,0,,no_trade,无标的RR>=1.5且风险<=20,leehotpot@outlook.com,2026-12-02T01:18:00Z
+2026-12-02,0900,INTC,watch,,,,,0,0,watch,低,62.50阻力测试,支撑59.64阻力63.08,0,0,0.12,no_trade,盘后61.85低于收盘,leehotpot@outlook.com,2026-12-02T01:18:00Z
+2026-12-02,0900,NVDA,watch,,,,,0,0,watch,低,AI板块普涨,155.57/159.98,0,0,0.23,no_trade,低于EMA20,leehotpot@outlook.com,2026-12-02T01:18:00Z
