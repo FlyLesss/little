@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-03,2100,MARKET,flat,,,,,0,0,watch,低,初请0820ET;NVDA参议院听证1000ET;ISM服务业,核对数据与听证结论,0,0,,no_trade,空仓观望,leehotpot@outlook.com,2026-12-03T13:08:00Z
+2026-12-03,2100,INTC,watch,,,,,0,0,watch,低,Xeon延误报道;板块受NVDA拖累,59.09支撑61.91阻力,0,0,0.50,no_trade,强制分析行,leehotpot@outlook.com,2026-12-03T13:08:00Z
+2026-12-03,2100,NVDA,watch,,,,,0,0,watch,低,黄仁勋参议院听证,145.11/152.79关键位,0,0,0.48,no_trade,1股ATR止损RR不足,leehotpot@outlook.com,2026-12-03T13:08:00Z
+2026-12-03,2100,QQQ,watch,,,,,0,0,avoid,低,期货走弱,PCE后利率敏感,0,0,,no_trade,1股ATR风险>20,leehotpot@outlook.com,2026-12-03T13:08:00Z
