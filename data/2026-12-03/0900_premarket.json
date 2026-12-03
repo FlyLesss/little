@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-03",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-03T09:12:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "空仓；盘前尚未开始有量报价时基于周二收盘测算，无合规标的。",
+  "status": "plan_only_no_trade",
+  "predicted_profit": 0,
+  "notes": "与自动化记忆 2026-12-03 09:00 早报一致；21:00 档以盘前价重估见 2100_final.json。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-03T01:12:00Z"
+}
