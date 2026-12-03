@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-03,0900,INTC,watch,,,,,0,0,watch,低,初请+听证周,EMA20下方RR0.33,0,0,,no_trade,强制分析行,leehotpot@outlook.com,2026-12-03T01:12:30Z
+2026-12-03,0900,NVDA,watch,,,,,0,0,watch,低,NVDA政策风险,支撑149.22观察,0,0,0.14,no_trade,1股ATR RR不足,leehotpot@outlook.com,2026-12-03T01:12:30Z
+2026-12-03,0900,GOOGL,watch,,,,,0,0,watch,低,利率+板块轮动,全表最高RR0.65,0,0,0.65,no_trade,未达1.5,leehotpot@outlook.com,2026-12-03T01:12:30Z
+2026-12-03,0900,QQQ,watch,,,,,0,0,watch,低,初请08:30,1股ATR超20美元,0,0,,no_trade,风控硬约束,leehotpot@outlook.com,2026-12-03T01:12:30Z
