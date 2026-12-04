@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-04",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-04T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_overview": {
+    "last_cash_session": "2026-12-03",
+    "sp500_close": 7405.98,
+    "sp500_change_pct_session": 0.06,
+    "nasdaq_close": 24773.02,
+    "nasdaq_change_pct_session": 0.34,
+    "nq_futures_approx": 27665.0,
+    "es_futures_approx": 7407.0,
+    "qqq_close": 672.16,
+    "soxx_close": 147.3,
+    "vix_close": 18.46,
+    "us10y_pct": 5.076,
+    "dxy_close": 105.149,
+    "tech_sentiment": "周三现货小涨；期货夜盘偏强。周五盘前数据在 09:00 档尚未开始，维持空仓框架。"
+  },
+  "events_today": [
+    "美东 08:30 11 月非农就业（北京约 21:30，与冬令时开盘重叠）",
+    "美东 10:00 密歇根消费者信心初值",
+    "12/08-09 FOMC 会议前瞻；NVDA 参议院听证余波（媒体）"
+  ],
+  "technique_research": [
+    {
+      "name": "NFP 三阶段清单",
+      "source": "FXNX, 2026-12-01",
+      "principle": "数据公布前后设无交易窗口，15–30 分钟后再看结构/点差。",
+      "applicable": "filter_only"
+    },
+    {
+      "name": "NVDA 供给区过滤",
+      "source": "HSGFX, 2026-12-03",
+      "principle": "均线下方不将反弹当反转；供给区上方再谈做空结构。",
+      "applicable": "filter_only"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "非农窗口 IV 与跳空风险高；仅买入期权且权利金≤$20，今日不建议。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "recommendation": "watch",
+      "confidence": "低",
+      "notes": "周三收 $63.06（高 $63.92，低 $60.86）。09:00 无盘前成交；3 股至周三高测算盈亏比约 0.39，不满足 1.5。",
+      "premarket_price": null
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "recommendation": "avoid",
+      "confidence": "低",
+      "notes": "周三收 $150.47（低 $146.18）。2 股 1×ATR 风险超 $20；非农前不预挂。",
+      "premarket_price": null
+    }
+  ],
+  "final_recommendation": "观望空仓",
+  "final_recommendation_detail": "盘前尚未开始；21:00 用有量盘前价重估。146.18 / 152.33 / 63.92 不是新买单。",
+  "follow_up": [
+    "21:00 开盘前最终建议",
+    "核对非农实际值与开盘 30 分钟结构"
+  ],
+  "pdt_reminder": "账户 <$25,000：近 5 日成交型日内交易 0 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-04T01:08:00Z",
+  "status": "plan_only_no_trade",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
