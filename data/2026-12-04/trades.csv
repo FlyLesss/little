@@ -1,0 +1,7 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-04,0900,MARKET,flat,,,,,0,0,watch,高,非农08:30ET;密歇根10:00ET;12/8-9 FOMC,21:00盘前最终建议,0,0,,no_trade,无标的风险<=20且RR>=1.5;非农前不挂单,omitted-public-repo,2026-12-04T01:04:14Z
+2026-12-04,0900,NVDA,观望,,,,,0,0,watch,低,参议院听证已落地;周五就业数据,关键位146.18/152.33/162.62EMA20,0,0,,no_trade,2股1xATR风险>20;至昨日高RR不足,,
+2026-12-04,0900,INTC,观望,,,,,0,0,watch,中,无12/4公司新稿,支撑60.95阻力63.92,0,0,,no_trade,强制分析;3股至昨日高RR约0.39,,
+2026-12-04,0900,QQQ,观望,,,,,0,0,watch,低,与NQ期货,707.23远未收回,0,0,,no_trade,1股1xATR风险约21>20,,
+2026-12-04,0900,SOXX,观望,,,,,0,0,watch,低,半导体轮动,仅观察,0,0,,no_trade,2股ATR风险>15且RR不足,,
+2026-12-04,0900,META,观望,,,,,0,0,avoid,低,上周五K震荡,纸面RR不适用非农日,0,0,,no_trade,数学RR达标但预测盈利过小且非农窗口,,
