@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-04",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-04T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open_session_tonight",
+  "market_status_reason": "2026-12-04 北京 09:00 美股现货上一完整日为美东 2026-12-03；今晚为 2026-12-04（周五）交易时段，冬令时 22:30 北京开盘。写稿时周五 04:00 盘前尚未开始（Yahoo preMarket 暂无 12/4 有量分钟）。",
+  "overnight_recap": {
+    "session_date": "2026-12-03",
+    "headlines": [
+      "NVDA 周四收跌约 0.8%，区间 $146.18–$152.33；黄仁勋出席参议院银行委员会公开听证（美东 10:00），焦点为 AI 芯片出口与 Megaspeed 相关质询（媒体转述，非本邮件核实公司稿）。",
+      "QQQ 涨约 0.9% 至 $672.11；SOXX 涨约 4.3%；AMD 涨约 7.1% 逆势走强。",
+      "INTC 涨约 4.3% 收 $63.09，但仍低于 EMA50。",
+      "标普 +0.06%、纳指 +0.34%；纳指期货 NQ 夜盘约 +0.9%；VIX 18.46；10 年期 5.076%；美元指数 105.15 附近（52 周高位区域）。"
+    ],
+    "indices": {
+      "sp500": { "close": 7405.98, "chg_pct": 0.06 },
+      "nasdaq": { "close": 24773.02, "chg_pct": 0.34 }
+    }
+  },
+  "market_overview": {
+    "nq_futures_close": 27665.0,
+    "nq_futures_chg_pct_vs_prev": 0.91,
+    "es_futures_close": 7407.0,
+    "qqq_close": 672.11,
+    "qqq_chg_pct": 0.88,
+    "soxx_close": 147.28,
+    "soxx_chg_pct": 4.34,
+    "vix_close": 18.46,
+    "us10y_pct": 5.076,
+    "dxy_close": 105.149,
+    "wti_futures": 84.31,
+    "tech_sentiment": "科技股分化：半导体与 AMD 走强，NVDA 受监管听证与出口叙事压制；指数窄幅收涨但 NVDA 仍显著低于 20 日均线（约 $162.6），小账户以风控不达标为主因观望。"
+  },
+  "events_today": [
+    {
+      "time_et": "2026-12-04 08:30",
+      "event": "11 月非农就业、失业率、平均时薪",
+      "consensus": "非农约 +86K 至 +100K（来源口径不一），前值 +165K；失业率 4.1%；时薪环比约 +0.3%",
+      "impact": "high"
+    },
+    {
+      "time_et": "2026-12-04 10:00",
+      "event": "密歇根大学 12 月消费者信心指数（初值）",
+      "consensus": "约 53.1，前值 51.5",
+      "impact": "medium"
+    },
+    {
+      "time_et": "2026-12-08",
+      "event": "FOMC 会议（12/9 公布决议，市场已定价偏鹰）",
+      "impact": "high"
+    }
+  ],
+  "technique_research": [
+    {
+      "name": "NFP 三阶段清单（发布前 / 禁交易窗口 / 发布后 15–30 分钟结构）",
+      "source": "FXNX.com, 2026-12-01",
+      "principle": "非农前后点差扩大、首根 K 线不可追；先等 15–30 分钟结构再考虑回踩入场；否则空仓观望。",
+      "applicable": "filter_only",
+      "notes": "适用于今日 08:30 美东（北京 21:30）数据；早盘不预挂买单。"
+    },
+    {
+      "name": "结构化下行趋势中的反弹做空/逢高供给区（仅限过滤做多）",
+      "source": "HSGFX.com, 2026-12-03",
+      "principle": "NVDA 位于 H4 下行结构，$150.97–$155.23 为供给观察区；小账户只做多时不追反弹空单。",
+      "applicable": "partial",
+      "notes": "用于拒绝在 $152 附近盲目做多；未采用做空建议。"
+    },
+    {
+      "name": "财报/事件隐含波动与 IV crush（只禁买入期权）",
+      "source": "TheOptionPremium.com, 2025-12; CNBC CRM 期权示例 2026-12-01",
+      "principle": "事件日前 IV 偏高时买入期权易被 IV 崩塌侵蚀；仅卖权结构不在本账户规则内。",
+      "applicable": "filter_only",
+      "notes": "今日继续不买期权；非农 + FOMC 周不碰 QQQ/SOXX 期权。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "非农日与 FOMC 前波动定价偏高；账户规则禁止卖权，买入期权权利金上限 $20 且易被 IV crush，今日 0 笔。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 63.16,
+      "support": [60.95, 58.82, 57.52],
+      "resistance": [63.92, 68.77, 74.64],
+      "notes": "周四收 $63.09（+4.28%），高/低 $63.92/$60.95，盘后约 $63.16。仍低于 EMA50 $74.64。3 股、入场按 $63.09、止损 $60.95、目标仅用周四高 $63.92 → 风险 $6.42、盈利 $2.49、盈亏比约 0.39。无 12/4 公司新稿。",
+      "technique_basis": "依据：FXNX 非农后等待结构（2026-12-01）。原理：数据窗口波动大于可承受止损。适用：今日非农前不挂单。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": 0.43,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 150.66,
+      "support": [146.18, 145.39, 141.17],
+      "resistance": [152.33, 155.23, 162.62],
+      "notes": "周四收 $150.47，ATR14 约 $12.81。2 股、1×ATR 止损风险约 $25.6>$20；若用周四低 $146.18 止损至周四高 $152.33，盈亏比约 0.43。听证已在 12/3，周五重点转至非农。",
+      "technique_basis": "依据：HSGFX 结构化下行供给区（2026-12-03）。原理：均线空头下反弹空间有限。适用：拒绝在 $152 附近追多。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收 $672.11，1 股 1×ATR 止损风险约 $21> $20；至周四高盈亏比不足 1.5。"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "周四 +7.1%，1 股 ATR 约 $43.5，超过 $20 风险上限，仅观察。"
+    },
+    {
+      "ticker": "SOXX",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "2 股 1×ATR 风险超 $15 杠杆 ETF 阈值且 RR 不足。"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "空仓。预测盈利基准 $0。12/03 21:00 最终建议为空仓，无成交回报。今日为非农日：08:30 美东数据公布前不新开仓；全表无一同时满足最大风险 ≤ $20 且盈亏比 ≥ 1.5:1（止损先定、目标仅用 12/03 已出现高点）。21:00 北京时间再用周五盘前有量价格重估。",
+  "follow_up": [
+    "21:00 盘前最终建议：核对周五盘前 NVDA/QQQ/INTC、非农实际值与点差。",
+    "NVDA 观察 $146.18 / $152.33 / EMA20 $162.62；跌破 $146.18 不把买单下移。",
+    "QQQ 长期结构仍关注能否收盘留住 $707.23（尚未）。",
+    "INTC 观察能否站稳 $63.92 上方；仍低于 $74.64 EMA50。",
+    "未采用：Gap-and-Go、Kicker（无收盘确认）、HSGFX 做空框架（账户仅做多股票）。"
+  ],
+  "pdt_reminder": "现金账户 < $25,000：5 个交易日内最多 3 次日内交易；近 5 日成交型日内 0 次。",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "status": "watch_no_trade",
+  "email_sent_to": "omitted-public-repo",
+  "email_sent_at": "2026-12-04T01:04:14Z",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
