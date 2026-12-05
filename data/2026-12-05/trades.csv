@@ -1,0 +1,4 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-05,2100,INTC,观望,,,53.98,60.19,0,0,watch,低,周六休市,周一守57.68,0,0,0.37,no_trade,强制分析行；休市不挂单,omitted-public-repo,
+2026-12-05,2100,NVDA,观望,,,125.82,141.18,0,0,avoid,低,周六休市,136/140观察,0,0,0.18,no_trade,,omitted-public-repo,
+2026-12-05,2100,QQQ,观望,,,,,0,0,watch,低,周六休市,652支撑,0,0,0.54,no_trade,,omitted-public-repo,

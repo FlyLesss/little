@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-05",
+  "slot": "2100",
+  "report_type": "final_market_closed",
+  "generated_at_beijing": "2026-12-05T21:00:00+08:00",
+  "generated_at_utc": "2026-12-05T13:05:28Z",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_closed": true,
+  "closed_reason": "周六：NYSE/Nasdaq现货休市；非交易日，不提供买入/卖出价",
+  "last_trading_session": "2026-12-04",
+  "market_overview": {
+    "note": "报价仍为2026-12-04现金收盘；周六无新日线",
+    "nasdaq": 24186.78,
+    "sp500": 7297.07,
+    "nq_futures_close": 26937.75,
+    "nq_change_pct": -2.6,
+    "es_futures_close": 7305.0,
+    "qqq": 654.41,
+    "soxx": 137.6,
+    "vix": 21.67,
+    "us10y_pct": 5.022,
+    "dxy": 104.9,
+    "wti_usd": 83.15,
+    "tech_sentiment": "defensive_high_vol"
+  },
+  "events_today": [
+    "今日为周六，美股现货休市",
+    "无盘前/常规交易数据更新",
+    "下周二(12/09) FOMC + AVGO盘后财报；下周三(12/10) CPI"
+  ],
+  "technique_research": [
+    {
+      "name": "FOMC两日波动 / IV crush",
+      "source": "OptionReality 2026 FOMC QQQ Playbook; TradingRiot Event Volatility",
+      "principle": "事件前IV抬升、公布后被压缩；休市日不适用开仓",
+      "applicable": "no",
+      "notes": "仅用于下周不买事件前短周期期权"
+    },
+    {
+      "name": "NVDA $136/$140条件收复",
+      "source": "Yong-BlueMoon, TradingView 2026-12-05",
+      "principle": "四小时收在140上方可讨论修复；破136则延续弱势",
+      "applicable": "monday_only",
+      "notes": "周六无法验证收盘，不在周末预挂"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "休市；12/09 FOMC与AVGO财报前禁止买入高IV期权；不卖权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": 53.98,
+      "take_profit": 60.19,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": 0.37,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "周五收58.51（RTH低57.6832，高60.19）；EMA20 61.64，RSI 48.6，ATR 4.53。盘后参考57.05（量0不采用为成交价）。周五板块走弱+诉讼PR，无12/05公司新稿。",
+      "technique_basis": "Candor Wire PDM（2026-12-02）+ Bearish Kicker过滤（TickerLevels 2026-12-04）— 周末无K线确认，不采用为买卖依据",
+      "events_today": "休市",
+      "follow_up": "周一22:30北京开盘前再测算；关注57.68支撑",
+      "status": "no_trade"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": 125.82,
+      "take_profit": 141.18,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": 0.18,
+      "confidence": "低",
+      "recommendation": "avoid",
+      "notes": "周五收138.81，低136.51；2股1×ATR止损风险25.98>20。136.51/138.81/140为周一观察位，非新买单。",
+      "technique_basis": "Yong-BlueMoon 2026-12-05 — 适用性：仅周一常规时段",
+      "status": "no_trade"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": 0.54,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "周五收654.41；1股ATR风险21.24>20。",
+      "status": "no_trade"
+    }
+  ],
+  "final_recommendation": "休市，空仓观望",
+  "final_recommendation_detail": "周六21:00确认：无现货交易。不预挂周一委托。预测盈利基准0。",
+  "follow_up": [
+    "周日仍休市；周一09:00北京时间再出早报",
+    "核对NVDA能否收复140、QQQ能否稳住652",
+    "12/09 FOMC前不买QQQ/SOXX期权",
+    "今日未找到可变成周末委托的高置信度技巧匹配"
+  ],
+  "pdt_reminder": "近5日成交型日内交易0次；休市不计PDT。",
+  "predicted_profit_baseline_usd": 0,
+  "actual_profit_usd": 0,
+  "confidence_overall": "高（休市结论）",
+  "email_sent_to": "omitted-public-repo",
+  "email_sent_at": "2026-12-05T13:08:00Z",
+  "status": "market_closed",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
