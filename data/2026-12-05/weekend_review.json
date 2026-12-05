@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-05",
+  "slot": "0900",
+  "report_type": "weekend_review",
+  "generated_at_beijing": "2026-12-05T09:00:00+08:00",
+  "generated_at_utc": "2026-12-05T01:03:00Z",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_closed": true,
+  "closed_reason": "周六NYSE/Nasdaq现货休市",
+  "last_trading_session": "2026-12-04",
+  "week_recap": {
+    "period": "2026-12-01至2026-12-04",
+    "recommendations_count": 8,
+    "all_watch_or_flat": true,
+    "hypothetical_pnl_usd": 0,
+    "actual_trades": 0,
+    "cash_usd": 1000,
+    "week_change_pct": {
+      "NVDA": -11.26,
+      "QQQ": -2.33,
+      "INTC": -6.44,
+      "SOXX": -0.48
+    }
+  },
+  "market_overview_friday_close": {
+    "nasdaq": 24186.78,
+    "nasdaq_change_pct": -2.37,
+    "sp500": 7297.07,
+    "sp500_change_pct": -1.47,
+    "nq_futures": 26937.75,
+    "nq_futures_change_pct": -2.6,
+    "es_futures": 7305.0,
+    "es_futures_change_pct": -1.49,
+    "qqq": 654.41,
+    "qqq_change_pct": -2.64,
+    "soxx": 137.6,
+    "vix": 21.67,
+    "us10y_pct": 5.022,
+    "dxy": 104.9,
+    "wti_usd": 83.15,
+    "tech_sentiment": "risk_off_post_nfp_ai_fears"
+  },
+  "friday_session_highlights": [
+    "BLS USDL-26-1747：11月非农就业-6,000，失业率4.0%，平均时薪环比+0.2%",
+    "媒体：OpenAI年化收入约$50B、较内部目标低约20%（WSJ/CNBC 2026-12-04），AI/软件链承压",
+    "NVDA盘前约-4%延续弱势，周五收138.81（RTH低136.51）",
+    "INTC诉讼相关PR（2026-12-04），与板块同跌"
+  ],
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": 53.98,
+      "take_profit": 60.19,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": 0.37,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_ah_reference": {
+        "friday_close": 58.51,
+        "rth_low": 57.6832,
+        "rth_high": 60.19,
+        "ah_reference": 57.05
+      },
+      "support": [
+        57.68,
+        53.98
+      ],
+      "resistance": [
+        60.19,
+        62.54
+      ],
+      "notes": "周五跌7.22%；仍低于EMA20 61.64与EMA50 74.04。盘后参考57.05（Yahoo AH，量字段为0）。休市不设买卖价。",
+      "technique_basis": "Candor Wire 2026-12-02 PDM框架 — 非农后不过早追多；TickerLevels 2026-12-04 Bearish Kicker仅作过滤，周末无收盘确认，不挂单",
+      "events_today": "休市；无公司新稿复核",
+      "follow_up": "周一观察能否守住57.68；12/09 FOMC前板块波动",
+      "status": "no_trade_market_closed"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": 125.82,
+      "take_profit": 141.18,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": 0.18,
+      "confidence": "低",
+      "recommendation": "avoid",
+      "notes": "Yong-BlueMoon 2026-12-05：136支撑/140收复为观察，非周末挂单。52周低124.50附近为结构支撑。",
+      "technique_basis": "Yong-BlueMoon TradingView 2026-12-05 缺口下行 — 休市不匹配ORB/Gap策略",
+      "status": "no_trade_market_closed"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "ApexVol/TradingRiot 2026-12：12/09 AVGO财报与FOMC事件前IV偏高；仅买入Call/Put且权利金≤$20约束下周末不给出期权单。禁止卖权。"
+  },
+  "technique_research": [
+    {
+      "name": "IV crush / 事件波动",
+      "source": "TradingRiot 2026, ApexVol 2026-12-08",
+      "applicable": "filter_only",
+      "notes": "FOMC与AVGO财报周，只用来禁止买入期权"
+    },
+    {
+      "name": "Yong-BlueMoon 136/140门禁",
+      "source": "TradingView 2026-12-05",
+      "applicable": "monday_watch",
+      "notes": "周末不预挂多单"
+    }
+  ],
+  "next_week_calendar": [
+    "2026-12-08（一）美东盘前/盘中：常规交易；晚间事件密集周开启",
+    "2026-12-09（二）14:00 FOMC利率决议+14:30记者会；盘后AVGO财报",
+    "2026-12-10（三）08:30 10月CPI — CPI公布前不买期权",
+    "2026-12-11（四）常规数据/财报后续"
+  ],
+  "next_week_focus": [
+    "NVDA 136.51/138.81/140",
+    "QQQ 652/670",
+    "INTC 57.68/60.19",
+    "AVGO财报+FOMC连锁波动"
+  ],
+  "final_recommendation": "周末观望，空仓",
+  "final_recommendation_detail": "现货休市。上周8档建议均为观望/空仓，假设盈亏0。下周冬令时现金开盘北京时间22:30。",
+  "pdt_reminder": "账户<$25,000时5个交易日内最多3次日内交易；休市日不计次。",
+  "email_sent_to": "omitted-public-repo",
+  "email_sent_at": "2026-12-05T01:08:00Z",
+  "status": "market_closed_weekend_review",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
