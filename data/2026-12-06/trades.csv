@@ -3,3 +3,7 @@ date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,p
 2026-12-06,0900,INTC,观望,,,,,0,0,watch,低,"周日休市","周一盘前有量再评;板块NVDA新闻",0,,,closed,"强制行;周五收58.47;RR不足",leehotpot@outlook.com,2026-12-06T01:10:00Z
 2026-12-06,0900,NVDA,观望,,,,,0,0,watch,低,"周日休市","观察141.18/136.51支撑",0,,,closed,"盘后133.63无量快照",leehotpot@outlook.com,2026-12-06T01:10:00Z
 2026-12-06,0900,QQQ,观望,,,,,0,0,watch,低,"周日休市","659.77均线门禁",0,,,closed,"1股ATR风险>20",leehotpot@outlook.com,2026-12-06T01:10:00Z
+2026-12-06,2100,MARKET,休市,,,,,0,0,closed_no_trade,高,"周日现货休市;无盘前更新","周一09:00早报;12/09 FOMC+AVGO;12/10 CPI",0,,,closed,"不设买卖价",leehotpot@outlook.com,2026-12-06T13:08:30Z
+2026-12-06,2100,INTC,观望,,,,,0,0,watch,低,"周日休市","周一盘前有量再评",0,,0.37,closed,"强制行;RR不足",leehotpot@outlook.com,2026-12-06T13:08:30Z
+2026-12-06,2100,NVDA,观望,,,,,0,0,avoid,低,"周日休市","141.18/136.51观察",0,,0.18,closed,"2股ATR风险>20",leehotpot@outlook.com,2026-12-06T13:08:30Z
+2026-12-06,2100,QQQ,观望,,,,,0,0,watch,低,"周日休市","EMA20门禁",0,,0.45,closed,"1股ATR>20",leehotpot@outlook.com,2026-12-06T13:08:30Z
