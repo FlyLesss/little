@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-06",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-06T09:00:00+08:00",
+  "report_type": "market_closed_sunday",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周日美股现货休市；上一完整现货日为 2026-12-04（周五）。周六 12/05 已执行周末复盘（见仓库或当封邮件中的上周回顾）。",
+  "recommendation": "休市观望",
+  "confidence": "高",
+  "predicted_profit": 0,
+  "actual_profit": null,
+  "status": "closed_no_trade",
+  "events_today": [
+    "美股现货全日休市",
+    "媒体转述：纳斯达克拟自美东周日 21:00 起延长部分美股隔夜交易时段（23 小时框架，以交易所官方为准；小账户仍以常规 RTH 风控为主）",
+    "NVDA 10-Q 延迟披露与董事会调查（Reuters/CNBC/TrendSpider，2026-12-05 前后）持续为下周情绪变量"
+  ],
+  "follow_up": [
+    "周一 09:00 北京再出《今晚操作早报》；周一现金开盘 22:30 北京（冬令时）",
+    "美东 12/09（周三）FOMC 决议 + 经济预测（SEP）+ 记者会；同日盘后 AVGO 财报 — 财报前一日起不买期权",
+    "美东 12/10（周四）08:30 11 月 CPI",
+    "NVDA：周五收 $138.63，盘后无量打印 $133.63 仅快照；观察 $141.18 收复与 $136.51–$134.82 支撑（BMXHunteria TradingView 2026-12-06，仅框架）",
+    "QQQ：周五收 $654.55，盘后参考 $647.61（量 0）；TradeSentinelNotes 2026-12-05 称需收盘重新站上约 $659.77（20 日均线）再谈纳指敞口",
+    "INTC：仍低于 EMA20；NVDA 治理/File 10-Q 新闻为板块风险，不预挂周一买单"
+  ],
+  "market_overview": {
+    "last_cash_session": "2026-12-04",
+    "sp500_close": 7297.07,
+    "sp500_change_pct_session": -1.47,
+    "nasdaq_close": 24186.78,
+    "nasdaq_change_pct_session": -2.37,
+    "nq_futures_close": 26937.75,
+    "nq_futures_change_pct_vs_prior": -2.64,
+    "es_futures_close": 7305.0,
+    "qqq_close": 654.55,
+    "soxx_close": 137.58,
+    "vix_close": 21.67,
+    "us10y_pct": 5.022,
+    "dxy_close": 104.945,
+    "wti_futures_usd": 83.15,
+    "tech_sentiment": "周五半导体与 AI 硬件重挫（NVDA -7.8% 量级），VIX 跳升；盘后 NVDA 治理/10-Q 延迟消息增加周一跳空不确定性。小账户继续以 RR≥1.5 且风险≤$20 为硬门槛，周日不设买卖价。"
+  },
+  "week_in_review": {
+    "period": "2026-12-01 至 2026-12-04（4 个现货日）",
+    "recommendation_slots": 8,
+    "all_recommendations": "观望或休市空仓",
+    "hypothetical_pnl_usd": 0,
+    "actual_trades": 0,
+    "cash_usd": 1000,
+    "pdt_day_trades_last_5_days": 0,
+    "highlights": [
+      "12/02 ISM 制造业 PMI 55.4 公布；12/04 非农意外转负（BLS -6k，失业率 4.0%）与 NVDA 参议院听证/10-Q 延迟叠加，周五风险资产抛售。",
+      "全周 8 档自动化建议均为空仓观望，无挂单满足：最大风险 ≤ $20 且盈亏比 ≥ 1.5:1。",
+      "周五常规交易后 NVDA/QQQ/INTC 盘后 19:59 美东 1 分钟成交量为 0，盘后价不作买入价。"
+    ],
+    "weekly_change_mon_close_to_fri_close_pct": {
+      "NVDA": -11.26,
+      "QQQ": -2.33,
+      "INTC": -6.44,
+      "SOXX": -5.01,
+      "AAPL": -1.51
+    }
+  },
+  "technique_research": [
+    {
+      "name": "4H 跌破支撑 + 失败反抽做空框架",
+      "source": "BMXHunteria, TradingView, 2026-12-06",
+      "principle": "需 4H 收盘跌破 $134.82 后再看失败反抽，才考虑偏空；反弹需 4H 收盘站上 $141.18。",
+      "applicable": "filter_only",
+      "notes": "小账户日内不做 4H 波段空；且周五已收于 $138.63，未确认 4H 下破。周日不挂单。"
+    },
+    {
+      "name": "QQQ 20 日均线门禁 / 半导体回避",
+      "source": "TradeSentinelNotes, TradingView, 2026-12-05",
+      "principle": "周五分配日跌回 20 日均线下方；半导体领跌时减少 SOXX/NVDA 多头暴露，软件相对强仅为观察。",
+      "applicable": "filter_only",
+      "notes": "QQQ EMA20 Yahoo 约 $664.07，收盘 $654.55 仍下方；与账户「先风控后进场」一致，继续观望。"
+    },
+    {
+      "name": "财报/FOMC 前 IV crush 过滤",
+      "source": "ApexVol / volmodel.com AVGO, 2026-12-04",
+      "principle": "AVGO 12/09 盘后隐含波动偏高，历史财报后 IV 中位数约 -35%，买入期权面临 IV 崩塌。",
+      "applicable": "options_ban",
+      "notes": "12/08 起对 AVGO 及 FOMC/CPI 窗口禁止本账户买入 Call/Put；不卖出期权。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "休市；下周 FOMC（12/09）+ AVGO 财报 + CPI（12/10），IV 环境不利买入期权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 57.05,
+      "support": [57.68, 55.83, 53.21],
+      "resistance": [60.19, 62.5, 68.77],
+      "notes": "周五 RTH 收 $58.47（高 $60.19，低 $57.68）；盘后无量 $57.05。EMA20 $61.64，EMA50 $74.01，RSI 47.0，ATR 4.53。3 股、1×ATR 止损至周五高 RR≈0.38。",
+      "technique_basis": "TradeSentinelNotes 2026-12-05 半导体弱势过滤 — 仅观察，不挂单"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 133.63,
+      "support": [136.51, 134.82, 124.51],
+      "resistance": [141.18, 146.09, 150.49],
+      "notes": "周五 RTH 收 $138.63（高 $141.18，低 $136.51）；盘后无量 $133.63。EMA20 $160.36，RSI 33.5，ATR 12.99。1 股至周五高 RR≈0.20；2 股 ATR 风险>$20。",
+      "technique_basis": "BMXHunteria 2026-12-06 141.18/134.82 框架 — 周日不匹配，不追跳空"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 647.61,
+      "support": [652.06, 636.72, 607.76],
+      "resistance": [659.77, 663.9, 670.0],
+      "notes": "周五 RTH 收 $654.55；1 股 1×ATR 风险 $21.24 > $20。需有量收复 EMA20 再评估。",
+      "technique_basis": "TradeSentinelNotes 2026-12-05 — 低于 20 日均线不新增纳指多仓"
+    }
+  ],
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-06T01:10:00Z",
+  "notes": "周日休市说明；不设买卖价，不预挂周一委托。盘后价为 Yahoo 19:59 美东、成交量 0 的打印，不当成交价。"
+}
