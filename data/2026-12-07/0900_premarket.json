@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-07",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-07T09:08:00+08:00",
+  "report_type": "premarket_morning",
+  "backfill_note": "早晨档期邮件已发送；JSON 于 21:00 运行补写入库，与记忆一致。",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "final_recommendation": "观望",
+  "predicted_profit_baseline_usd": 0,
+  "market_overview": {
+    "last_cash_session": "2026-12-04",
+    "nasdaq_close": 24186.78,
+    "sp500_close": 7297.07,
+    "nq_futures_overnight": 26914,
+    "vix_close": 21.67,
+    "us10y_pct": 5.022,
+    "dxy": 104.96
+  },
+  "final_recommendation_summary": "周日夜间/周一盘前未开始时观望空仓；21:00 用盘前价重估。"
+}
