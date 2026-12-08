@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-08",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-08T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open_tuesday",
+  "market_status_reason": "美东 2026-12-08（周二）为正常交易日；冬令时北京时间约 22:30 开盘。本报告生成时（北京 09:00）美东仍为 12/7 晚间，个股盘前报价尚未集中更新，以下现货价以 12/7 收盘与盘后延伸为准，期货取自隔夜电子盘。",
+  "market_overview": {
+    "sp500_close": 7222.54,
+    "sp500_change_pct_session": -1.02,
+    "nasdaq_close": 23826.04,
+    "nasdaq_change_pct_session": -1.49,
+    "nq_futures_reference": 26498.25,
+    "nq_futures_change_pct_overnight_note": "Investing.com 美东 12/8 02:38 报纳指100期货约 -0.03%；韩站延迟报价 12/8 09:40 ET 曾见 +0.11%，方向分歧，以今晚盘前实价为准",
+    "es_futures_reference": 7222.0,
+    "qqq_close": 644.16,
+    "qqq_after_hours": 643.56,
+    "soxx_close": 131.86,
+    "sox_index_close": 8991.85,
+    "vix_close": 23.26,
+    "us10y_pct": 5.004,
+    "dxy_note": "本批次未抓取美元指数收盘独立来源，宏观偏紧叙事来自美债收益率站稳 5% 与加息预期",
+    "tech_sentiment": "半导体与 AI 链续跌；NVDA 10-Q 延迟与内控缺陷、对华芯片出口审查、Anthropic 回调 AI 开支预期；TSLA 跌逾 10%；部分_MAG7 逆势收涨（META +4%、MSFT +1.9%）但纳指仍收低"
+  },
+  "overnight_recap": [
+    "美东 12/7 周一：标普收 7,222.54（-1.02%），纳指收 23,826.04（-1.49%），系 11/25 以来最低收盘之一（TheStreet，2026-12-07）。",
+    "NVDA 收 $130.87（-5.72%），延报 10-Q 并披露财务报告内控重大缺陷；盘后继续深挖 DOJ/出口合规与国会听证议题（Motley Fool / Investing.com，2026-12-07）。",
+    "费城半导体指数 SOX 收 8,992（-3.96%）；SOXX 收 $131.86（-4.17%）。",
+    "TSLA 收 $368.12（-10.36%），拖累风险偏好；VIX 收 23.26（+7.34%）。"
+  ],
+  "events_today": {
+    "earnings_bmo": ["SAIL 约 07:00 ET", "SUNB 约 07:00 ET", "OLLI 约 07:00 ET", "CNM 约 07:31 ET", "AZO 约 06:55 ET"],
+    "earnings_amc": ["SNPS 约 16:05 ET（芯片设计，电话会 17:00 ET）", "BRZE", "LULU", "CASY", "NAVN"],
+    "macro": [
+      "12/8–12/9 FOMC 会议（利率决议 12/9 14:00 ET，凯文·沃什记者会 14:30 ET；市场预期加息 25bp）",
+      "12/10 08:30 ET 11 月 CPI（在联储决议之后公布，属本周第二宏观催化剂）",
+      "12/10 08:30 ET 初请失业金"
+    ],
+    "sector_news": [
+      "AI 开支与加密量子安全担忧延续；半导体板块对 NVDA 治理与出口新闻敏感",
+      "INTC：多家律所推进证券集体诉讼（涉 2026-07-23 至 10-29 披露），叠加 PC 去库存与 AI 预期降温（Investing.com，2026-12-07）"
+    ]
+  },
+  "technique_research": [
+    {
+      "name": "跌破关键支撑后「收复确认」框架",
+      "source": "FXBrokerTrust，2026-12-08",
+      "principle": "指数跌破 100 小时均线与前低后，卖方占优；买方需先收复首要摆动低点/均线，再谈顺势做多。",
+      "applicable": "yes_filter",
+      "notes": "适用于 QQQ/NQ：昨夜收在弱区，今早不追低开反弹，仅观察收复 644.66（QQQ 昨高）或纳指期货对应位的量价确认。"
+    },
+    {
+      "name": "超卖区「趋势未扭转」下的 pivots 交易",
+      "source": "Investing.com NVDA 技术位，2026-12-07",
+      "principle": "RSI 近超卖但 ADX 强空，反弹看 R1/pivot ~$132–141，跌破 $124.50（52 周低）则进入无结构区。",
+      "applicable": "conditional",
+      "notes": "仅用于 NVDA 条件单：站回 pivot 上方才考虑轻仓反弹；未收复则不做多。"
+    },
+    {
+      "name": "FOMC+CPI 双事件「粘性 Vega / IV Crush」",
+      "source": "Hollowpoint Trading，2026-12-06",
+      "principle": "联储决议与次日 CPI 连续释放，前周 IV 偏高；裸买期权即使方向对也可能被波动率坍塌侵蚀。",
+      "applicable": "options_block",
+      "notes": "本账户禁止卖期权；本周不建议买入 QQQ/SOXX 单腿期权。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "FOMC（12/9）与 CPI（12/10）双催化剂叠加 VIX>23；且 AVGO 等财报临近 IV 抬升。遵守小账户规则：不买入期权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 55.81,
+      "regular_close": 55.64,
+      "support": [54.36, 52.04, 49.16],
+      "resistance": [56.2, 58.38, 60.02],
+      "notes": "昨收 $55.64（低 $54.36，高 $56.20）；盘后约 $55.81。当日新闻：证券诉讼进展 + 板块 AI 情绪走弱 + PC 疲弱叙事（Investing.com 2026-12-07）。17 股止损至 $54.36 风险约 $19.4，理论盈亏比可达 1.5+，但诉讼与板块 beta 高，早报阶段不给主动多单。",
+      "technique_basis": "FXBrokerTrust 2026-12-08 收复确认 — 未满足；诉讼利空下不逆板块抄底"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "条件做多（仅反弹确认）",
+      "entry_price": 128.0,
+      "exit_price": 134.75,
+      "stop_loss": 123.5,
+      "take_profit": 134.75,
+      "shares": 2,
+      "position_size": 256.0,
+      "predicted_profit": 13.5,
+      "risk_usd": 9.0,
+      "risk_reward": 1.5,
+      "confidence": "中低",
+      "recommendation": "conditional",
+      "premarket_price": null,
+      "after_hours_price": 130.2,
+      "regular_close": 130.87,
+      "support": [124.5, 126.54, 127.0],
+      "resistance": [132.33, 132.46, 136.5],
+      "notes": "条件：常规交易时段放量站回 pivot ~$132.33 且回踩不破 $130 后，限价 $128 买入 2 股（若已高开则取消）。止损 $123.50（52 周低下方缓冲）。ATR(14)≈$11.6（Finabase 2026-12-07），不宜用 1×ATR 止损。",
+      "technique_basis": "Investing.com 2026-12-07 pivot/52周低框架 + FXBrokerTrust 收复确认；未确认前观望"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "条件做多",
+      "entry_price": 422.0,
+      "exit_price": 434.0,
+      "stop_loss": 414.0,
+      "take_profit": 434.0,
+      "shares": 1,
+      "position_size": 422.0,
+      "predicted_profit": 12.0,
+      "risk_usd": 8.0,
+      "risk_reward": 1.5,
+      "confidence": "低",
+      "recommendation": "conditional",
+      "premarket_price": null,
+      "after_hours_price": 428.01,
+      "regular_close": 428.69,
+      "support": [417.72, 422.0, 425.36],
+      "resistance": [431.97, 435.0, 440.0],
+      "notes": "仅 1 股可行。条件：SOXX 不低于昨低 $129.72 且 AMD 回踩 $422–424 区企稳。昨低 $417.72 为硬风控参考。",
+      "technique_basis": "板块联动 + 昨低支撑；无独立高置信 K 线信号，未采用 Kicker"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 643.56,
+      "regular_close": 644.16,
+      "support": [641.28, 638.0],
+      "resistance": [648.66, 652.06],
+      "notes": "1 股若以昨低 $641.28 止损、入场贴近收盘，风险可控但上行空间有限且 FOMC 前波动大；作为指数观察标的，今晚 21:00 再定。",
+      "technique_basis": "FXBrokerTrust 纳指100需先收复均线/摆动区 — 昨收仍偏弱"
+    }
+  ],
+  "final_recommendation": "观望为主（空仓）",
+  "final_recommendation_detail": "北京 09:00 尚无可靠周二盘前集中报价；在 FOMC（明晚）与 CPI（周四）双事件周，默认不预判开盘即交易。表格中 NVDA/AMD 条件方案仅在触发「结构收复/回踩企稳」且止损距×股数≤$20 时今晚 21:00 可升级为最终建议；否则全天空仓。",
+  "follow_up": [
+    "今晚 21:00 开盘前最终建议：用实时盘前价重算股数与止损，确认 NVDA pivot $132.33 与 QQQ $648.66 是否收复。",
+    "12/9 14:00 ET FOMC 决议与点阵图；避免在决议前 30 分钟开新日内仓。",
+    "12/9 盘后 AVGO 财报、12/8 盘后 SNPS — 半导体波动或传染 NVDA/SOXX。",
+    "检索未采用：12/3 Prebell「gap fade vs 持稳」形态与今日环境不完全匹配（非财报跳空日主线）；今日以常规风控+收复确认为主。"
+  ],
+  "pdt_reminder": "现金账户 <$25,000：5 个交易日内最多 3 次日内交易；近 5 日假设仍为 0 次（无实盘成交记录），今日若交易请计入次数。",
+  "predicted_profit": 0,
+  "actual_profit": null,
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": null,
+  "status": "plan_watch",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}

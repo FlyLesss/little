@@ -1,0 +1,6 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-08,0900,INTC,观望,,,,,0,0,watch,低,FOMC周+诉讼头条,21:00用盘前价重估,0,,,no_trade,强制分析行;昨收55.64 AH55.81,leehotpot@outlook.com,
+2026-12-08,0900,NVDA,条件做多,128.0,134.75,123.5,134.75,2,256.0,conditional,中低,NVDA治理/出口新闻,站回132.33 pivot后生效,13.5,,1.5,plan_only,未确认则空仓,leehotpot@outlook.com,
+2026-12-08,0900,AMD,条件做多,422.0,434.0,414.0,434.0,1,422.0,conditional,低,半导体板块beta,SOXX守129.72,12.0,,1.5,plan_only,,leehotpot@outlook.com,
+2026-12-08,0900,QQQ,观望,,,,,0,0,watch,低,FOMC 12/9,21:00最终建议,0,,,no_trade,,leehotpot@outlook.com,
+2026-12-08,0900,PORTFOLIO,flat,,,,,0,0,watch_cash,中,FOMC+CPI周,默认空仓,0,,,plan_watch,早报不主动挂单,leehotpot@outlook.com,
