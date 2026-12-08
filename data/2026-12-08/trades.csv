@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-08,2100,MARKET,flat,,,,,0,0,watch_cash,中高,FOMC前周+芯片反弹,12/09 FOMC AVGO,0,0,,no_trade,无合规RR挂单,omitted-public-repo,2026-12-08T13:10:00Z
+2026-12-08,2100,INTC,watch,,,,,0,0,watch,低,Erratum+HBM新闻,57.46阻力,0,0,,no_trade,RR0.34,omitted-public-repo,2026-12-08T13:10:00Z
+2026-12-08,2100,NVDA,watch,,,,,0,0,avoid,低,10-Q/听证,138.48阻力,0,0,,no_trade,ATR止损RR不足,omitted-public-repo,2026-12-08T13:10:00Z
+2026-12-08,2100,QQQ,watch,,,,,0,0,avoid,低,盘前反弹,明日FOMC,0,0,,no_trade,1股ATR>20,omitted-public-repo,2026-12-08T13:10:00Z
