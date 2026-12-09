@@ -1,0 +1,7 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-09,0900,MARKET,flat,,,,,0,0,watch_flat,低,FOMC+NVDA10-Q+盘后AVGO/ADBE,21:00复核,0,0,,no_trade,早报观望,leehotpot@outlook.com,2026-12-09T01:10:00Z
+2026-12-09,0900,INTC,watch,,,,,0,0,watch,低,半导体情绪偏弱,支撑54.08,0,0,,no_trade,EMA20下RR不达标,leehotpot@outlook.com,2026-12-09T01:10:00Z
+2026-12-09,2100,MARKET,flat,,,,,0,0,watch_flat,中,FOMC 14:00ET;NVDA 10-Q;AVGO/ADBE AMC,14:30后评估,0,0,,no_trade,开盘前最终观望空仓,leehotpot@outlook.com,2026-12-09T13:05:00Z
+2026-12-09,2100,INTC,watch,,,,,0,0,watch,低,FOMC盘前,54.08/56.38,0,0,,no_trade,强制分析:盘前54.66,leehotpot@outlook.com,2026-12-09T13:05:00Z
+2026-12-09,2100,NVDA,watch,,,,,0,0,avoid,低,10-Q截止,125支撑,0,0,,no_trade,治理风险二元事件,leehotpot@outlook.com,2026-12-09T13:05:00Z
+2026-12-09,2100,QQQ,watch,,,,,0,0,watch,低,FOMC,642-652结构,0,0,,no_trade,1股FOMC日RR不足,leehotpot@outlook.com,2026-12-09T13:05:00Z

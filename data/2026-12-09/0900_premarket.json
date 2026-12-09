@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-09",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-09T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_overview": {
+    "last_cash_session": "2026-12-08",
+    "sp500_close": 7257.08,
+    "sp500_change_pct_session": 0.48,
+    "nasdaq_composite_close": 24026.11,
+    "nasdaq_change_pct_session": 0.84,
+    "nq_futures_reference": 26628,
+    "qqq_close": 649.73,
+    "soxx_close": 130.95,
+    "vix_close": 21.83,
+    "us10y_pct": 5.004,
+    "dxy_close": 104.74,
+    "tech_sentiment": "周二指数反弹但半导体偏弱、量能偏低；盘前期货转弱，FOMC 与 AI 治理风险压制风险偏好。"
+  },
+  "events_today": [
+    "FOMC 利率决议 14:00 ET，预期加息 25bp；主席 Warsh 14:30 记者会（关注点阵图与 2027 路径）",
+    "NVDA 延迟 10-Q 提交截止日（SEC 5 日延展）",
+    "盘后财报：AVGO、ADBE 等",
+    "周四美东：11 月 CPI（北京 12/10 晚间数据窗口）"
+  ],
+  "technique_research": [
+    {
+      "name": "FOMC 前不追第一跳 / 等 14:30 后表态 K 线",
+      "source": "Ganjing World 视频笔记 2026-12-08",
+      "principle": "重大宏观公布前小时级别修复不足以抵消二元波动，宜等联储声明与记者会后再定方向。",
+      "applicable": "yes_filter",
+      "notes": "适用于 QQQ/NVDA 等；今日不建议开盘即挂单。"
+    },
+    {
+      "name": "纳指 26800-26900 阻力过滤",
+      "source": "FOREX.com Jerry Chen 2026-12-08",
+      "principle": "期货未有效突破阻力区则反弹动能不足，偏防守。",
+      "applicable": "yes_filter",
+      "notes": "NQ 盘前约 26585，仍低于阻力带。"
+    },
+    {
+      "name": "IV crush 财报/FOMC 二元事件",
+      "source": "Hollow Point Trading 2026-12-08",
+      "principle": "事件后隐含波动率塌陷，买入期权即使方向对也可能亏损。",
+      "applicable": "options_ban",
+      "notes": "禁 AVGO/ADBE/QQQ 买入期权；仅 stock 框架。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "盘后 AVGO/ADBE 财报 IV 偏高；同日 FOMC，单笔权利金≤$20 规则下风险收益不对称。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 54.72,
+      "support": [54.08, 52.85, 51.63],
+      "resistance": [56.38, 57.75, 60.52],
+      "notes": "收 55.35，低于 EMA20 60.52；1×ATR(4.44) 纪律止损下难同时满足 RR≥1.5 与风险≤$20。",
+      "technique_basis": "FOREX.com 2026-12-08 事件前防守 — 仅观察，非触发了才评估做多。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "notes": "10-Q 截止日与治理调查头条；收 129.86，ATR14≈13，1 股 1×ATR 止损风险约 $13 但二元缺口风险高。",
+      "technique_basis": "TradingView inkicho_exness 2026-12-09 125 支撑语境 — 未采用追 bounce。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "本金仅 $1000，1 股 FOMC 日结构止损过宽则 RR 不足，过窄易被扫。",
+      "technique_basis": "Ganjing 2026-12-08 等 FOMC 后表态 — 过滤开盘抄底。"
+    }
+  ],
+  "final_recommendation": "观望",
+  "predicted_profit_usd": 0,
+  "pdt_day_trades_last_5_days": 0,
+  "follow_up": [
+    "21:00 开盘前复核盘前价与 FOMC 指引",
+    "NVDA 是否在截止日前提交 10-Q",
+    "盘后 AVGO/ADBE 指引与跳空"
+  ],
+  "risk_disclaimer": "研究参考，不构成投资建议，不承诺收益，可能亏损。"
+}
