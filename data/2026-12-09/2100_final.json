@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-09",
+  "slot": "2100",
+  "generated_at_beijing": "2026-12-09T21:00:00+08:00",
+  "report_type": "final_pre_open",
+  "us_market_open_beijing": "22:30（美东冬令时 09:30 ET）",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "pdt_day_trades_last_5_days": 0,
+  "pdt_note": "近 5 个交易日成交型日内交易 0 次；仍有 3 次 PDT 额度，但今日不建议为达标而强行交易。",
+  "market_overview": {
+    "data_timestamp_et": "2026-12-09 08:03",
+    "nq_futures": 26585.0,
+    "nq_futures_session_low": 26385.75,
+    "es_futures": 7241.25,
+    "qqq_premarket": 646.01,
+    "qqq_prior_close": 649.73,
+    "soxx_prior_close": 130.95,
+    "vix": 22.18,
+    "us10y_pct": 5.004,
+    "dxy": 104.68,
+    "tech_sentiment": "盘前纳指100期货/QQQ 回落，半导体链偏弱；AI 龙头治理与 10-Q 期限、联储决议同日叠加，波动二元事件密集。"
+  },
+  "events_today": [
+    "FOMC 决议 14:00 ET（市场定价加息 25bp），14:30 ET 主席 Warsh 记者会",
+    "NVDA 10-Q 延迟申报截止日（Reuters/SEC 延展规则，传输截止约 17:30 ET）",
+    "盘后：AVGO、ADBE 财报（Option 市场隐含波动较大，Flashalpha 显示 AVGO 隐含波动约 ±12.5%）",
+    "次日关注：12/10 美国 CPI、NVDA CEO 众议院闭门听证（媒体报道 12/10）",
+    "盘前异动：LULU 指引下调跌约 8%+（非核心科技，但反映消费情绪）"
+  ],
+  "technique_research": [
+    {
+      "name": "FOMC 后 14:30 再定方向 / 不开第一跳",
+      "source": "Ganjing World 2026-12-08",
+      "principle": "决议本身已定价，资产重定价取决于声明与点阵图相对预期的偏差；开盘至 14:00 易出现假突破。",
+      "applicable": "yes",
+      "match": "QQQ 盘前重回 646 一带、低于 EMA20 661，符合「等表态 K 线」而非盘初追涨。"
+    },
+    {
+      "name": "纳指 26800-26900 阻力 / 失守下探 25938-26160",
+      "source": "FOREX.com Jerry Chen 2026-12-08",
+      "principle": "期货阻力区不过则反弹质量存疑，叠加息预期压制成长股估值。",
+      "applicable": "yes_filter",
+      "match": "NQ 盘前约 26585，仍显著低于阻力带，不支持激进做多 ETF。"
+    },
+    {
+      "name": "IV crush 二元事件期权算术",
+      "source": "Hollow Point Trading 2026-12-08; CNBC Adobe options 2026-12-08",
+      "principle": "FOMC + 财报后 IV 塌陷，裸买入看涨/看跌即便方向正确仍可能亏损。",
+      "applicable": "options_ban",
+      "match": "ADBE 30 日 IV 处年内高位约 97% 分位；AVGO 事件 IV 溢价高。遵守账户规则：不买期权。"
+    },
+    {
+      "name": "NVDA 125-126 支撑测试（治理/申报期限）",
+      "source": "TradingView inkicho_exness 2026-12-09; TradingKey 2026-12-09",
+      "principle": "价格跌破 18 个月低点 125 可能打开 113/105 测量跌幅，但申报按时或 relief bounce 亦可反转。",
+      "applicable": "no_trade",
+      "match": "盘前反弹至 132 一带，非高置信度 Kicker；二元头条主导，不适合小账户无止损扩宽博弈。"
+    }
+  ],
+  "technical_snapshot": {
+    "INTC": {
+      "prior_close": 55.35,
+      "premarket": 54.66,
+      "day_range_prior": [54.08, 56.38],
+      "ema20": 60.52,
+      "ema50": 72.66,
+      "atr14": 4.44,
+      "rsi14": 50.23,
+      "macd": -4.714,
+      "support": [54.08, 53.85, 52.85, 51.63],
+      "resistance": [55.0, 56.38, 57.75, 60.52]
+    },
+    "NVDA": {
+      "prior_close": 129.86,
+      "premarket": 132.17,
+      "premarket_range": [127.67, 132.3],
+      "ema20": 154.91,
+      "atr14": 13.02,
+      "rsi14": 39.35,
+      "support": [125.87, 124.47, 122.15],
+      "resistance": [133.34, 137.55, 150.25]
+    },
+    "QQQ": {
+      "prior_close": 649.73,
+      "premarket": 646.01,
+      "ema20": 660.99,
+      "atr14": 20.18,
+      "rsi14": 48.13,
+      "support": [642.38, 639.0, 630.0],
+      "resistance": [649.73, 652.18, 661.0]
+    }
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "status": "no_trade",
+      "reason": "盘前 54.66（约 -1.25%），仍低于 EMA20 60.52。假设回踩后做多入场 55.20、结构止损 54.08、17 股风险约 $19.0，目标 57.75 盈亏比约 1.9，但尚未收复 55/56.38 阻力且 FOMC 在盘中，触发置信度不足。",
+      "technique_basis": "FOREX.com 2026-12-08 事件前防守 + Finabase 2026-12-09 支撑 54.08 测试 — 仅观察，不预挂。",
+      "events_today": "无 INTC 公司级新财报；板块受半导体盘前走弱与利率预期拖累。",
+      "follow_up": "收复 56.38 且放量再评估；失守 54.08 看 52.85。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid",
+      "status": "no_trade",
+      "reason": "10-Q 截止与治理调查；盘前弹跳非放量突破。1 股 1×ATR 止损风险约 $13 看似合规，但缺口风险与融券不便使小账户不宜方向赌注。",
+      "technique_basis": "TradingKey 2026-12-09 125.87 支撑情境 — 未采用盘前反弹追多。",
+      "events_today": "10-Q 申报期限；盘后关注是否披露进一步内控细节。",
+      "follow_up": "日线收于 125 下与否；14:00 后与大盘共振。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "status": "no_trade",
+      "reason": "$1000 本金仅 1 股；FOMC 日 1×ATR 止损($20)即超单笔风险上限，结构止损 642 下 1 股风险$4 但目标需$652+ 且易被震荡扫损。",
+      "technique_basis": "Ganjing 2026-12-08 等 14:30 后表态 — 过滤开盘单。",
+      "events_today": "FOMC 全天主导波动。",
+      "follow_up": "14:30 后若放量站上 652 再议；跌破 642 偏空但小账户不做空。"
+    },
+    {
+      "ticker": "AVGO",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "earnings_watch",
+      "status": "no_trade",
+      "reason": "盘后财报，盘前 $312；事件前买入正股/期权均不合规（期权 IV crush）。",
+      "technique_basis": "Flashalpha 2026-12-09 隐含波动 ±12.5% — 仅盘后跟踪。",
+      "events_today": "AMC 财报",
+      "follow_up": "指引与 AI 收入占比；跳空后再算 RR。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "FOMC + AVGO/ADBE 财报前 IV 过高；规则禁止卖出期权，买入面临 IV crush，单笔权利金≤$20 亦不足以覆盖对冲。"
+  },
+  "final_recommendation": "观望",
+  "final_action": "空仓 — 不下单；若已持仓建议降至事件前可承受风险",
+  "predicted_profit_usd": 0,
+  "confidence": "中对纪律 / 低对交易机会",
+  "follow_up": [
+    "14:00-15:00 ET FOMC 声明与点阵图相对市场预期的偏差",
+    "NVDA 10-Q 是否在截止前提交",
+    "22:30 开盘后首 30 分钟量能与 QQQ 是否站稳 646/649",
+    "盘后 AVGO、ADBE 指引与次日 CPI"
+  ],
+  "risk_disclaimer": "本邮件为研究参考，不构成投资建议，不承诺收益，可能亏损全部本金。目标盈利 $30 仅为筛选阈值，非保证。"
+}
