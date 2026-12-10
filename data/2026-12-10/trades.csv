@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-10,0900,MARKET,flat,,,,,0,0,watch_cpi,高,"CPI 21:30北京;初请;NVDA 10-Q",2100 final refresh,0,0,,no_entry_pre_cpi,CPI与开盘重叠,leehotpot@outlook.com,2026-12-10T01:04:00Z
+2026-12-10,0900,INTC,long_plan,57.2,61.0,55.5,61.0,3,171.6,watch_cpi_first,中低,HBM认证+Barclays CFO,放量突破57.6再评估,11.4,0,2.24,planned_not_live,不预挂单,leehotpot@outlook.com,2026-12-10T01:04:00Z
+2026-12-10,0900,NVDA,long_plan,134.0,141.0,129.5,141.0,2,268.0,watch,低,10-Q截止,CPI后区间,14.0,0,1.56,planned_not_live,低置信度,leehotpot@outlook.com,2026-12-10T01:04:00Z
+2026-12-10,0900,QQQ,flat,,,,,0,0,avoid_pre_cpi,低,CPI,指数等开盘区间,0,0,,no_trade,RR不足,leehotpot@outlook.com,2026-12-10T01:04:00Z
