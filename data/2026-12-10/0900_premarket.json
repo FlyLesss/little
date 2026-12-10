@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-10",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-10T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_overview": {
+    "nq_futures": 26507.25,
+    "nq_futures_change_pct": -1.4,
+    "es_futures": 7200.75,
+    "es_futures_change_pct": -0.87,
+    "qqq_prev_close": 653.69,
+    "qqq_premarket_ref": 648.21,
+    "soxx_prev_close": 135.55,
+    "soxx_premarket_ref": 133.89,
+    "vix_ref": 21.76,
+    "us10y_pct": 4.944,
+    "dxy_ref": 104.91,
+    "wti_futures_usd": 81.71,
+    "tech_sentiment": "CPI+初请前风险偏好回落；纳指期货弱于个股分化（NVDA/AVGO 盘前偏强，INTC/AMD/MU 承压，Neocloud 链疲软）。"
+  },
+  "events_today": [
+    "08:30 ET 11月美国CPI + 每周初请失业人数",
+    "午后 30年期美债拍卖",
+    "NVDA CEO 众议院情报委员会听证（Reuters 2026-12-10）",
+    "Neocloud/Nscale 融资与基建暂停头条扰动 AI 基建情绪",
+    "盘后 COST（Costco）财报"
+  ],
+  "technique_research": [
+    {
+      "name": "CPI 日等待开盘区间（9:45 ET）",
+      "source": "Hollow Point Trading, 2026-12-10",
+      "principle": "CPI 8:30 释放后至 9:30 开盘存在跳空与 IV 重定价；前15分钟价差宽，应等15分钟开盘区间形成再挂单。",
+      "applicable": "yes",
+      "notes": "适用于今日全市场；21:00 最终档同样不建议在 CPI 前预挂方向单。"
+    },
+    {
+      "name": "ES/NQ 震荡区不追方向",
+      "source": "InvestingLive / Itai Levitan, 2026-12-10",
+      "principle": "夜盘大跌后进入窄幅盘整；7,195–7,241 来回穿越时做空/做多均易被洗。",
+      "applicable": "filter_only",
+      "notes": "用于过滤 QQQ/纳指期货冲动单，不等同于逆势信号。"
+    },
+    {
+      "name": "看涨吞没需量价确认",
+      "source": "76hw.com 日内K线形态实务, 2025-12",
+      "principle": "反弹需成交量高于近期均量；无量突破视为诱多。",
+      "applicable": "no",
+      "notes": "盘前无量，未采用为 NVDA/QQQ 追多依据。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "CPI 日 front-week IV 偏高且 8:30 后 IV crush 风险大；账户规则仅买入期权且单笔≤$20，今日禁止。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": 56.12,
+      "after_hours_price": null,
+      "support": [54.62, 54.08, 52.04],
+      "resistance": [57.61, 58.38, 60.19],
+      "notes": "昨收 $57.55；盘前约 $56.12（Yahoo fullday，约 -2.5%）。Reuters 盘前半导体偏弱，INTC 与 MU/AMD 一同走弱。3股、止损$54.50、目标$58.85 纸面RR≈1.56，但 CPI 前入场不符合事件日框架，不挂单。",
+      "technique_basis": "Hollow Point CPI 9:45 等待 — 事件前仅观察；76hw 无量突破不追多"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": 132.59,
+      "notes": "昨收 $132.82（高134.39/低128.76）；盘前约 $132.59。10-Q 已提交（Reuters），盘前小涨但纳指期货仍弱。2股止损128.76 风险约$7.7、RR可达1.5，但 CPI 30分钟内公布，拒绝预挂。",
+      "technique_basis": "InvestingLive 震荡过滤 + Hollow Point CPI 等待"
+    },
+    {
+      "ticker": "AVGO",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中",
+      "recommendation": "watch",
+      "premarket_price": 323.5,
+      "notes": "财报后盘前约 +2.3% 至 $323.50（Yahoo）。1股止损贴近昨收则 RR<1.5；且高价股对小账户目标$30需过大波动。",
+      "technique_basis": "财报跳空 — 仅观察强势股相对大盘；不追高"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_until_cpi",
+      "premarket_price": 648.21,
+      "notes": "昨收653.69；盘前648.21。1股止损641.40风险$7.1纸面RR≈1.5边界，CPI日指数优先观望。",
+      "technique_basis": "Hollow Point CPI 0DTE/指数 — 禁盲持方向曝险过8:30"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "今日核心事件为 08:30 ET CPI。在数据与开盘区间确认前维持空仓，不预挂限价单。",
+  "follow_up": [
+    "CPI 公布后观察 QQQ 能否守住 ~641（昨低）及 ES ~7202 框架。",
+    "若 9:45 ET 后形成清晰突破+放量，再在 21:00 以外人工复核是否满足 RR。",
+    "盘后 COST 财报；关注 Neocloud 融资链是否拖累半导体。",
+    "未采用 Gap-and-Go：CPI 前缺口质量无法验证。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；近 5 日成交型日内记 0 次。",
+  "status": "no_trade_watch",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}

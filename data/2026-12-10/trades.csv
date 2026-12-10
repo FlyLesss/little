@@ -1,0 +1,7 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-10,0900,MARKET,flat,,,,,0,0,no_trade_pre_cpi,低,CPI+初请+FOMC余波,21:00最终档复核,0,,,no_trade,CPI前不预挂方向单,,2026-12-10T01:08:00Z
+2026-12-10,0900,INTC,watch,,,,,0,0,watch,低,CPI,支撑54.62,0,,,no_trade,强制行观望,,
+2026-12-10,2100,MARKET,flat,,,,,0,0,no_trade,低,CPI 21:30北京,CPI后9:45ET再评估,0,,,no_trade,空仓观望,leehotpot@outlook.com,2026-12-10T13:08:00Z
+2026-12-10,2100,INTC,watch,,,,,0,0,flat,低,半导体盘前弱,54.62关键,0,,,no_trade,强制行CPI前不建仓,leehotpot@outlook.com,2026-12-10T13:08:00Z
+2026-12-10,2100,NVDA,watch,,,,,0,0,flat,低,10-Q/听证,128.76昨低,0,,,no_trade,头条不等于交易信号,leehotpot@outlook.com,2026-12-10T13:08:00Z
+2026-12-10,2100,QQQ,watch,,,,,0,0,flat,低,CPI日,641.4支撑,0,,,no_trade,指数CPI日风控优先,leehotpot@outlook.com,2026-12-10T13:08:00Z
