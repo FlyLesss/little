@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-10",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-10T09:02:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open_tonight",
+  "market_session_us": "2026-12-10",
+  "beijing_open_time": "22:30",
+  "market_overview": {
+    "nq_futures": 26909.0,
+    "nq_futures_change_pct": 0.7,
+    "es_futures": 7271.0,
+    "es_futures_change_pct": 0.1,
+    "rty_futures": 2736.8,
+    "spx_prior_close": 7258.07,
+    "spx_prior_change_pct": 0.01,
+    "ndx_prior_close": 24063.38,
+    "ndx_prior_change_pct": 0.16,
+    "qqq_prior_close": 653.69,
+    "qqq_after_hours": 653.5,
+    "soxx_prior_close": 135.55,
+    "soxx_change_pct": 3.51,
+    "vix": 20.73,
+    "us10y_pct": 4.94,
+    "dxy": 104.68,
+    "tech_sentiment": "12/9 FOMC 加息 25bp 后 V 型收复；存储链（MU）与半导体 ETF 领涨，大型科技股分化（MSFT/TSLA 大跌、NVDA 反弹）。指数仍处 50 日均线下方 downtrend；盘前期货小幅走高但 CPI 变量悬顶。"
+  },
+  "last_session_recap": {
+    "date_us": "2026-12-09",
+    "highlights": [
+      "美联储全票加息 25bp 至 4.00%–4.25%；点阵图上调 2027 年利率路径，盘中道指曾跌约 600 点后尾盘收复。",
+      "MU +11.1%（CHIPS Act 回购限制到期）；SOXX +3.5%；INTC +3.97%；NVDA +2.28% 终结五连跌。",
+      "MSFT 跌近 4%、TSLA 跌超 4%；AVGO 盘后受益于 AI 芯片营收叙事（+1.39% 收，盘后约 +3%）。",
+      "成交量低迷（SPY 周二约较周五缩 40%），市场在重大事件前观望。"
+    ]
+  },
+  "events_today": {
+    "macro": [
+      "08:30 ET 美国 11 月 CPI（共识同比 3.7%、环比 -0.1%；核心同比 2.9%、环比 0.2%）— 北京时间今晚 21:30，与冬令时开盘重叠",
+      "08:30 ET 初请失业金（共识 192K）",
+      "众院情报委员会：黄仁勋闭门听证会（无公开文稿）"
+    ],
+    "earnings": [
+      "盘前 CIEN（光通信，与 AI 数据中心相关）",
+      "盘后 COST（零售，非纯科技但影响消费情绪）"
+    ],
+    "tech_catalysts": [
+      "NVDA：监管要求延迟的 10-Q 应于美东 12/10 06:30 前提交（格隆汇/市场关注）",
+      "AVGO 12/9 盘后财报已定价；日内以指引消化为主",
+      "INTC：三大 HBM 厂商认证 + Core Ultra Series 4 预热（12/8–12/10 媒体）"
+    ]
+  },
+  "technique_research": [
+    {
+      "name": "宏观/CPI 后早盘区间突破（Opening Range Breakout）",
+      "source": "FXBrokerTrust，2026-10-09",
+      "principle": "在 08:30 CPI 与 09:30 正式开盘后的 30–60 分钟划定区间，放量突破区间边界顺势轻仓；止损设在区间中点。",
+      "applicable": "yes_pending_cpi",
+      "notes": "适用于今晚 CPI 与开盘同刻释放波动后的有量确认；09:00 北京时间尚无法执行，仅作预案。"
+    },
+    {
+      "name": "SPX 1 小时三底（颈线 7271.3）",
+      "source": "Borearis，2026-12-10 03:06 UTC+8",
+      "principle": "三次在 7205 附近止跌并站上颈线，目标 7339.5，失效 7199.7。",
+      "applicable": "filter_only",
+      "notes": "指数偏多结构但样本仅 2 例；与标普 downtrend 并存，不作单独做多依据，仅作 ES/NQ 关键位参考。"
+    },
+    {
+      "name": "财报/事件 IV Crush 与预期波动区间",
+      "source": "Hollow Point Trading，2026-12-09；InsiderFinance straddle，2026-12-09",
+      "principle": "事件前 IV 极高，方向正确仍可能因 Vega 坍塌亏损；应先算 implied move，再决定是否买入期权。",
+      "applicable": "options_block",
+      "notes": "AVGO/CPI 叠加环境禁止买入期权；仅 stock/ETF 框架。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "CPI 与近期 AVGO/ADBE 类事件 IV 环境偏高；规则禁止财报前一日买入期权，且单笔权利金≤$20 无法满足指数合约成本。今日最多 0 笔期权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望（预案：轻仓多头）",
+      "entry_price": 57.2,
+      "exit_price": 61.0,
+      "stop_loss": 55.5,
+      "take_profit": 61.0,
+      "shares": 3,
+      "position_size": 171.6,
+      "predicted_profit": 11.4,
+      "risk_usd": 5.1,
+      "risk_reward": 2.24,
+      "confidence": "中低",
+      "recommendation": "watch_cpi_first",
+      "premarket_price": null,
+      "after_hours_price": 57.35,
+      "prior_close": 57.55,
+      "support": [54.62, 55.5, 52.0],
+      "resistance": [57.61, 60.0, 62.0],
+      "notes": "12/9 收 57.55（低 54.62）；盘后 57.35。HBM 三家认证 + Ultra 预热；Barclays 12/9 CFO 指 CPU 需求强但 H1 供给偏紧、PC TAM 承压。数学上满足 RR，但 CPI 公布前不挂单。",
+      "technique_basis": "依据：CPI 后早盘区间突破（FXBrokerTrust 2026-10-09）；仅在放量站稳 57.6 且 ES>7271 区域有效时考虑回踩 57.2 多单，否则观望。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": 134.0,
+      "exit_price": 141.0,
+      "stop_loss": 129.5,
+      "shares": 2,
+      "position_size": 268.0,
+      "predicted_profit": 14.0,
+      "risk_usd": 9.0,
+      "risk_reward": 1.56,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 134.66,
+      "prior_close": 132.82,
+      "support": [128.76, 124.5],
+      "resistance": [134.39, 141.0, 150.0],
+      "notes": "12/9 反弹但仍低于 SMA20~150；10-Q 截止今晨。2 股停 129.5 风险 $9，目标 141 RR≈1.56；CPI 瞬间流动性冲击优先，09:00 不建议预挂单。",
+      "technique_basis": "TradingView FxPro 2026-12-09 126.5 双底反弹叙事仅作观察；未达高置信度匹配。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_pre_cpi",
+      "prior_close": 653.69,
+      "notes": "1 股若止损设 12/9 低 641.4 风险 $12+，至 655 高点目标 RR<1.5；且 CPI 与开盘重叠，指数交易优先等 21:30 后区间。",
+      "technique_basis": "RBswingtrader 2026-12-09：多事件日先生存流动性冲击，非预测方向。"
+    },
+    {
+      "ticker": "MU",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "observe_only",
+      "prior_close": 739.08,
+      "notes": "单股远超本金；1 股 ATR 级别止损远超 $20。仅作半导体情绪温度计。",
+      "technique_basis": "Motley Fool 2026-12-09 CHIPS 回购限制到期催化 — 不纳入小账户日内。"
+    },
+    {
+      "ticker": "SOXX",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_pre_cpi",
+      "prior_close": 135.55,
+      "notes": "1 股约 $136，合理日内止损≥$4 时 5 股风险>$20；CPI 日不加仓半导体 Beta。",
+      "technique_basis": "芯片-stocks.com 2026-12-09 29/30 成分上涨 — 情绪已部分定价。"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "今晚为美东 12/10 交易日，但 21:30 北京时间 CPI 与开盘同刻，属于二元流动性事件。INTC/NVDA 在纸面 RR 可合规，但在数据公布前不满足「高置信度」执行标准。09:00 不预挂单；21:00 档将用盘前价与期货重算。预测盈利基准 $0（空仓）。",
+  "follow_up": [
+    "21:00 北京时间《开盘前最终建议》：更新 NQ/ES 期货、INTC/NVDA 盘前价与可执行股数。",
+    "CPI：若核心环比≥0.3% 或同比超预期，削减多头预案，优先保护单日 -$30 上限。",
+    "NVDA 10-Q 是否按时提交及 CIEN 盘前财报对 SOXX/QQQ 的映射。",
+    "未采用 SPX 三底单独做多 — 与 downtrend 矛盾，样本过少。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；仓库记录近 5 日成交型日内 0 次，请以券商实际计数为准。CPI 日避免无谓第 4 次日内开仓。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-10T01:04:00Z",
+  "status": "watch_no_pre_cpi_entry",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
