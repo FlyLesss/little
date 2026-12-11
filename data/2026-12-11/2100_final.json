@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-11",
+  "slot": "2100",
+  "generated_at_beijing": "2026-12-11T21:00:00+08:00",
+  "report_type": "premarket_final",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_session": "regular_friday",
+  "market_open_beijing": "2026-12-11T22:30:00+08:00",
+  "market_overview": {
+    "nasdaq100_futures_change_pct_premarket": 0.49,
+    "nasdaq100_futures_note": "Investing.com/Reuters 2026-12-11 07:31 ET：纳指100期货约 +0.49%；早盘曾下探约 -1.5% 后收复。",
+    "sp500_prior_close": 7047,
+    "sp500_change_pct_prior_session": -2.91,
+    "nasdaq_composite_prior_close": 23334,
+    "nasdaq_change_pct_prior_session": -3.03,
+    "qqq_prior_close": 632.6,
+    "qqq_premarket_approx": 633.84,
+    "qqq_premarket_change_pct": 0.2,
+    "soxx_prior_close": 128.74,
+    "soxx_premarket_approx": 130.29,
+    "vix_close": 26.23,
+    "vix_change_pct_prior_session": 26.53,
+    "us10y_pct": 4.93,
+    "dxy_close": 105.65,
+    "tech_sentiment": "risk_off_bounce：周四 AI 融资/基建担忧+CPI 粘性引发约 -3% 杀跌，VIX 升至 26；周五盘前油价重挫约 -5% 缓和加息担忧，芯片龙头弱反弹，情绪仍脆弱。"
+  },
+  "events_today": [
+    "2026-12-10（周四）美国 CPI：11 月整体同比约 3.7%、核心 2.9%，高于此前读数；市场定价 2027 年联储进一步加息。",
+    "2026-12-09 FOMC 加息 25bp 至 4.00%–4.25%，主席 Warsh 称通胀仍过高。",
+    "2026-12-11 14:00 ET 美联储理事 Christopher Waller：Atlantic Council 支付/地缘经济论坛（主题 Payments；议程未强调货币政策，仍有意外措辞风险）。",
+    "2026-12-11 14:15 ET 美联储理事 Lisa Cook：纽约 ABE 讲话（金融稳定）。",
+    "科技要闻：Nvidia 延迟 10-Q 引发合规/出口管制担忧；Nscale 暂停西弗吉尼亚数据中心施工；德州电网推迟约 18 个 AI 用电项目（Barchart 2026-12-11）。",
+    "财报：当日无标普500成分股财报；仅小市值股（如 JOUT 盘前等），与科技股日内主线关联弱。"
+  ],
+  "technique_research": [
+    {
+      "name": "Gap-and-Go vs Gap-Fill 开盘双剧本（ Globex VWAP + 开盘区间）",
+      "source": "Hollow Point Trading, 2026-12-08",
+      "principle": "小幅缺口且价在 Globex VWAP 下方时，优先等 9:30 后 5 分钟结构确认顺势或回补，不在 9:29 猜方向。",
+      "applicable": "filter",
+      "notes": "今日纳指期货为小缺口上行反弹，但昨日跌幅大、VIX>25；适用为「等待确认」，不适用为立即追多。"
+    },
+    {
+      "name": "Gap Fill Fade（缺口失败做空）",
+      "source": "Scanz, 更新 2026-11-23",
+      "principle": "大幅缺口上冲失败、5 分钟收盘跌破开盘区间低且低于 VWAP 时可回补至昨收。",
+      "applicable": "conditional",
+      "notes": "芯片龙头盘前涨幅仅约 +0.2%~+1.5%，远低于 Scanz 5% 门槛；未采用为开盘基准策略。"
+    },
+    {
+      "name": "NQ 小缺口同日回补基准率",
+      "source": "EdgeTape NQ Dashboard, 2026-12-11",
+      "principle": "统计上小缺口同日回补概率高，但回测交易盈亏接近持平，宜作位级别而非盲目进场。",
+      "applicable": "levels_only",
+      "notes": "Prior close 磁吸位可参考，不在 21:00 预先市价追单。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "VIX 26+、IV 环境偏高；无单腿 QQQ/SOXX 权利金 ≤$20 且_delta 合理的明确边际；禁止卖期权；今日不给买入期权建议。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中",
+      "rationale": "昨收 $53.28（-7.42%）；盘前约 $54.0–$54.3（Investing.com 约 06:59 ET +1.95%）。阻力 $54.43–$55.00，支撑 $52.42–$53.18。新闻：花旗下调目标价至 $90 但仍 Buy（Defense World 2026-12-11）；CFO 在 Barclays 称 AI CPU 需求强但供给约束至 2027H1；槟城先进封装厂 2027 年 1 月开幕（TrendForce 2026-12-11）。板块弱反弹下不宜超前挂单：若敬重测 $53.18 失守再评估空头 RR；若 5 分钟站上 $54.43 再评估多头。今日未采用 Kicker（盘前为小阳而非跳空缺口反转形态）。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "条件做多",
+      "entry_price": 126.35,
+      "exit_price": 130.35,
+      "stop_loss": 123.55,
+      "shares": 7,
+      "position_size": 884.45,
+      "predicted_profit": 28.0,
+      "risk_usd": 19.6,
+      "risk_reward": 1.43,
+      "confidence": "低",
+      "rationale": "昨收 $125.57（-5.46%）；盘前约 $125.9（+0.26%，Public.com 2026-12-11 08:00 ET）。技巧依据：Hollow Point 2026-12-08 Gap-and-Go——需常规时段 5 分钟收盘高于盘前高点且收复 VWAP 后才允许多。买入/止损/目标按 7 股测算；**触发前无效**。RR 在严格执行止损 $2.80 时为 1.43，略低于 1.5 门槛——故主建议仍为观望，本条仅作观察模板。"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "rationale": "昨收 $407.45（-6.94%）；盘前约 $411.4（Yahoo 07:52 ET +0.97%）。$1000 本金最多 2 股，要达到 +$30 需波动约 $15/股，在 VIX 26 环境不现实；2 股合规 RR 方案预测盈利仅约 $16–$20。依据 Scanz 缺口规则：盘前反弹幅度不足，不追。"
+    },
+    {
+      "ticker": "MU",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "rationale": "盘前约 +2%–+3.5%（Reuters/Barchart 2026-12-11）随 NVDA 反抽，但高位股价下小账户难同时满足风险≤$20 与盈利目标 +$30；无高置信度形态确认，仅观察。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中",
+      "rationale": "昨收 $632.60；盘前约 $633.84（+0.20%）。1 股难以承载 +$30 研究目标；指数层反弹弱。EdgeTape 2026-12-11 提示小缺口回补统计强但交易期望一般——不作为 21:00 市价建议。"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "观察",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "rationale": "昨收 $44.38（-9.65%）；盘前约 $44.69（+0.70%）。杠杆 ETF 规则：止损距离×股数≤$15 方可入选；在昨日巨幅波动后链式回撤风险高，仅观察。"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "无可在 21:00 直接执行的挂单同时满足：最大风险 ≤$20 且盈亏比 ≥1.5:1。NVDA 条件模板 RR=1.43 未达标；其余标的受高价股/弱反弹/VIX 26 制约。开盘 22:30（北京冬令时）后优先用 5 分钟+VWAP 确认，再决定是否启用条件单；否则全天空仓。",
+  "follow_up": [
+    "22:45–23:30 北京：观察纳指100 是否守住盘前涨幅或快速回补至昨收附近（EdgeTape 级别思路，非自动交易）。",
+    "美东 14:00 起 Waller/Cook 讲话：若突发言及 2027 加息路径，科技波动可能二次放大。",
+    "NVDA：关注 10-Q 合规/出口叙事是否出现公司新公告；跌破 $123.5 则条件多作废。",
+    "INTC：紧盯 $53.18 支撑与 $54.43 阻力；花旗下调目标价后的量价配合。",
+    "下周一 09:00 北京时间将补发/更新新交易日早报（本日 09:00 档未由本次 cron 生成）。"
+  ],
+  "pdt_reminder": "账户 < $25,000：5 个交易日内最多 3 次日内交易；近 5 日成交型日内记 0 次（假设无手动成交）。今日若交易，计入 1 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-11T13:05:00Z",
+  "status": "no_trade_watch",
+  "predicted_profit": 0,
+  "actual_profit": null,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
