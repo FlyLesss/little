@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-11",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-11T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open_tonight",
+  "market_status_note": "写稿时美东 2026-12-10 20:00 前后，2026-12-11（周五）04:00 ET 盘前尚未开始；以下价位以 12/10 常规交易收盘及盘后延时报价为主。",
+  "market_overview": {
+    "prior_session_date": "2026-12-10",
+    "sp500_close": 7046.57,
+    "sp500_change_pct_session": -2.91,
+    "nasdaq_close": 23334.34,
+    "nasdaq_change_pct_session": -3.03,
+    "spy_close": 703.5,
+    "spy_change_pct_session": -2.93,
+    "qqq_close": 632.6,
+    "qqq_change_pct_session": -3.23,
+    "qqq_day_high": 657.43,
+    "qqq_day_low": 631.66,
+    "smh_change_pct_session": -5.1,
+    "nq_futures_reference": 25881.25,
+    "nq_futures_change_pct_approx": -0.51,
+    "es_futures_reference": 7039.75,
+    "vix_close": 26.23,
+    "vix_change_pct_session": 27.0,
+    "us10y_pct": 4.929,
+    "dxy_close": 105.611,
+    "tech_sentiment": "CPI 名义符合共识但 3.7% 年化仍高；叠加息后点阵图上修 2027 加息路径、AI 基建融资担忧（Nscale 暂停等），科技全线收跌，纳指自 10 月高点回撤约 15%。"
+  },
+  "last_night_recap": {
+    "headline": "CPI 日 risk-off：指数低开低走，收于日内低位附近",
+    "cpi_nov_2026": {
+      "headline_mom": -0.1,
+      "headline_yoy": 3.7,
+      "core_mom": 0.2,
+      "core_yoy": 2.9,
+      "source": "CNBC / BLS 2026-12-10"
+    },
+    "fed_context": "2026-12-09 FOMC 加息 25bp 至 3.50%-3.75%（本周期第三次加息），点阵图上调 2027 年加息预期；CPI 后市场仍定价 2027 年进一步收紧。",
+    "notable_moves": [
+      "NVDA -5.46% 收 125.57，逼近 52 周低 124.50",
+      "INTC -7.42% 收 53.28，日线趋势仍偏空",
+      "AVGO +1.99% 收 322.66，财报后相对抗跌",
+      "VIX +27% 至 26.23，波动率 regime 抬升"
+    ]
+  },
+  "events_today": {
+    "date_us": "2026-12-11",
+    "economic": [
+      "09:40 ET Fed Goolsbee 讲话",
+      "09:40 ET Fed Barkin 讲话",
+      "13:00 ET Baker Hughes 钻井平台数（前值油井 470 / 总计 607）",
+      "14:00 ET Fed Waller 讲话",
+      "14:15 ET Fed Cook 讲话",
+      "04:00 ET IEA 月报（能源）"
+    ],
+    "earnings_major": [
+      "盘前 JOUT（Johnson Outdoors，非科技主线）",
+      "盘后 FWDI/微型盘股为主，无大型科技财报"
+    ],
+    "tech_news": [
+      "AVGO 12/9 盘后财报余波；半导体板块仍跟 NVDA/AI 融资叙事",
+      "INTC：诉讼与 Crescent Island 供给约束、类案与良率议题（TickerLevels 2026-12-10）",
+      "宏观：美元 21 个月高位压制风险资产（axlfi 2026-12-10）"
+    ]
+  },
+  "technique_research": [
+    {
+      "name": "Look Below and Fail / Failed Breakdown（流动性扫损反转）",
+      "source": "Hollow Point Trading 2026-12-07",
+      "principle": "价格跌破公认支撑扫止损后，需收盘收复该支撑并最好回踩确认，止损放在扫损低点下方。",
+      "applicable": "conditional",
+      "notes": "NVDA 12/10 收近 52 周低 124.50，但全日收在低位、未完成收复 127.85 日线枢轴；早报阶段仅作观察条件，不预挂多单。"
+    },
+    {
+      "name": "9:45 / 宏观后等待窗",
+      "source": "Hollow Point Trading 2026-12-10 CPI 清单",
+      "principle": "CPI/FOMC 类事件后首 15–30 分钟避免追价，等区间与 VWAP 确认。",
+      "applicable": "yes",
+      "notes": "周五 09:40 连续 Fed 讲话，沿用「讲话后 15 分钟再评估」；今日未找到可直接变成限价的 Gap-and-Go。"
+    },
+    {
+      "name": "日线枢轴位 P/R1/S1 框架",
+      "source": "Lord of TA 2026-12-10（基于 12/10 H/L/C）",
+      "principle": "枢轴 P=127.85、R1=130.61、S1=122.80，用于 NVDA 周五纪律位。",
+      "applicable": "filter_only",
+      "notes": "跌破 S1 则反弹假设失效；未站上 P 不做日内多单。"
+    },
+    {
+      "name": "CPI 后 risk-off 不追跳空",
+      "source": "Finlogix / axlfi 2026-12-10–11",
+      "principle": "指数跌破关键区间且 VIX 跳升时，不在第一根反弹 K 线追多。",
+      "applicable": "yes",
+      "notes": "QQQ 已跌破 650 区域 EMA20；小账户优先观望。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "VIX 26.23 偏高、权利金成本上升；周五无 QQQ/SOXX 对应大型财报，且规则禁止卖权；买入 Put 虽情境吻合但单笔≤$20 难以覆盖有效 Delta，计入日亏损额度后性价比不足。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 53.28,
+      "prior_close": 53.28,
+      "prior_session_high": 57.61,
+      "prior_session_low": 54.62,
+      "support": [52.08, 51.22, 49.87],
+      "resistance": [57.68, 60.86, 62.16],
+      "notes": "12/10 收跌 7.42% 至 53.28；仍低于 EMA20 57.26。纸面 3 股@54.00 止损 52.05 目标 57.68 风险约 $5.85、RR≈1.89，但未满足「放量收复枢轴」且板块情绪弱，不挂单。",
+      "technique_basis": "TickerLevels 2026-12-10：看涨吞噬仅观察，不改变下行趋势；叠加热门口径诉讼/供给 — 观望"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望（条件：Failed Breakdown）",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 125.57,
+      "prior_close": 125.57,
+      "prior_session_high": 132.89,
+      "prior_session_low": 125.08,
+      "support": [124.5, 122.8, 120.04],
+      "resistance": [127.85, 130.61, 134.39],
+      "notes": "条件单草案（未启用）：5 分钟收上 127.85 且回踩不破 → 限价约 128.00，止损 124.40，目标 134.39，5 股风险≈$18、预测盈利≈$32、RR≈1.77。当前收在低位，不满足 Hollow Point 收复规则。",
+      "technique_basis": "Hollow Point 2026-12-07 Failed Breakdown + Lord of TA 2026-12-10 枢轴 — 仅观察"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 632.6,
+      "prior_close": 632.6,
+      "notes": "12/10 收 632.60（低 631.66）；1 股若止损设 12/10 全日低 RR 纸面充足，但 CPI 后趋势向下 + VIX 26，不含宏观过滤。09:40 Fed 讲话后 15 分钟再评。",
+      "technique_basis": "Hollow Point 2026-12-10 事件后等待 + axlfi risk-off 过滤"
+    },
+    {
+      "ticker": "SOXX",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "SMH/半导体 ETF 12/10 约 -5.1%；与 NVDA 同向弱势。未计算到同时满足风险≤20 且 RR≥1.5 的整股仓位。"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "空仓。CPI 翌日情绪偏弱，无任何标的在纪律止损下同时满足最大风险≤$20 且盈亏比≥1.5:1；NVDA Failed Breakdown 仅作条件观察，21:00 用有量盘前重估。",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "follow_up": [
+    "21:00 开盘前最终建议：核对 04:00–08:00 盘前价、VWAP、NVDA 是否收复 127.85。",
+    "关注 09:40 ET Goolsbee/Barkin 是否强化 hawkish 措辞。",
+    "124.50 / 127.85 / 631.66 不是新买单，除非 Failed Breakdown 收盘确认。",
+    "未采用 Gap-and-Go；Kicker 形态在 12/10 长阴线下可靠性不足。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；近 5 日成交型日内 0 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-11T01:02:53Z",
+  "status": "watch_no_trade",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
