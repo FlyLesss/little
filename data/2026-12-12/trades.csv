@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-12,0900,MARKET,flat,,,,,0,0,weekend_review,高,周六休市,周一09:00早报,0,0,,no_trade,周末复盘,omitted-public-repo,2026-12-12T01:12:00+08:00
+2026-12-12,0900,INTC,watch,,,,,0,0,watch,低,Barclays供给/Citi目标90,周一再评支撑52.90,0,0,,no_trade,强制分析行,omitted-public-repo,2026-12-12T01:12:00+08:00
+2026-12-12,2100,MARKET,flat,,,,,0,0,closed_market,高,周六无休市交易,周一ORCL财报,0,0,,no_trade,不预挂委托,omitted-public-repo,2026-12-12T21:02:00+08:00
+2026-12-12,2100,INTC,watch,,,,,0,0,watch,低,诉讼PR 12/11,阻力55.22,0,0,,no_trade,RR不达标,omitted-public-repo,2026-12-12T21:02:00+08:00

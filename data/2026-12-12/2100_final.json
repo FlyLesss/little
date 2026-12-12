@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-12",
+  "slot": "2100",
+  "generated_at_beijing": "2026-12-12T21:00:00+08:00",
+  "report_type": "market_closed_weekend",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周六美股现货休市；非开盘前交易确认档，不预挂周一委托。",
+  "market_overview": {
+    "last_cash_session": "2026-12-11",
+    "sp500_close": 7066.17,
+    "sp500_change_pct_session": 0.28,
+    "nasdaq_close": 23587.96,
+    "nasdaq_change_pct_session": 1.09,
+    "nq_futures_settle": 26322.5,
+    "qqq_close": 640.57,
+    "qqq_after_hours": 642.46,
+    "soxx_close": 133.75,
+    "nvda_close": 127.53,
+    "nvda_after_hours": 128.29,
+    "vix_close": 23.25,
+    "us10y_pct": 4.88,
+    "dxy_close": 105.51,
+    "tech_sentiment": "周五芯片反弹但周线仍弱；VIX 处于 20–30 偏高区，小账户延续观望。"
+  },
+  "events_today": "美股周六无休市交易；无盘前最终确认对象。",
+  "events_next_week": [
+    "12/14 ORCL 财报 AMC（期权隐含波动约 ±10.7%，ApexVol 2026-12-11）",
+    "12/15 PPI",
+    "12/17 MU、ACN 财报",
+    "12/18 三巫日"
+  ],
+  "technique_research": [
+    {
+      "name": "Failed Breakdown 门禁",
+      "source": "Hollow Point Trading, 2026-12-07",
+      "principle": "收复前一日失效低点并确认后才考虑多单。",
+      "applicable": "filter_only",
+      "notes": "NVDA 未收复 127.85/134.38；周六不启用价位。"
+    },
+    {
+      "name": "Fat-tail 财报隐含区间",
+      "source": "Saxo Options Education, 2026-12-11",
+      "principle": "ORCL 财报前 straddle 定价约为股价 16%，买入期权面临 IV crush。",
+      "applicable": "options_block",
+      "notes": "仅记录；账户禁止卖权，也不建议买 ORCL 期权。"
+    },
+    {
+      "name": "半导体 relief bounce 不追",
+      "source": "PaKanTrade US Recap, 2026-12-12",
+      "principle": "事件周后首日反弹若无量确认，避免在供给区追多。",
+      "applicable": "filter_only",
+      "notes": "适用于周一开盘观察 NVDA/AVGO，非周末挂单技巧。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "休市 + 财报周 IV 高；单笔权利金 ≤$20 约束下风险收益不对称。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "reason": "收盘 $54.65，盘后约 $54.80；日内支撑 $52.90、阻力 $55.22；12/09 Barclays 供给仍是瓶颈、12/10 Citi 降目标至 $90；12/11 证券集体诉讼公告。依据：支撑反弹过滤（来源：TickerLevels/IndicatorStack, 2026-12-11）。原理：低于 EMA20 的反弹需量确认。适用：周末无盘前量，周一再评。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid",
+      "reason": "1 股 ATR≈$10.09 至周五高 RR 不足；日线仍低于 SMA20 $145.71。未采用 Gap-and-Go。"
+    }
+  ],
+  "final_recommendation": "休市，空仓",
+  "confidence_overall": "高",
+  "predicted_profit_baseline_usd": 0,
+  "pdt_day_trades_last_5_days": 0,
+  "cash_usd": 1000,
+  "follow_up": "周日仍为休市；周一 09:00 出早报，22:30 冬令时开盘前再看 ORCL 盘后指引与 NVDA 134.38 枢轴。",
+  "email_sent_to": "omitted-public-repo",
+  "email_sent_at": "2026-12-12T21:02:00+08:00"
+}
