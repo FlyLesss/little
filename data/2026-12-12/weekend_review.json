@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-12",
+  "slot": "0900_weekend",
+  "report_type": "weekend_review",
+  "generated_at_beijing": "2026-12-12T09:00:00+08:00",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed_weekend",
+  "market_status_reason": "周六美股现货休市；上一现货时段为 2026-12-11（周五）美东 16:00 收盘。",
+  "market_overview": {
+    "last_cash_session": "2026-12-11",
+    "sp500_close": 7066.17,
+    "sp500_change_pct_session": 0.28,
+    "sp500_change_pct_week": -3.2,
+    "nasdaq_close": 23587.96,
+    "nasdaq_change_pct_session": 1.09,
+    "nasdaq_change_pct_week": -2.5,
+    "dow_close": 48993.88,
+    "dow_change_pct_week": -3.5,
+    "nq_futures_close": 26348.5,
+    "es_futures_close": 7082.75,
+    "qqq_close": 640.57,
+    "qqq_after_hours": 641.81,
+    "soxx_close": 133.75,
+    "vix_close": 23.25,
+    "us10y_pct": 4.883,
+    "dxy_close": 105.493,
+    "tech_sentiment": "周四 CPI+AI 融资担忧重创半导体与纳指后，周五油价大跌与半导体反弹带动纳指涨 1.09%，但三大指数仍录得连续第二周下跌；联储官员偏鹰讲话令尾盘涨幅收窄。"
+  },
+  "week_in_review": {
+    "period": "2026-12-08 至 2026-12-11（4 个交易日）",
+    "recommendation_slots": 8,
+    "all_recommendations": "观望或空仓",
+    "hypothetical_pnl_usd": 0,
+    "actual_trades": 0,
+    "cash_usd": 1000,
+    "pdt_day_trades_last_5_days": 0,
+    "highlights": [
+      "12/09 FOMC 加息 25bp 至 4.00%–4.25%，点阵图暗示 2027 年仍有加息空间；同日 AVGO 财报后单日波动剧烈。",
+      "12/10 11 月 CPI：环比 -0.1%、同比 3.7%，核心同比 2.9%；纳指期货重挫，NVDA 低至 124.50，QQQ 收 632.60（-3.23%），VIX 升至 26.23。",
+      "12/11 科技股反弹（MU +6%、META 近 +6%、SOXX +3.89%），但 NVDA 周内仍跌超 8%；全周无任何挂单同时满足最大风险 ≤ $20 且盈亏比 ≥ 1.5:1。"
+    ],
+    "weekly_change_vs_2026_12_05_close_pct": {
+      "NVDA": -8.01,
+      "QQQ": -2.14,
+      "INTC": -6.53,
+      "SOXX": -2.78,
+      "MU": 6.56,
+      "ORCL": -0.44
+    },
+    "weekly_change_mon_to_fri_close_pct": {
+      "NVDA": -1.79,
+      "QQQ": -1.41,
+      "INTC": -1.26,
+      "SOXX": 2.14
+    }
+  },
+  "technique_research": [
+    {
+      "name": "Failed Breakdown / 收复确认门禁",
+      "source": "Hollow Point / Lord of TA, 2026-12-07 至 2026-12-10",
+      "principle": "大跌后仅在关键位有效收复且成交量确认后才考虑做多；未收复前不抄底。",
+      "applicable": "filter_only",
+      "notes": "NVDA 周四低点 124.50 后周五高 128.92 仍未稳住 Agent 草案位 127.85；符合全周观望。"
+    },
+    {
+      "name": "跌破 ES/NQ 支撑延伸回落（主情景）",
+      "source": "Blueville Capital ES/NQ Outlook, 2026-12-06",
+      "principle": "4 小时收于 7276/26818 下方则反弹见顶、下看更深回撤区。",
+      "applicable": "yes_context",
+      "notes": "12/10 CPI 日 ES 跌至 7053 期货、纳指重挫，与主情景一致；未据此做空因小账户 RR/风险不达标。"
+    },
+    {
+      "name": "财报 IV Crush / 高 IV 禁买期权",
+      "source": "ThetaRules / Saxo, 2026-12-08 至 2026-12-11",
+      "principle": "ORCL ±16.7%、MU ±14.6% 隐含波动远高于历史均值，买入期权面临 IV 崩塌。",
+      "applicable": "options_ban",
+      "notes": "下周 ORCL(12/14)、MU(12/17) 财报前继续禁止建议买入 Call/Put。"
+    },
+    {
+      "name": "Nasdaq 三重底（统计形态）",
+      "source": "ThePatternSite.com Blog-Dec26, 2026-12-10",
+      "principle": "潜在三重底需突破中间高点确认；未确认前不宜日内追多。",
+      "applicable": "no",
+      "notes": "周四暴跌破坏结构；周五反弹成交量不足证形态完成。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "周末休市；12/14 ORCL、12/17 MU 财报 IV 极高，账户规则禁止买入期权且禁止卖权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": null,
+      "support": [52.9, 53.18, 51.5],
+      "resistance": [55.22, 57.61, 60.19],
+      "notes": "周五收 $54.65（高 $55.22，低 $52.90）；周四 CPI 日收 $53.28（-7.42%）。CFO Zinsner 在 Barclays(12/9) 称服务器 CPU 供不应求、库存耗尽，14A 缺陷密度快速下降（Wccftech/Benzinga 12/11）。3 股假设计划：买 $54.00、止损 $52.50、目标仅周五高 $55.22，风险 $4.50、盈利 $3.66、RR≈0.81，不达标。",
+      "technique_basis": "Hollow Point 事件后等待 + Barclays 供给故事仅作观察，不构成周一挂单"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收 $127.53（盘后约 $128.16）；周四低 $124.50 为近 52 周低点区域。1 股 1×ATR(~$5) 止损风险约 $5，但至周五高 $128.92 盈利仅约 $1.39，RR<1.5。周内跌约 8%。",
+      "technique_basis": "Failed Breakdown 门禁 — 127.85 未有效收复，未启用 12/11 草案条件单"
+    },
+    {
+      "ticker": "ORCL",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "earnings_watch",
+      "notes": "收 $96.76；周一 12/14 盘后财报，期权定价 ±16.7%（ThetaRules 12/8）。财报前一日禁止买期权；正股日内需等公布后再评估。",
+      "technique_basis": "Saxo 2026-12-11 ORCL 财报 straddle 极宽 — IV crush 风险"
+    },
+    {
+      "ticker": "MU",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "earnings_watch",
+      "notes": "收约 $756.75（StockAnalysis 12/10 持仓表）；股价过高，$1000 账户无法 1 股日内合规试算。12/17 盘后财报 IV 极高。",
+      "technique_basis": "IV crush 禁期权；高价股仅观察"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_until_monday",
+      "notes": "收 $640.57；1 股止损至周四低 $631.67 风险 $8.9，至周五高 $645.27 盈利 $4.7，RR≈0.53。",
+      "technique_basis": "Blueville 指数支撑跌破后仅观察反弹，不追第一根阳线"
+    }
+  ],
+  "final_recommendation": "周末空仓观望",
+  "final_recommendation_detail": "周六不可交易。维持空仓；不预挂周一委托。周一 09:00 再用盘前价重估 ORCL 财报周。",
+  "next_week_focus": [
+    "2026-12-14（周一）盘后 ORCL 财报（AI/云收入与信贷担忧，期权隐含 ±16.7%）。",
+    "2026-12-15（周二）08:30 美东 11 月 PPI。",
+    "2026-12-16（周三）08:30 零售销售、09:15 工业产出；盘前 JBL 财报。",
+    "2026-12-17（周四）盘前 ACN、盘后 MU 等；08:30 初请/新屋开工。",
+    "2026-12-18（周五）三巫日 + 指数调仓生效前波动；把控 PDT（近 5 日日内 0 次）。"
+  ],
+  "macro_calendar_next_week": [
+    {"date": "2026-12-15", "time_et": "08:30", "event": "PPI November", "source": "BLS / Velox Macro"},
+    {"date": "2026-12-16", "time_et": "08:30", "event": "Retail Sales November", "source": "Census / jorgai.com"},
+    {"date": "2026-12-17", "time_et": "08:30", "event": "Jobless Claims + Housing Starts", "source": "Finviz calendar"},
+    {"date": "2026-12-18", "time_et": "09:30", "event": "Triple Witching", "source": "jorgai.com"}
+  ],
+  "earnings_calendar_next_week": [
+    {"date": "2026-12-14", "ticker": "ORCL", "timing": "AMC", "note": "Technology, ~$21.3B rev consensus"},
+    {"date": "2026-12-16", "ticker": "JBL", "timing": "BMO", "note": "AI hardware supply chain"},
+    {"date": "2026-12-17", "ticker": "ACN", "timing": "BMO", "note": "IT consulting / AI spend"},
+    {"date": "2026-12-17", "ticker": "MU", "timing": "AMC", "note": "Memory pricing narrative"},
+    {"date": "2026-12-17", "ticker": "NKE", "timing": "AMC", "note": "Consumer sentiment cross-read"}
+  ],
+  "follow_up": [
+    "周一 09:00 发布《今晚美股操作早报》，重点 ORCL 盘后与 NVDA 127.85/124.50 结构。",
+    "今日未找到可变成周一预挂单的高置信度形态；以风控框架（风险≤$20、RR≥1.5）执行。",
+    "未采用 Gap-and-Go 与未确认 Bearish Kicker 做空：周五反弹属避险情绪而非趋势反转证词。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；当前近 5 日成交型日内 0 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-12T01:12:00Z",
+  "status": "weekend_no_trade",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
