@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-12",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-12T09:00:00+08:00",
+  "report_type": "weekend_review",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周六美股现货休市；上一现货日为 2026-12-11（周五）。",
+  "market_overview": {
+    "last_cash_session": "2026-12-11",
+    "sp500_close": 7066.17,
+    "sp500_change_pct_session": 0.28,
+    "nasdaq_close": 23587.96,
+    "nasdaq_change_pct_session": 1.09,
+    "nq_futures_settle": 26322.5,
+    "qqq_close": 640.57,
+    "soxx_close": 133.75,
+    "vix_close": 23.25,
+    "us10y_pct": 4.88,
+    "dxy_close": 105.51,
+    "tech_sentiment": "周五科技/半导体反弹（QQQ +1.26%，SOXX +3.89%），但周仍处于 FOMC+CPI 后的回撤语境；NVDA 仍显著低于 20 日均线。"
+  },
+  "week_in_review": {
+    "period": "2026-12-08 至 2026-12-11",
+    "recommendation_slots": 8,
+    "all_recommendations": "观望或休市空仓",
+    "hypothetical_pnl_usd": 0,
+    "actual_trades": 0,
+    "cash_usd": 1000,
+    "pdt_day_trades_last_5_days": 0,
+    "highlights": [
+      "12/09 FOMC 加息与偏鹰点阵图引发 AI/芯片抛压。",
+      "12/10 CPI 公布后指数重挫（QQQ 约 -3.23%，NVDA 触及 52 周低附近 124.50）。",
+      "12/11 半导体带头反弹，AVGO +8.72%，但全周标普仍约 -3.2%。",
+      "全周无挂单同时满足：最大风险 ≤ $20 且盈亏比 ≥ 1.5:1。"
+    ],
+    "weekly_change_approx_pct_vs_prior_week": {
+      "NVDA": "约 -8%（自 12/04 收 138.63 至 12/11 收 127.53）",
+      "QQQ": "约 -2%（654.55→640.57）",
+      "INTC": "约 -6.5%（58.47→54.65）",
+      "SOXX": "约 -2.8%（137.58→133.75）"
+    }
+  },
+  "technique_research": [
+    {
+      "name": "Failed Breakdown / 收复测试过滤",
+      "source": "Hollow Point Trading, 2026-12-07",
+      "principle": "急跌后需收复关键失效位并横盘确认，否则反弹只做观察。",
+      "applicable": "filter_only",
+      "notes": "NVDA 周五收 127.53 仍低于 127.85/134.38 枢轴（TradingKey 2026-12-11）；周末不挂单。"
+    },
+    {
+      "name": "支撑跌破后的反弹语境",
+      "source": "Blueville Research / 盘面语境, 2026-12-11",
+      "principle": "跌破前低后的首日反弹易遭遇供给区，不宜在缺口低位追多。",
+      "applicable": "filter_only",
+      "notes": "适用于周一若高开但量不足的情形；周六仅记录。"
+    },
+    {
+      "name": "财报前 IV 过高 → 禁止买入期权",
+      "source": "Saxo / ApexVol ORCL, 2026-12-11",
+      "principle": "ORCL 12/14 AMC 期权隐含波动大幅抬升，买入期权面临 IV crush。",
+      "applicable": "options_block",
+      "notes": "小账户仅买权；禁止卖权；周一财报前不买 ORCL/QQQ 期权。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "周末休市；下周 ORCL(12/14)、MU(12/17) 财报 IV 偏高，继续禁止买入期权。"
+  },
+  "next_week_events": [
+    "2026-12-14 周一 AMC：ORCL 财報（AI 基建/信贷担忧语境）",
+    "2026-12-15 周二：PPI 等宏观数据（BLS 日历）",
+    "2026-12-16 周三 BMO：JBL",
+    "2026-12-17 周四：MU AMC、ACN BMO",
+    "2026-12-18 周五：季度期权三巫日（OPEX）"
+  ],
+  "watchlist_next_week": ["ORCL", "MU", "NVDA", "QQQ", "SOXX", "INTC", "AVGO"],
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收盘 $54.65；Barclays(12/09) 供给约束、Citi(12/10) 目标降至 $90；3 股 1×ATR 框架 RR 仍不足。"
+    }
+  ],
+  "final_recommendation": "周末空仓观望",
+  "predicted_profit_baseline_usd": 0,
+  "follow_up": "下一现货交易日 2026-12-14 周一；北京时间冬令时 22:30 开盘。周一 09:00 再出《今晚美股操作早报》。",
+  "email_sent_to": "omitted-public-repo",
+  "email_sent_at": "2026-12-12T01:12:00+08:00"
+}
