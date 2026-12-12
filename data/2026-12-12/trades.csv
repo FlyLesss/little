@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-12,0900_weekend,MARKET,flat,,,,,0,0,closed_weekend,高,周六现货休市,周一09:00早报,0,0,,no_trade,Weekend review only,leehotpot@outlook.com,2026-12-12T01:12:00Z
+2026-12-12,0900_weekend,INTC,watch,,,,,0,0,watch,低,Barclays CPU供给话题,52.9/55.22,0,0,,no_trade,RR不足强制观望,leehotpot@outlook.com,2026-12-12T01:12:00Z
+2026-12-12,0900_weekend,NVDA,watch,,,,,0,0,watch,低,AI融资担忧头条,124.50/127.85,0,0,,no_trade,未收复关键位,leehotpot@outlook.com,2026-12-12T01:12:00Z
+2026-12-12,0900_weekend,ORCL,watch,,,,,0,0,earnings_watch,低,12/14 AMC财报,IV crush禁期权,0,0,,no_trade,等财报后再评估,leehotpot@outlook.com,2026-12-12T01:12:00Z
