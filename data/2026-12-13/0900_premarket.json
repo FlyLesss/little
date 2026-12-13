@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-13",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-13T09:00:00+08:00",
+  "report_type": "market_closed_sunday",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周日美股现货休市；上一现货时段为 2026-12-11（周五）美东 RTH。",
+  "market_overview": {
+    "last_cash_session": "2026-12-11",
+    "sp500_close": 7066.17,
+    "sp500_change_pct_session": 0.28,
+    "sp500_week_change_pct": -3.16,
+    "nasdaq_close": 23587.96,
+    "nasdaq_change_pct_session": 1.09,
+    "nq_futures": 26322.5,
+    "es_futures": 7068.75,
+    "qqq_close": 640.57,
+    "qqq_after_hours_1959_et": 642.38,
+    "soxx_close": 133.75,
+    "vix_close": 23.25,
+    "us10y_pct": 4.883,
+    "dxy_close": 105.51,
+    "wti_futures_usd": 77.2,
+    "tech_sentiment": "FOMC(12/9)加息+偏鹰点阵图后周四CPI日内仍跌，周五在SPX 7029–7125区间放量企稳；半导体反弹但NVDA仍显著低于20日均线，小账户继续以风控不达标为主因观望。"
+  },
+  "week_in_review": {
+    "period": "2026-12-08 至 2026-12-11（含FOMC与CPI周）",
+    "recommendation_slots": 8,
+    "all_recommendations": "观望或休市空仓",
+    "hypothetical_pnl_usd": 0,
+    "actual_trades": 0,
+    "cash_usd": 1000,
+    "pdt_day_trades_last_5_days": 0,
+    "highlights": [
+      "12/9 FOMC 加息 25bp，点阵图偏鹰；12/10 CPI 环比-0.1%未能缓和利率路径担忧，纳指期货与科技权重股大跌。",
+      "12/11 周五反弹：NVDA +1.56% 至 127.53，QQQ +1.26% 至 640.57；SPX 守住周内低点约 7029（SPXset Week 50 复盘）。",
+      "全周无任何挂单满足：最大风险 ≤ $20 且盈亏比 ≥ 1.5:1。周六(12/12)已发周末复盘。"
+    ]
+  },
+  "technique_research": [
+    {
+      "name": "支撑位放量企稳（7029 枢轴）",
+      "source": "SPXset.com Week 50 Review, 2026-12-12",
+      "principle": "周四跌破MA200后，周五在7,029–7,039放量守住货架区，短期优先技术性反弹测试而非趋势反转确认。",
+      "applicable": "filter_only",
+      "notes": "周日休市不挂单；周一需看开盘后能否收复MA5(~7170)与科技权重股协力，否则仍按反弹对待。"
+    },
+    {
+      "name": "关键价位处的K线信号（位置>形态）",
+      "source": "Clear Tape Academy, 2026-10-12",
+      "principle": "Pin Bar/吞没仅在强势支撑/压力且伴随相对放量时有效；区间中部锤子线不作为入场依据。",
+      "applicable": "filter_only",
+      "notes": "NVDA周五为小阳线而非确认型反转；未采用为追高依据。"
+    },
+    {
+      "name": "7033 枢轴反弹失败场景",
+      "source": "TradingView strikeline SPX, 2026-12-11",
+      "principle": "主场景为反弹遇阻回落；15分钟收于7093上方才打开更高阻力。",
+      "applicable": "no",
+      "notes": "周末无盘中结构；周一开盘前不预设Gap-and-Go。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "休市；下周 ORCL(12/14)、MU/ACN(12/17) 等财报前 IV 升高，继续禁止买入期权（IV crush 风险）。"
+  },
+  "events_today": [
+    "2026-12-13 周日：美股现货与盘前常规时段均休市。",
+    "无新增大型科技财报于周日公布。"
+  ],
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": null,
+      "support": [52.9, 53.28, 49.16],
+      "resistance": [55.22, 58.47, 60.19],
+      "notes": "RTH收 $54.65（高 $55.22，低 $52.90，+2.57%）。CFO Zinsner 12/9 Barclays：Granite Rapids需求超供给、成品库存耗尽，2027上半年仍紧；14A缺陷密度改善（Wccftech/Chip Dispatch 12/11）。3股@54.65、止损1×ATR(4.22)→50.43、目标仅用周五高55.22，预测盈利约$1.71、风险约$12.66，RR≈0.13<1.5。",
+      "technique_basis": "依据：Clear Tape「位置比形态重要」过滤（来源：Clear Tape, 2026-10-12）。适用：周日休市；即使周一亦需等收复 55.22 并放量再评。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "notes": "休市。收 $127.53（高 $128.92，低 $123.88）。7股@127.53、1×ATR(11.29)止损风险约$79>$20；1股风险$11.29但目标至128.92仅约$1.39，RR不足。关键位：123.88 / 127.85(收复观察) / 128.92。",
+      "technique_basis": "依据：SPXset 7029支撑反弹框架仅指数层（来源：SPXset, 2026-12-12）— 未转为NVDA买单。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "notes": "收 $640.57；盘后19:59 ET约 $642.38。1股1×ATR(18.23)风险$18.23≤$20但目标至645.28仅约$4.71，RR≈0.26。631.68(周四低)仍是周内关键支撑。"
+    }
+  ],
+  "final_recommendation": "休市空仓",
+  "final_recommendation_detail": "今日不可交易。维持空仓；不预挂周一委托。123.88 / 127.85 / 631.68 不是新买单。",
+  "next_week_focus": [
+    "2026-12-14（周一）盘后 Oracle (ORCL) — AI/云资本开支指引。",
+    "2026-12-15 PPI；盘后 HEICO 等。",
+    "2026-12-17 盘前 Accenture；盘后 Micron (MU)、Nike — 半导体与存储情绪风向标。",
+    "2026-12-18 期权三巫日 — 尾盘波动放大，小账户优先股而非期权。",
+    "下一现金交易日 2026-12-14 周一，北京时间 22:30 开盘（冬令时）。"
+  ],
+  "follow_up": [
+    "周一 09:00 再出《今晚美股操作早报》，用有量盘前价重估。",
+    "今晚 21:00 北京时间仍为周日休市，不发交易计划。",
+    "今日未找到可变成买卖价的高置信度技巧匹配；建议以常规风控框架执行。",
+    "检索到 strikeline 7033 枢轴方案因周末无盘中结构未采用。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；当前近 5 日成交型日内 0 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-13T01:03:33Z",
+  "status": "closed_no_trade",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
