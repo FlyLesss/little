@@ -1,0 +1,2 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-13,0900,INTC,观望,,,,,0,0,watch,低,周日美股现货休市；上一现货日无盘前/盘后有效报价。,"周一09:00早报；12/14 ORCL AMC；MU/ACN 等财报周；IV crush 禁买期权。",0,0,,closed_no_trade,"RTH收54.65；Granite Rapids供不应求(CFO 12/9 Barclays)；3股1×ATR止损盈亏比<1.5。",leehotpot@outlook.com,2026-12-13T01:03:33Z
