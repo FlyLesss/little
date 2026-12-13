@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-13",
+  "slot": "2100",
+  "generated_at_beijing": "2026-12-13T21:00:00+08:00",
+  "report_type": "market_closed_sunday_final",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周日美股现货休市；下一现货时段为 2026-12-14（周一）美东 09:30。冬令时北京开盘约 22:30。",
+  "market_overview": {
+    "last_cash_session": "2026-12-11",
+    "sp500_close": 7066.17,
+    "nasdaq_close": 23587.96,
+    "nq_futures_close": 26322.5,
+    "es_futures_close": 7068.75,
+    "qqq_close": 640.57,
+    "soxx_close": 133.75,
+    "vix_close": 23.25,
+    "us10y_pct": 4.883,
+    "dxy_close": 105.51,
+    "tech_sentiment": "周五反弹未能扭转周线跌势；VIX 仍处 23 上方，财报周前情绪谨慎。"
+  },
+  "events_today": [
+    "周日无现货交易，无盘前最终执行价。",
+    "下周一 12/14 盘后 ORCL 等；全周科技财报见周末复盘日历。"
+  ],
+  "technique_research": [
+    {
+      "name": "PMH Break",
+      "source": "The Trade Method, 2026-12-11",
+      "applicable": "no",
+      "notes": "休市未采用；周一需 catalyst + 量价才评估。"
+    },
+    {
+      "name": "NQ 盘前 Bearish Engulfing 语境",
+      "source": "Investing.com NQ Premarket Candlestick, 检索日 2026-12-13",
+      "applicable": "no",
+      "notes": "指数级形态在周日无盘前数据，不用于挂单；周一开盘后再验证。"
+    },
+    {
+      "name": "财报周 IV crush 规避",
+      "source": "TipRanks / Earnings Whispers, 2026-12-13",
+      "applicable": "options_ban",
+      "notes": "MU/ORCL 财报前禁止买入期权；今日亦无期权建议。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "休市；财报周 IV 风险升高，禁止买入 Call/Put。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "support": [52.9, 53.18, 51.28],
+      "resistance": [55.22, 55.35, 58.51],
+      "notes": "强制分析：上一收盘 $54.65；关键支撑 $52.90（12/11 低）/ $53.18（12/10 低），阻力 $55.22–$55.35。新闻：Citi 12/10 降目标至 $90；AI 融资忧虑与供应瓶颈（Zinsner 12/9–12/11 公开讲话）。方向：仅观察偏多，需收复 $55.35 且板块企稳再谈日内多；当前 RR 不达标。",
+      "technique_basis": "FinanceFeeds 2026-12-11 区间框架 — 未采用 Kicker（周五阳线非跳空反转确认）"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收 $127.53；支撑 $123.88，阻力 $128.92 / 130 区域。Nscale 融资暂停冲击 AI 基建情绪（CNBC 12/10–11）。不满足合规 RR。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收 $640.57；支撑 $631.68，阻力 $645.28。指数级日内计划需周一盘前再定价。"
+    }
+  ],
+  "final_recommendation": "休市空仓",
+  "final_recommendation_detail": "非交易日，无买入/卖出执行价。维持空仓；不预挂周一限价单。预测盈利基准 $0。置信度：高（休市结论）。",
+  "follow_up": [
+    "周一 09:00 早报：ORCL 盘后指引、半导体链盘后反应。",
+    "周一 22:30 北京开盘前 21:00 再出可执行价位（若 RR 达标）。",
+    "未采用 PMH Break / Gap-and-Go：周日无盘前触发环境。"
+  ],
+  "pdt_reminder": "近 5 个交易日日内成交 0 次；下周一若交易需注意 PDT 三次上限。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-13T13:10:00Z",
+  "status": "closed_no_trade",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "confidence": "高",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
