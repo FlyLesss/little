@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-12",
+  "slot": "weekend_review",
+  "generated_at_beijing": "2026-12-12T09:00:00+08:00",
+  "report_type": "weekend_review",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "week_in_review": {
+    "period": "2026-12-08 至 2026-12-11",
+    "recommendation_slots": 8,
+    "all_recommendations": "观望或空仓",
+    "hypothetical_pnl_usd": 0,
+    "actual_trades": 0,
+    "cash_usd": 1000,
+    "pdt_day_trades_last_5_days": 0,
+    "highlights": [
+      "12/9 美联储加息 25bp 并释放 2027 年偏鹰点阵，科技股波动放大。",
+      "12/10 CPI 同比 3.7%、核心环比 0.2%（CNBC），叠加 AI 数据中心融资担忧，纳指周四跌约 2.6%，NVDA 单日约 -5.5%。",
+      "12/11 周五反弹：纳指 +1.09%，SOXX +4.2%，NVDA +1.6%，但周线仍为负增长。",
+      "全周无标的同时满足：最大风险 ≤ $20 且盈亏比 ≥ 1.5:1。"
+    ],
+    "weekly_change_pct_from_prior_friday_close": {
+      "NVDA": -8.1,
+      "QQQ": -2.1,
+      "INTC": -6.5,
+      "SOXX": -2.8,
+      "SPX": -3.2
+    },
+    "reference_closes_2026_12_11": {
+      "NVDA": 127.53,
+      "QQQ": 640.57,
+      "INTC": 54.65,
+      "SOXX": 133.75,
+      "SPX": 7066.17,
+      "NDX": 23587.96
+    }
+  },
+  "next_week_calendar": [
+    "12/14（周一）盘后 ORCL、PLAY 等；盘前 ZDGE。",
+    "12/15（周二）盘前 EH、VNCE；盘后 HEI、NDSN、WOR。",
+    "12/16（周三）盘前 JBL；盘后 LEN、MLKN。",
+    "12/17（周四）盘前 ACN、CTAS、GIS；盘后 MU、NKE、BB（科技/半导体财报密集日）。",
+    "12/18（周五）盘前 CCL、DRI；非农相关情绪延续关注。"
+  ],
+  "next_week_focus_tickers": ["MU", "ORCL", "ACN", "NVDA", "INTC", "QQQ", "SOXX"],
+  "technique_research": [
+    {
+      "name": "CPI/FOMC 后 15 分钟等待",
+      "source": "Hollow Point Trading, 2026-12-10",
+      "applicable": "yes_next_week",
+      "notes": "上周宏观冲击后适用；周末不挂单，周一开盘沿用。"
+    },
+    {
+      "name": "Failed Breakdown 收复观察",
+      "source": "Hollow Point Trading, 2026-12-07",
+      "applicable": "filter",
+      "notes": "NVDA 未有效收复 127.85–130 区域前不做抄底主计划。"
+    },
+    {
+      "name": "IV crush 纪律",
+      "source": "EarningsWhispers 财报周历, 2026-12-12",
+      "applicable": "options_ban",
+      "notes": "下周 MU/ORCL 财报前禁止买入高 IV 期权。"
+    }
+  ],
+  "final_recommendation": "周末空仓观望",
+  "follow_up": [
+    "周日 21:00 仍休市，不预挂周一委托。",
+    "周一 09:00 用盘前量价重算 RR；重点关注 MU 财报前半导体链波动。"
+  ],
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-13T13:08:00Z",
+  "status": "closed_no_trade",
+  "predicted_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}

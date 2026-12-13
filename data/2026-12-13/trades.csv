@@ -1,0 +1,6 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-13,0900,MARKET,flat,,,,,0,0,closed_market,高,周日现货休市,周一09:00早报,0,0,,no_trade,Sunday cash market closed,leehotpot@outlook.com,2026-12-13T13:08:00Z
+2026-12-13,0900,INTC,watch,,,,,0,0,watch,低,无,支撑52.9阻力55.22,0,0,,no_trade,RR未达1.5观望,leehotpot@outlook.com,2026-12-13T13:08:00Z
+2026-12-13,0900,NVDA,watch,,,,,0,0,avoid,低,无,关键位123.88/128.92,0,0,,no_trade,周线弱势RR不足,leehotpot@outlook.com,2026-12-13T13:08:00Z
+2026-12-13,2100,MARKET,flat,,,,,0,0,closed_market,高,周日无开盘,周一21:00最终建议,0,0,,no_trade,Non-trading day final slot,leehotpot@outlook.com,2026-12-13T13:10:00Z
+2026-12-13,2100,INTC,watch,,,,,0,0,watch,低,Citi降目标/Zinsner供应,周一盘前重估,0,0,,no_trade,强制分析观望,leehotpot@outlook.com,2026-12-13T13:10:00Z

@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-13",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-13T09:00:00+08:00",
+  "report_type": "market_closed_sunday",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周日美股现货休市；上一现货日为 2026-12-11（周五）。",
+  "market_overview": {
+    "last_cash_session": "2026-12-11",
+    "sp500_close": 7066.17,
+    "sp500_change_pct_session": 0.28,
+    "nasdaq_close": 23587.96,
+    "nasdaq_change_pct_session": 1.09,
+    "nq_futures_close": 26322.5,
+    "es_futures_close": 7068.75,
+    "qqq_close": 640.57,
+    "soxx_close": 133.75,
+    "soxx_change_pct_session": 3.89,
+    "vix_close": 23.25,
+    "us10y_pct": 4.883,
+    "dxy_close": 105.51,
+    "tech_sentiment": "周五技术性反弹，但周线仍偏空；AI 融资与加息预期压制风险偏好，小账户继续以风控不达标为主因观望。"
+  },
+  "events_today": [
+    "今日为周日，无美股现货交易。",
+    "盘前/盘后盘口流动性有限，不据此挂单。",
+    "下周一 12/14 起进入财报密集周（ORCL 周一盘后、MU 周四盘后等，来源 Earnings Whispers / Investing.com）。"
+  ],
+  "technique_research": [
+    {
+      "name": "PMH Break（盘前高突破）",
+      "source": "The Trade Method, 2026-12-11",
+      "principle": "需真实催化剂+开盘高于昨高+2 分钟收盘突破盘前高且放量。",
+      "applicable": "no",
+      "notes": "周日休市无法执行；留待周一有 catalyst 时再匹配。"
+    },
+    {
+      "name": "Gap-and-Go vs Gap-Fill",
+      "source": "Hollow Point Trading, 2026-12-08",
+      "principle": "开盘前用 5 分钟结构区分延续与回补，宏观日缩小仓位。",
+      "applicable": "no",
+      "notes": "周末不适用；上周 CPI/FOMC 冲击后仍需周一开盘确认。"
+    },
+    {
+      "name": "盘前区间 Sweep 复盘",
+      "source": "TradingView josseliani, 2026-12-07 至 12-11",
+      "principle": "教育性质回顾盘前高低扫单指标，非自动信号。",
+      "applicable": "filter_only",
+      "notes": "仅作周一盘前准备，本周不强行套用反转形态。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "休市；下周 ORCL/MU 等财报前 IV 抬升风险，继续禁止买入期权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": null,
+      "support": [52.9, 53.18, 51.28],
+      "resistance": [55.22, 55.35, 58.51],
+      "notes": "12/11 收 $54.65（+2.57%），低 $52.90 / 高 $55.22。12/10 Citi 目标价降至 $90 仍维持 Buy；CFO Zinsner 强调 AI 服务器 CPU 供不应求至 2027H2（Benzinga/Yahoo 12/10–11）。3 股若止损设于 $52.90、目标 $55.22，预测盈利约 $7.7、风险约 $5.3，但盈亏比约 1.45 < 1.5，且宏观/板块仍弱，故观望。",
+      "technique_basis": "FinanceFeeds 2026-12-11 枢轴 $53–$56 区间 — 休市仅观察，未采纳 Kicker 做空"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "notes": "12/11 收 $127.53（+1.56%），低 $123.88；周线仍约 -8%。2 股止损至 $123.88 风险约 $7.3，至日内高 $128.92 盈利约 $2.8，RR<1.5。",
+      "technique_basis": "Reuters/CNBC AI 融资担忧 — 反弹未确认趋势反转"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "notes": "12/11 收 $640.57；1 股止损至 $631.68 风险 $8.89，至 $645.28 盈利 $4.71，RR 不足 1.5。"
+    }
+  ],
+  "final_recommendation": "休市空仓",
+  "final_recommendation_detail": "今日不可交易。维持空仓；不预挂周一委托。",
+  "follow_up": [
+    "周一 09:00 出《今晚操作早报》，结合 ORCL 财报预期与盘前量价重算。",
+    "今晚 21:00 仍为周日休市，不开仓计划。",
+    "今日未找到可变成挂单的高置信度技巧匹配；以常规风控框架执行。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；当前近 5 日成交型日内 0 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-13T13:08:00Z",
+  "status": "closed_no_trade",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "confidence": "高",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
