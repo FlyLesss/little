@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-14",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-14T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open_tonight",
+  "market_overview": {
+    "last_cash_session": "2026-12-11",
+    "nasdaq_change_pct_session": 1.09,
+    "sp500_change_pct_session": 0.28,
+    "nq_futures_approx": 26418,
+    "nq_futures_change_pct_approx": 0.36,
+    "es_futures_approx": 7132.5,
+    "qqq_close": 640.57,
+    "soxx_close": 133.75,
+    "nvda_close": 127.53,
+    "intc_close": 54.65,
+    "vix_approx": 23.3,
+    "us10y_pct": 4.88,
+    "dxy_approx": 105.5,
+    "tech_sentiment": "周五现货反弹但 AI/利率疑虑未消退；ORCL 盘后财报与 PPI 将主导本周情绪。"
+  },
+  "events_today": [
+    "ORCL 盘后财报（Earnings Whispers 2026-12-14，盘后 AMC）",
+    "美东时段 Fed 圣路易斯主席 Musalem CNBC 讲话（Investing.com 2026-12-14）",
+    "本周 PPI（12/15）、G20 迈阿密、欧央行/英国央行/日本央行决议",
+    "Anthropic 约 3.03 亿股 IPO 限售解禁自 12/15 起（Reuters/Investing.com 2026-12-14）",
+    "本周 MU（12/17）等半导体财报"
+  ],
+  "technique_research": [
+    {
+      "name": "Failed Breakdown 过滤",
+      "source": "Trade Companion / Hollow Point，2026-12-07 至 12-10 语境",
+      "principle": "未收复关键前高前，反弹视为修复而非趋势反转。",
+      "applicable": "filter_only",
+      "notes": "NVDA 周五收 127.53，仍远低于 12 月初 138+ 区间；不宜 Gap-and-Go 追多。"
+    },
+    {
+      "name": "周五高点阻力过滤",
+      "source": "Quant_Systems / 盘面结构，2026-12-11",
+      "principle": "半日/弱量反弹逼近前高时缩小仓位或观望。",
+      "applicable": "filter_only",
+      "notes": "QQQ 周五高 645.28，低于 12/09 FOMC 前区间。"
+    },
+    {
+      "name": "Gamma / Put Wall 观察",
+      "source": "Borearis，2026-12-13",
+      "principle": "指数期权墙位附近易产生假突破；需等 5 分钟收盘确认。",
+      "applicable": "no",
+      "notes": "盘前尚未开盘，21:00 档再用实价复核。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "ORCL 当日盘后财报，SPX Lens 2026-12-14 定价约 ±15% 隐含波动；IV rank 偏高，禁止买入期权（IV crush 风险）。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": null,
+      "support": [52.9, 54.23, 53.52],
+      "resistance": [55.6, 56.26, 56.91],
+      "notes": "周五 RTH 收 $54.65（高 $55.22，低 $52.90）。Zinsner 12/09 Barclays：供给仍是瓶颈、PC 市场疲弱（Investing.com）。3 股、止损至 $52.90、目标 $56.26 时盈亏比约 0.5，不满足 1.5。",
+      "technique_basis": "TradingPedia 2026-12-14 支点盘整 — 仅观察，不挂单"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "周五收 $127.53。2 股止损至日低 $123.88 风险约 $7.3，但目标仅用 $128.92 高时盈亏比 <1。出口管制听证本周仍在日历。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "周五收 $640.57；1 股止损至 $631.68 日低风险 $8.9，目标 $645.28 盈亏比不足。"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "空仓。盘前尚未开始，不预挂开盘追涨单；21:00 档用盘前价复核。",
+  "follow_up": [
+    "21:00 开盘前最终建议复核 NQ 26360-26365 与 ORCL 盘后波动外溢。",
+    "未采用 Gap-and-Go、未确认 Kicker。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；当前近 5 日成交型日内 0 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-13T17:03:00Z",
+  "status": "premarket_watch",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
