@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-14,0900,INTC,观望,,,,,0,0,watch,中,ORCL AMC+轻宏观,21:00盘前重估,0,,,premarket_only,强制分析-需收复57.68,leehotpot@outlook.com,2026-12-14T01:03:22Z
+2026-12-14,0900,NVDA,观望,,,,,0,0,watch,低,AI情绪+半导体反弹,123.88/128.92,0,,,premarket_only,RR不达标,leehotpot@outlook.com,2026-12-14T01:03:22Z
+2026-12-14,0900,QQQ,观望,,,,,0,0,watch,中,期货+0.4%,640 put wall,0,,,premarket_only,指数确认后再说,leehotpot@outlook.com,2026-12-14T01:03:22Z
+2026-12-14,0900,ORCL,观望,,,,,0,0,avoid_intraday_until_print,低,盘后财报IV高,不碰期权,0,,,premarket_only,仅事件观察,leehotpot@outlook.com,2026-12-14T01:03:22Z

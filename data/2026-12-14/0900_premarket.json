@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-14",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-14T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_overview": {
+    "last_cash_session": "2026-12-11",
+    "sp500_close": 7066.17,
+    "sp500_change_pct_session": 0.28,
+    "nasdaq_close": 23587.96,
+    "nasdaq_change_pct_session": 1.09,
+    "nq_futures": 26418.25,
+    "nq_futures_change_pct": 0.36,
+    "es_futures": 7106.25,
+    "es_futures_change_pct": 0.53,
+    "qqq_close": 640.57,
+    "qqq_after_hours": 642.46,
+    "soxx_close": 133.75,
+    "soxx_change_pct_session": 3.89,
+    "vix": 23.3,
+    "vix_change_pct": -11.4,
+    "us10y_pct": 4.88,
+    "dxy": 105.5,
+    "wti_usd": 77.54,
+    "tech_sentiment": "周五半导体强劲反弹但全周仍深跌；周日夜期货温和走高，AI融资与Oracle信用担忧未消退。"
+  },
+  "last_session_review": {
+    "summary": "美东 12/11 周五：标普 +0.28%、纳指 +1.09%、道指 -0.31%；半导体指数约 +4.2% 部分收复周四暴跌。油价大跌缓和通胀担忧，但全周标普约 -3.2%、纳指约 -2.5%。",
+    "notable_moves": [
+      "NVDA 收 127.53（+1.56%），高 128.92 / 低 123.88；仍显著低于 12/9 前高区间。",
+      "INTC 收 54.65（+2.57%），自 52.90 低点反弹，但未收复 57.68 破位位。",
+      "QQQ 收 640.57（+1.26%），日内高 645.28；盘后约 642.46。",
+      "周四 CPI 偏弱（环比 -0.1%）未能扭转 12/9 FOMC 加息与鹰派点阵图带来的避险情绪。"
+    ]
+  },
+  "events_today": [
+    "美东 12/14 周一：宏观日历偏轻（Last Guard Finance 称约 3 项次要数据）；一名美联储官员公开讲话。",
+    "盘后（约 16:00 ET 后）：Oracle（ORCL）财年 Q2 财报与电话会——云增速、CapEx、FCF 与债务为市场焦点（TradingKey / EarningsWatcher，2026-12-11）。",
+    "地缘：G20 期间特朗普与习近平会晤，市场关注芯片/AI 出口限制是否续期（Bloomberg / swissinfo，2026-12-14）。",
+    "本周前瞻：周二 PPI、周三零售销售；周四 MU、Accenture 等财报；日欧英央行政策周。"
+  ],
+  "technique_research": [
+    {
+      "name": "Failed Breakdown（假跌破收回）",
+      "source": "Trade Companion (Hollow Point)，2026-12-13",
+      "principle": "指数急跌后扫清前低再收回，机构吸筹；需收复失败前支撑架才能延续。",
+      "applicable": "filter_only",
+      "match_tickers": ["ES", "QQQ"],
+      "notes": "ES 隔夜曾扫 6994 后反弹，但 7210–7215 仍未收复；小账户不在 09:00 无盘前量时追单。"
+    },
+    {
+      "name": "区间周阻力测试（第三腿下行框架）",
+      "source": "Quant_Systems / TradingView ES1!，2026-12-13",
+      "principle": "更高周期偏空时，反弹至周五高点/周一二失败高点附近易遇卖压。",
+      "applicable": "yes",
+      "match_tickers": ["QQQ", "NVDA"],
+      "notes": "适用于今晚若高开冲高但量不足的冲高回落过滤，非开盘盲点。"
+    },
+    {
+      "name": "期权 Put Wall / Gamma 翻转",
+      "source": "AgentMart / Borearis，2026-12-12 至 2026-12-14",
+      "principle": "现货收于 7,300 gamma 翻转下方时对冲流放大波动；7,000 附近为期权墙。",
+      "applicable": "partial",
+      "match_tickers": ["SPX", "QQQ"],
+      "notes": "指数级风控背景；QQQ put wall 参考约 640（Squawkflow 12/11），突破需放量确认。"
+    }
+  ],
+  "technique_not_adopted": [
+    "Gap-and-Go：周日 20:00 ET 期货刚 reopen，无 04:00 盘前缺口确认。",
+    "看跌/看涨 Kicker：周五收阳反弹，非缺口情绪逆转形态，置信度低。",
+    "ORCL 财报方向性买入期权：IV rank 约 85–87，预期波动 ±14.7%，违反财报前高 IV 约束。"
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "ORCL 今晚 AMC 财报，IV 处于年内高位（EarningsWatcher / Barchart，2026-12-11）；仅允许买入期权且权利金≤$20，禁止卖权；今日不建议任何期权单。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 54.81,
+      "support": [52.9, 52.08, 53.29],
+      "resistance": [55.61, 57.68, 60.86],
+      "notes": "12/11 RTH 收 54.65（低 52.90）；低于 SMA20 约 56.93（Lord of TA）。收复 57.68 前结构仍偏空。",
+      "technique_basis": "TickerLevels 2026-12-11：52.08 支撑守住但需收复 57.68；JournalArta 枢轴 P=54.26 仅观察"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "support": [123.88, 125.08, 127.0],
+      "resistance": [128.92, 132.0, 134.39],
+      "notes": "初步区间：若盘前站稳 127.5+ 再看突破 129；2 股、止损放 123.88、目标仅 128.92 时盈亏比<1。1×日内波幅止损风险常>$20。",
+      "technique_basis": "Quant_Systems 2026-12-13 周五高点阻力过滤 + Trade Companion Failed Breakdown 未收复关键架"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "support": [631.68, 640.0, 7049],
+      "resistance": [645.28, 650.0, 659.77],
+      "notes": "1 股止损至 631.68（周五低）风险约 $9–11，但合理日内目标距现价不足 1.5R。等 04:00 盘前量与 ORCL 日内指引。",
+      "technique_basis": "Borearis 2026-12-14 SPX 转折 7143.9 下方偏空；Squawkflow 12/11 put wall 640"
+    },
+    {
+      "ticker": "SOXX",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收 133.75；7 股×约 1.5 美元止损即超 $15 杠杆 ETF 阈值，仅观察。"
+    },
+    {
+      "ticker": "ORCL",
+      "direction": "观望（财报波动）",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_intraday_until_print",
+      "notes": "盘后财报；期权隐含 ±14.7%（EarningsWatcher 12/11）。小账户日内不赌财报漂移。"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "不预挂开盘单。写稿时美东仍为周日约 20:00，周一 04:00 盘前未开始；期货小幅高开不足以满足「风险≤$20 且盈亏比≥1.5:1」。今晚 21:00 用盘前价出最终档。",
+  "follow_up": [
+    "21:00 北京时间最终建议：复核盘前 NVDA/QQQ/INTC 价量与 ORCL 日内走弱是否拖累云板块。",
+    "ORCL AMC：关注云收入增速、FCF、债务与 CapEx 指引；IV crush 仅影响期权，不影响正股是否观望。",
+    "未采用 Gap-and-Go/Kicker 主动挂单——缺盘前确认；Failed Breakdown 框架仅作过滤。",
+    "关键位：NVDA 123.88 / 128.92；INTC 52.90 / 57.68；QQQ 631.68 / 645.28；ES 7000 / 7210 区域（指数背景）。"
+  ],
+  "pdt_reminder": "账户本金 $1,000 (<$25,000)：5 个交易日内最多 3 次日内往返；近 5 个成交日假设日内交易 0 次，今晚仍应避免无计划第 4 次回转。",
+  "predicted_profit": 0,
+  "actual_profit": null,
+  "confidence": "中",
+  "events_today": "轻宏观；ORCL AMC 财报；G20 芯片贸易头条；本周 PPI/零售销售",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-14T01:03:22Z",
+  "status": "premarket_watch_no_trade",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
