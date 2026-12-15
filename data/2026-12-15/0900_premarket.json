@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-15",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-15T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_overview": {
+    "nq_futures_pct": 0.24,
+    "es_futures_pct": 0.2,
+    "qqq_close": 631.8,
+    "soxx_close": 129.36,
+    "vix": 24.61,
+    "us10y_pct": 4.859,
+    "dxy": 105.93,
+    "tech_sentiment": "周一现货收跌；ORCL 盘后财报超预期抬高盘前期货，但 VIX 仍处 24+ 偏高区间，小账户不宜追价。"
+  },
+  "events_today": [
+    "08:30 ET 美国 11 月 PPI 及 Empire State 制造业指数",
+    "09:00 ET FOMC 理事 Bowman 讲话",
+    "当日 Fed 官员 Williams 等讲话",
+    "盘前 ORCL FQ2 beat 与 FQ3 指引上修（Reuters/Investing.com 2026-12-15）",
+    "盘后 HEI、NDSN、WOR 财报"
+  ],
+  "technique_research": [
+    {
+      "name": "Failed Breakdown 观察过滤",
+      "source": "Hollow Point Trading, 2026-12-14",
+      "principle": "周一 NQ 冲高回落收在低部，反弹需收复关键结构才做多。",
+      "applicable": "filter",
+      "notes": "盘前未开始，不预挂突破单。"
+    },
+    {
+      "name": "PPI + 负 Gamma 不猜中间",
+      "source": "asleepace / 宏观日历摘要, 2026-12-15",
+      "principle": "宏观数据公布前后缩小敞口，避免在 choke 区间猜方向。",
+      "applicable": "yes",
+      "notes": "08:30 PPI 前保持空仓。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "ORCL 财报催化日；IV 环境不适合买入期权；仅买入 Call/Put 且权利金≤$20 规则下无合格建议。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "notes": "昨收 $51.86；BoA 12/14 下调目标价至 $60。技术面仍处多条均线下方。21:00 档用盘前价复核。",
+      "technique_basis": "TradingPedia 支点过滤 — 未确认收复 $53.25 前不交易"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "盘前尚未开始，仅列事件与观察清单；不预挂买单。",
+  "follow_up": ["21:00 用盘前价与 PPI 后盘面复核 RR 与股数"],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；近 5 日成交型日内 0 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-15T01:08:00Z",
+  "status": "premarket_watch",
+  "predicted_profit": 0,
+  "actual_profit": null,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}

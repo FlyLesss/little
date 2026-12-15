@@ -1,0 +1,7 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-15,2100,INTC,watch,,,,,0,0,watch,中低,PPI+Bowman+ORCL beat,守54.73/破51.13,0,,,watch_only,强制分析-观望,leehotpot@outlook.com,
+2026-12-15,2100,QQQ,long,637.00,650.17,628.67,650.17,1,637.00,conditional_long,中,PPI 08:30+OR 确认,PPI热则取消,13.17,,1.58,pending_trigger,首选计划,leehotpot@outlook.com,
+2026-12-15,2100,MSFT,long,431.00,438.18,427.95,438.18,2,862.00,conditional_long_alt,中,PPI+超卖反弹,与QQQ二选一,14.36,,2.35,pending_trigger,备选,leehotpot@outlook.com,
+2026-12-15,2100,ORCL,watch,,,,,0,0,no_chase,低,财报 beat 盘前+4%,不追跳空,0,,,no_trade,,leehotpot@outlook.com,
+2026-12-15,2100,NVDA,watch,,,,,0,0,watch,低,出口管制消息,121.55支撑,0,,,watch_only,,leehotpot@outlook.com,
+2026-12-15,2100,NET,watch,,,,,0,0,no_chase,低,86亿合同跳空,仓位过大,0,,,no_trade,,leehotpot@outlook.com,
