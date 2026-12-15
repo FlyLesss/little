@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-15,0900,INTC,watch,,,52.00,55.30,0,0,watch,低,PPI+Anthropic解禁+ORCL盘后,21:00盘前重算,0,,,premarket_only,强制分析-周一收51.86盘后52.18,leehotpot@outlook.com,2026-12-15T01:08:00Z
+2026-12-15,0900,NVDA,watch,,,124.50,133.25,0,0,watch,低,PPI 8:30 ET,收复127.5再看,0,,1.5_conditional,premarket_only,8股达标但风险>20,leehotpot@outlook.com,2026-12-15T01:08:00Z
+2026-12-15,0900,QQQ,watch,,,628.00,643.00,0,0,watch,低,PPI+负Gamma,failed breakout过滤,0,,1.5_sketch,premarket_only,不预挂,leehotpot@outlook.com,2026-12-15T01:08:00Z
+2026-12-15,0900,ORCL,watch,,,97.50,105.00,0,0,watch,低,财报盘后,Capex/FCF风险,0,,,premarket_only,Gap未确认,leehotpot@outlook.com,2026-12-15T01:08:00Z
