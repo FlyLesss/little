@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-16T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "note": "本文件于 21:00 批次一并入库；早间行情引用美东 12/15 收盘及 12/16 盘前早期报价。",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_overview": {
+    "sp500_prior": "约 6,893（-1.30%）",
+    "nasdaq_prior": "约 23,106（-0.87%）",
+    "nvda_close": 119.22,
+    "qqq_close": 626.53,
+    "soxx_close": 128.4,
+    "vix_close": 25.4,
+    "us10y_pct": 4.84,
+    "dxy": 105.81,
+    "overnight_tone": "周二 Risk-off 延续；盘后 Oracle 营收指引偏强但日内仍收跌；盘前芯片反弹。"
+  },
+  "events_today_preview": [
+    "11 月零售销售 08:30 ET",
+    "JBL/ABM/TTC 等公司财报",
+    "Fed 官员讲话（Bowman 等）"
+  ],
+  "technique_research": [
+    {
+      "name": "数据公布前空仓/限价等待",
+      "source": "本仓历史框架 + BIT.com 突破确认",
+      "applicable": "yes"
+    }
+  ],
+  "preliminary_recommendation": "观望",
+  "candidates_summary": "初步无满足 风险≤$20 且 R:R≥1.5 的市价入场；INTC 强制行=观望。",
+  "email_sent_to": "omitted-public-repo"
+}
