@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-17",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-17T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open_tonight",
+  "us_session_date": "2026-12-17",
+  "beijing_open_time": "22:30",
+  "market_overview": {
+    "sp500_prior_close": 6974.08,
+    "sp500_change_pct": 1.17,
+    "nasdaq_prior_close": 23448.5,
+    "nasdaq_change_pct": 1.48,
+    "nq_futures_change_pct_approx": 1.76,
+    "es_futures_change_pct_approx": 1.82,
+    "qqq_close": 638.94,
+    "soxx_close": 136.84,
+    "vix_close": 23.75,
+    "us10y_pct": 4.895,
+    "dxy_close": 106.58,
+    "tech_sentiment": "期货普涨、半导体情绪偏暖；MU 盘后财报与出口管制听证抬升波动预期，小账户默认不追跳空。"
+  },
+  "events_today": [
+    "美东 09:00：商务部长 Lutnick 半导体出口管制听证会（路透社 2026-12-17）",
+    "美东 08:30：11 月零售销售（Schwab Network 2026-12-17 日程）",
+    "盘后：Micron (MU) 财报",
+    "盘前：Accenture (ACN) 等业绩/指引（财经媒体焦点）",
+    "美联储官员 Waller、Williams 讲话（市场观望利率路径）"
+  ],
+  "technique_research": [
+    {
+      "name": "回踩承接+量价不追高",
+      "source": "76hw / 长桥社群摘要（早报检索，2026-12-17）",
+      "principle": "强势开盘后需缩量回踩前低或 VWAP 再入场，避免追第一根阳线。",
+      "applicable": "INTC_conditional",
+      "notes": "用于 INTC 条件回踩，不用于 NVDA/MU 盘前大涨标的。"
+    },
+    {
+      "name": "QQQ 关键价位过滤",
+      "source": "Littlebird / 早盘记忆（2026-12-17）",
+      "principle": "指数期货上涨但广度分化时，ETF 日内突破需放量确认。",
+      "applicable": "filter_only",
+      "notes": "QQQ 盘前约 +2%，仅观察不挂单。"
+    },
+    {
+      "name": "财报前 IV crush 风险",
+      "source": "Saxo / MarketChameleon MU 财报 IV 文章（2026-12-17）",
+      "principle": "MU 期权定价约 ±9% 预期波动，买入期权易被 IV 坍塌拖累。",
+      "applicable": "options_ban",
+      "notes": "禁止建议 MU/QQQ 财报相关买入期权。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "MU 盘后财报，隐含波动率高企；仅允许买入期权且权利金≤$20，今日不建议期权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "条件多",
+      "entry_price": 52.9,
+      "exit_price": 54.9,
+      "stop_loss": 51.58,
+      "take_profit": 54.9,
+      "shares": 3,
+      "position_size": 158.7,
+      "predicted_profit": 6.0,
+      "risk_usd": 3.96,
+      "risk_reward": 1.52,
+      "confidence": "中",
+      "recommendation": "conditional_long",
+      "premarket_price": 55.23,
+      "after_hours_price": 55.08,
+      "support": [51.58, 53.65, 54.51],
+      "resistance": [55.68, 56.5, 58.0],
+      "notes": "12/16 收 53.65，低 51.58；盘前约 55.23 不追价，仅限价回踩。",
+      "technique_basis": "76hw 回踩+量价 — 适用于开盘后回落测试 12/16 低点延伸区"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": 129.53,
+      "notes": "盘前约 +5%；追多止损 1×ATR 后 RR<1.5 或风险>$20。",
+      "technique_basis": "长桥不追高 — 未采用 Gap-and-Go"
+    },
+    {
+      "ticker": "MU",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_before_earnings",
+      "premarket_price": 823.09,
+      "notes": "盘后财报；盘前 +2.7%，日内 EVENT 风险高。",
+      "technique_basis": "IV crush 框架 — 禁止期权，股票日内仅观察"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中",
+      "recommendation": "watch",
+      "premarket_price": 651.53,
+      "notes": "1 股 ATR 止损风险往往 >$20；今晚开盘前不挂单。",
+      "technique_basis": "Littlebird 价位过滤"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "默认空仓；唯一备选为 INTC 限价回踩 52.90（未成交则全天观望）。",
+  "follow_up": [
+    "22:30 北京开盘观察 NVDA 是否高开低走。",
+    "MU 盘后财报与指引。",
+    "次日宏观数据（CPI/PPI 日历以官方为准）。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；近 5 日成交型日内 0 次。",
+  "email_sent_to": "omitted-public-repo",
+  "email_sent_at": "2026-12-17T01:03:00Z",
+  "status": "premarket_watch",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}

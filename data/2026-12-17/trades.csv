@@ -1,0 +1,10 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-17,0900,INTC,conditional_long,52.90,54.90,51.58,54.90,3,158.70,conditional_long,中,Lutnick听证;MU财报,回踩才挂单,6.00,,1.52,premarket_conditional,强制分析-盘前55.23不追,omitted-public-repo,2026-12-17T01:03:00Z
+2026-12-17,0900,NVDA,watch,,,,,0,0,watch,低,MU财报前情绪,高开后观察,0,,,premarket_only,盘前+5%不追,omitted-public-repo,2026-12-17T01:03:00Z
+2026-12-17,0900,MU,watch,,,,,0,0,avoid_before_earnings,低,盘后财报,IV高禁期权,0,,,premarket_only,仅观察,omitted-public-repo,2026-12-17T01:03:00Z
+2026-12-17,0900,QQQ,watch,,,,,0,0,watch,中,零售销售日,指数过滤,0,,,premarket_only,1股ATR风险过大,omitted-public-repo,2026-12-17T01:03:00Z
+2026-12-17,2100,INTC,conditional_long,52.90,55.50,51.58,55.50,3,158.70,conditional_limit_only,中,零售销售;Lutnick听证;MU财报,未回填则空仓,7.80,,1.97,conditional,21:00最终-限价52.90,omitted-public-repo,2026-12-17T13:06:00Z
+2026-12-17,2100,NVDA,watch,,,,,0,0,watch,低,板块领涨,防高开低走,0,,,no_trade,RR不达标,omitted-public-repo,
+2026-12-17,2100,AMD,watch,,,,,0,0,watch,低,连涨后盘前再涨,不追,0,,,no_trade,高价止损超标,omitted-public-repo,
+2026-12-17,2100,MU,watch,,,,,0,0,avoid_intraday,低,盘后财报,事件波动,0,,,no_trade,禁期权,omitted-public-repo,
+2026-12-17,2100,QQQ,watch,,,,,0,0,watch,中,期货普涨,价值区未确认,0,,,no_trade,观望,omitted-public-repo,
