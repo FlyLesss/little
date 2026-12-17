@@ -1,0 +1,7 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-17,0900,INTC,conditional_long,52.90,54.90,51.58,54.90,3,158.70,conditional_long,中低,Lutnick听证+MU财报盘后,21:00更新盘前价,6.00,,1.52,premarket_conditional,强制分析行-回踩触发才可,leehotpot@outlook.com,2026-12-17T01:12:00Z
+2026-12-17,0900,NVDA,watch,122.50,127.84,118.33,127.84,1,122.50,watch,低,Lutnick出口听证,仅观察不开仓价,5.34,,1.28,premarket_only,2股RR不足1.5,leehotpot@outlook.com,
+2026-12-17,0900,QQQ,watch,,,,,0,0,avoid_chase,低,宏观数据盘前,634-636回踩再评估,0,,,premarket_only,1股追高RR不达标,leehotpot@outlook.com,
+2026-12-17,0900,MU,watch,,,,,0,0,earnings_avoid,低,盘后财报,IV高禁止期权,0,,,observe_only,股价超本金买不起1股,leehotpot@outlook.com,
+2026-12-17,0900,AMD,watch,,,,,0,0,watch,低,芯片反弹次日,,0,,,premarket_only,止损×股数>20,leehotpot@outlook.com,
+2026-12-17,0900,SOXX,watch,,,,,0,0,watch,低,板块大涨,,0,,,premarket_only,合规RR仓位过重,leehotpot@outlook.com,
