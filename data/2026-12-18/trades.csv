@@ -1,0 +1,7 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-18,0900,INTC,long,56.20,59.50,54.90,59.50,3,168.60,conditional_long,中,密歇根10:00 ET;MU财报余波,21:00盘前复核,9.90,,2.54,premarket_conditional,GTC限价回踩;不追跳空,leehotpot@outlook.com,2026-12-18T01:12:00Z
+2026-12-18,0900,NVDA,watch,,,,,0,0,watch,低,MU映射;芯片听证,关注131.5支撑,0,,,premarket_only,禁止追12/17大阳线,leehotpot@outlook.com,2026-12-18T01:12:00Z
+2026-12-18,0900,QQQ,watch,,,,,0,0,watch,低,密歇根数据,期货26611结构,0,,,premarket_only,1股ATR风险>20,leehotpot@outlook.com,2026-12-18T01:12:00Z
+2026-12-18,0900,MU,avoid,,,,,0,0,avoid,低,财报盘后下跌,只观察不交易,0,,,premarket_only,高价股风险超限,leehotpot@outlook.com,2026-12-18T01:12:00Z
+2026-12-18,0900,SOXX,watch,,,,,0,0,watch,低,半导体板块,MU开盘指引,0,,,premarket_only,SOXL不合规,leehotpot@outlook.com,2026-12-18T01:12:00Z
+2026-12-18,0900,AMD,watch,,,,,0,0,watch,低,板块波动,同NVDA过滤,0,,,premarket_only,止损距离过大,leehotpot@outlook.com,2026-12-18T01:12:00Z
