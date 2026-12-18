@@ -5,3 +5,9 @@ date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,p
 2026-12-18,0900,MU,avoid,,,,,0,0,avoid,低,财报盘后下跌,只观察不交易,0,,,premarket_only,高价股风险超限,leehotpot@outlook.com,2026-12-18T01:12:00Z
 2026-12-18,0900,SOXX,watch,,,,,0,0,watch,低,半导体板块,MU开盘指引,0,,,premarket_only,SOXL不合规,leehotpot@outlook.com,2026-12-18T01:12:00Z
 2026-12-18,0900,AMD,watch,,,,,0,0,watch,低,板块波动,同NVDA过滤,0,,,premarket_only,止损距离过大,leehotpot@outlook.com,2026-12-18T01:12:00Z
+2026-12-18,2100,INTC,long,55.65,58.85,54.62,58.85,3,166.95,conditional_long,中低,witching;密歇根10:00;MU余波,取消56.20单;15:00ET后不加仓,9.60,,3.11,final_conditional,盘前57.04不追;仅更深回踩,leehotpot@outlook.com,2026-12-18T13:05:00Z
+2026-12-18,2100,NVDA,watch,,,,,0,0,watch,低,export听证,MU映射,0,,,final_flat,盘前136.49,leehotpot@outlook.com,2026-12-18T13:05:00Z
+2026-12-18,2100,QQQ,watch,,,,,0,0,watch,低,witching,观察663支撑,0,,,final_flat,禁期权,leehotpot@outlook.com,2026-12-18T13:05:00Z
+2026-12-18,2100,MU,avoid,,,,,0,0,avoid,低,财报,IV crush观察,0,,,final_flat,盘前812,leehotpot@outlook.com,2026-12-18T13:05:00Z
+2026-12-18,2100,MSFT,watch,,,,,0,0,watch,低,,抗跌观察,0,,,final_flat,未达RR,leehotpot@outlook.com,2026-12-18T13:05:00Z
+2026-12-18,2100,SOXX,watch,,,,,0,0,watch,低,MU拖累,145支撑,0,,,final_flat,,leehotpot@outlook.com,2026-12-18T13:05:00Z
