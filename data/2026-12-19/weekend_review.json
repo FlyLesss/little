@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-19",
+  "slot": "weekend_review",
+  "generated_at_beijing": "2026-12-19T09:00:00+08:00",
+  "report_type": "weekend_review",
+  "account_principal_usd": 1000,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周六美股现货休市；上一完整交易日为 2026-12-18（周五，四重 witching）。",
+  "market_overview": {
+    "last_cash_session": "2026-12-18",
+    "sp500_close": 7301.33,
+    "sp500_change_pct_session": 1.46,
+    "sp500_week_change_pct": 3.33,
+    "nasdaq_close": 24888.18,
+    "nasdaq_change_pct_session": 1.9,
+    "nasdaq_week_change_pct": 5.5,
+    "qqq_rth_close": 677.9,
+    "qqq_after_hours": 679.91,
+    "nvda_rth_close": 141.22,
+    "nvda_after_hours": 141.87,
+    "intc_rth_close": 58.8,
+    "intc_after_hours": 58.91,
+    "soxx_rth_close": 148.74,
+    "soxx_after_hours": 149.08,
+    "vix_close": 17.39,
+    "vix_week_change_pct": -25,
+    "us10y_pct": null,
+    "dxy": null,
+    "tech_sentiment": "周三起 AI/半导体逼空三连阳，周五在四重 witching 收盘仍普涨；VIX 回落至 17 一带，但 MU 指引与假期缩量周前不宜降低风控门槛。"
+  },
+  "week_in_review": {
+    "period": "2026-12-15（周一）至 2026-12-18（周五）",
+    "recommendation_slots": 8,
+    "summary": "7 档为观望/默认空仓；1 档为条件性 QQQ 轻仓多；多档 INTC GTC 限价未成交。",
+    "hypothetical_pnl_usd": -8.33,
+    "hypothetical_pnl_notes": "假设严格执行 12/15 21:00 QQQ 限价 637 / 止损 628.67：12/15 开盘价 637.32 触发成交，日内低 626.34 触及止损，亏损约 (637-628.67)×1=$8.33。INTC 各档回踩限价未触及（如 12/18 日内低 55.80 高于 55.65 限价）。",
+    "actual_trades": 0,
+    "cash_usd_assumed": 991.67,
+    "pdt_day_trades_last_5_days": 1,
+    "highlights": [
+      "NVDA 周涨约 +18.5%（收 141.22），周四单日 +11.75% 后周五续涨；SOXX 周涨约 +15.8%。",
+      "12/17 MU FQ1 创纪录但 FQ2 指引令存储链盘前承压；周五 MU 日内跌约 -6% 而未阻挡大盘普涨（TheStreet/AP 2026-12-18）。",
+      "12/18 四重 witching（媒体报道名义约 $7.6T）；标普创 4 月以来最佳三日连涨（AP 2026-12-18）。",
+      "全周仅 12/15 一档条件单在假设执行下勉强合规；其余时段小账户仍无法同时满足风险≤$20 与 RR≥1.5 的市价追单。"
+    ],
+    "weekly_change_rth_close_pct": {
+      "NVDA": 18.45,
+      "QQQ": 8.2,
+      "INTC": 14.56,
+      "SOXX": 15.84,
+      "AAPL": null,
+      "MSFT": null
+    },
+    "daily_rth_closes": {
+      "QQQ": {
+        "2026-12-15": 626.53,
+        "2026-12-16": 638.94,
+        "2026-12-17": 667.39,
+        "2026-12-18": 677.9
+      },
+      "NVDA": {
+        "2026-12-15": 119.22,
+        "2026-12-16": 123.28,
+        "2026-12-17": 137.77,
+        "2026-12-18": 141.22
+      },
+      "INTC": {
+        "2026-12-15": 51.32,
+        "2026-12-16": 53.65,
+        "2026-12-17": 58.59,
+        "2026-12-18": 58.8
+      },
+      "SOXX": {
+        "2026-12-15": 128.4,
+        "2026-12-16": 136.84,
+        "2026-12-17": 148.78,
+        "2026-12-18": 148.74
+      },
+      "SPX": {
+        "2026-12-15": null,
+        "2026-12-16": null,
+        "2026-12-17": 7196.6,
+        "2026-12-18": 7301.33
+      }
+    },
+    "slot_log": [
+      {
+        "date": "2026-12-15",
+        "slot": "2100",
+        "recommendation": "conditional_long_QQQ",
+        "outcome_hypothetical": "stopped_out",
+        "pnl_hypothetical_usd": -8.33
+      },
+      {
+        "date": "2026-12-16",
+        "slot": "0900",
+        "recommendation": "watch_empty",
+        "outcome_hypothetical": "no_trade",
+        "pnl_hypothetical_usd": 0
+      },
+      {
+        "date": "2026-12-16",
+        "slot": "2100",
+        "recommendation": "watch_empty",
+        "outcome_hypothetical": "no_trade",
+        "pnl_hypothetical_usd": 0
+      },
+      {
+        "date": "2026-12-17",
+        "slot": "0900",
+        "recommendation": "watch_empty_intc_conditional",
+        "outcome_hypothetical": "gtc_not_filled",
+        "pnl_hypothetical_usd": 0
+      },
+      {
+        "date": "2026-12-17",
+        "slot": "2100",
+        "recommendation": "watch_empty_intc_gtc_52.90",
+        "outcome_hypothetical": "gtc_not_filled",
+        "pnl_hypothetical_usd": 0
+      },
+      {
+        "date": "2026-12-18",
+        "slot": "0900",
+        "recommendation": "watch_empty_intc_gtc_56.20",
+        "outcome_hypothetical": "gtc_not_filled",
+        "pnl_hypothetical_usd": 0
+      },
+      {
+        "date": "2026-12-18",
+        "slot": "2100",
+        "recommendation": "watch_empty_intc_gtc_55.65",
+        "outcome_hypothetical": "gtc_not_filled",
+        "pnl_hypothetical_usd": 0
+      }
+    ]
+  },
+  "technique_research": [
+    {
+      "name": "四重 Witching 缩量收盘 / 勿追机械流",
+      "source": "Investing.com, 2026-12-18; Sharpe Terminal 研究, 2026-12-18",
+      "principle": "到期日成交量放大但指数波动未必大于常态；收盘竞价与 pin 位易假突破，宜避开最后 30–60 分钟新开仓。",
+      "applicable": "yes_filter",
+      "notes": "本周五收盘普涨符合“高量、常态波幅”；下周假期周继续默认不追尾盘。"
+    },
+    {
+      "name": "MU 财报后 IV Crush / 不追半导体阳线",
+      "source": "Prebell, 2026-12-18; OptionReality 框架（记忆）",
+      "principle": "龙头财报后近月 IV 坍塌且指引低于极端预期时，禁止买入期权并过滤追高现货。",
+      "applicable": "yes",
+      "notes": "本周已禁期权；下周无大型半导体财报但仍需防 MU 余波映射。"
+    },
+    {
+      "name": "标普 7000 双线企稳观察",
+      "source": "FOREX.com, 2026-12-18",
+      "principle": "急跌后收复 7000 视为多空分界，7200/7292 为上方阻力带；未放量突破前不做追涨市价单。",
+      "applicable": "filter_only",
+      "notes": "周五 SPX 7301 已远离 7000；小账户仍须单标的 RR 达标，不因指数强而放宽。"
+    },
+    {
+      "name": "Gap-and-Go / 未确认 Kicker",
+      "source": "—",
+      "principle": "—",
+      "applicable": "no",
+      "notes": "本周跳空多为逼空后冲高回落；未找到高置信度 Kicker 做空匹配，故未采用。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "周末无交易；下周假期周流动性偏薄，仍禁止卖权；无财报前一日 IV 可用低价 Call/Put 场景。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望（周末）",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中",
+      "recommendation": "watch",
+      "rth_close": 58.8,
+      "rth_low": 55.8,
+      "rth_high": 58.88,
+      "support": [55.8, 54.62, 53.65],
+      "resistance": [59.05, 61.28, 63.09],
+      "notes": "周五冲高回落收近高位；GTC 55.65 未成交。勒索传闻 12/21 截止（TickerFury 2026-12-15）——下周需盯新闻而非预埋市价单。",
+      "technique_basis": "Tradingpedia 枢轴回踩仅周中条件单；周末不预挂。"
+    }
+  ],
+  "final_recommendation": "周末空仓观望；不预挂周一开盘市价单。",
+  "predicted_profit_baseline_usd": 0,
+  "confidence": "高",
+  "events_today": [
+    "美股现货休市（周六）。"
+  ],
+  "next_week_calendar": [
+    {
+      "date": "2026-12-22",
+      "time_et": "09:30",
+      "event": "PAYX FQ2 财报（盘前）+ 电话会 09:30 ET",
+      "source": "StockTitan / EarningsQuant, 2026-12-18"
+    },
+    {
+      "date": "2026-12-22",
+      "time_et": "10:00",
+      "event": "Conference Board 12 月消费者信心指数",
+      "source": "StockTitan / FOREX.com, 2026-12-18"
+    },
+    {
+      "date": "2026-12-24",
+      "time_et": "13:00",
+      "event": "美股提前收盘（平安夜）",
+      "source": "StockTitan 市场假期表, 2026-12-18"
+    },
+    {
+      "date": "2026-12-25",
+      "time_et": "全日",
+      "event": "圣诞节休市",
+      "source": "StockTitan, 2026-12-18"
+    }
+  ],
+  "next_week_watchlist": [
+    {
+      "ticker": "QQQ",
+      "reason": "连涨后靠近 678–680 阻力；假期周假突破风险高，仅考虑回踩+RR 达标限价。"
+    },
+    {
+      "ticker": "NVDA",
+      "reason": "周内 +18% 后 RSI 升温；禁止无止损追多，观察 134.57（周五低）与 141.72（高）。"
+    },
+    {
+      "ticker": "INTC",
+      "reason": "强制跟踪；下周 12/21 网络安全传闻节点 + 55.80 周五低点支撑。"
+    },
+    {
+      "ticker": "SOXX",
+      "reason": "相对 SOX 指数周五仅 +0.14%（TheStreet 2026-12-18）；板块内部分化，杠杆 ETF 仍须风险≤$15。"
+    },
+    {
+      "ticker": "MU",
+      "reason": "财报余波；盘前大跌后若再狙击需等 IV 与指引消化，本周已回避。"
+    }
+  ],
+  "follow_up": [
+    "周一 2026-12-22 北京 21:00 再出开盘前最终建议；22:30 冬令时开盘。",
+    "PDT：假设上周仅 1 次日内止损，仍有 2 次额度，假期周不建议为追目标强行日内。",
+    "未采用 Gap-and-Go：指数三连阳后环境偏追涨，不符合小账户“先止损再仓位”纪律。"
+  ],
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益；您可能损失全部本金。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-19T09:02:00+08:00",
+  "status": "published",
+  "notes": "行情收盘来源：stockanalysis.com / AP / CNBC / TheStreet，截至 2026-12-18 美东收盘。"
+}

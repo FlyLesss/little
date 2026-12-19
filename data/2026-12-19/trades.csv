@@ -1,0 +1,3 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-19,weekend_review,QQQ,long,637,628.67,628.67,650.17,1,637,hypothetical_stopped,medium,"Week review 12/15 2100 slot","Holiday week watch RR",13.17,-8.33,1.58,hypothetical,"Assumes 12/15 RTH fill at limit 637 and stop 628.67 hit (low 626.34 per Yahoo)",leehotpot@outlook.com,2026-12-19T09:02:00+08:00
+2026-12-19,weekend_review,INTC,watch,,,,,0,0,watch,medium,"INTC Fri close 58.80","No GTC fill 55.65 on 12/18",0,0,,no_trade,"Weekend no new orders",leehotpot@outlook.com,2026-12-19T09:02:00+08:00
