@@ -1,0 +1,7 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-19,weekend_review,MARKET,休市,,,,,0,0,closed_no_trade,高,周六休市;上一交易日2026-12-18,周一09:00早报;12/22 PAYX,0,,,closed,周末复盘,omitted-public-repo,2026-12-19T09:02:00+08:00
+2026-12-19,weekend_review,INTC,观望,,,,,0,0,watch,中,周六休市,下周一盘前再评,0,,,closed,强制行;周五收58.80,omitted-public-repo,2026-12-19T09:02:00+08:00
+2026-12-19,2100,MARKET,休市,,,,,0,0,closed_no_trade,高,周六现货休市;无盘前,2026-12-21开盘;12/22宏观,0,,,closed,不设买卖止损价,omitted-public-repo,2026-12-19T21:03:00+08:00
+2026-12-19,2100,INTC,观望,,,,,0,0,watch,中,周六休市,56.45/55.80支撑,0,,,closed,强制行;RR未计算,omitted-public-repo,2026-12-19T21:03:00+08:00
+2026-12-19,2100,QQQ,观望,,,,,0,0,watch,低,周六休市,假期周假突破风险,0,,,closed,ATR风险>20,omitted-public-repo,2026-12-19T21:03:00+08:00
+2026-12-19,2100,NVDA,观望,,,,,0,0,avoid,低,周六休市,逼空后波动观察,0,,,closed,小账户难合规仓位,omitted-public-repo,2026-12-19T21:03:00+08:00
