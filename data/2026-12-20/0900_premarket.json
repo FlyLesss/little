@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-20",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-20T09:00:00+08:00",
+  "report_type": "market_closed_sunday",
+  "account_principal_usd": 1000,
+  "assumed_cash_usd": 991.67,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周日美股现货休市；上一现货日为 2026-12-18（周五）。",
+  "market_overview": {
+    "last_cash_session": "2026-12-18",
+    "sp500_close": 7301.33,
+    "sp500_change_pct_session": 1.46,
+    "nasdaq_close": 24888.18,
+    "nasdaq_change_pct_session": 1.92,
+    "nq_futures_snapshot": 28118.25,
+    "es_futures_snapshot": 7372.0,
+    "qqq_close": 677.9,
+    "soxx_close": 148.74,
+    "vix_close": 17.39,
+    "us10y_pct": 4.979,
+    "dxy_snapshot": 106.441,
+    "tech_sentiment": "周五三连阳反弹，VIX 回落至 17 附近；MU 财报指引拖累存储情绪，SOXX 全日仅小幅收高；小账户仍以风控不达标为主因观望。"
+  },
+  "events_today": [],
+  "events_next_week": [
+    "2026-12-22（周一）盘前 PAYX 财报；10:00 ET 密歇根消费者信心终值（若公布）。",
+    "2026-12-24（周三）美股提前收盘（平安夜）。",
+    "2026-12-25（周四）圣诞节休市。",
+    "假日周流动性偏薄，避免为第一根跳空预挂无条件单。"
+  ],
+  "technique_research": [
+    {
+      "name": "假日周不追第一跳（GNOUP 框架）",
+      "source": "GNOUP / 事件周风控笔记（对照 2026-12-07 同类环境）",
+      "principle": "非交易日与薄流动性周不宜把周五收盘情绪外推为周一开盘战术。",
+      "applicable": "filter_only",
+      "notes": "周日无盘前成交；周一 09:00 早报用有量盘前价重估。"
+    },
+    {
+      "name": "Pivot / 支撑阻力待周一确认",
+      "source": "Trading Plan Club pivot 框架（常规日内）",
+      "principle": "枢轴位需当日成交量确认，周末静态价位仅作观察。",
+      "applicable": "filter_only",
+      "notes": "INTC 55.80–58.88、NVDA 134.57–141.72 为 12/18 区间，非挂单。"
+    },
+    {
+      "name": "RSI<30 盲买统计劣势",
+      "source": "SEPT Investing, 2026-12-14 更新",
+      "principle": "5 分钟 RSI 上穿 30 的单纯买入在 2017–2026 回测平均为负期望。",
+      "applicable": "no",
+      "notes": "未采用为周一预设策略；需叠加催化剂与 K 线确认。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "休市；12/22 PAYX 财报前 IV 环境不确定，继续禁止买入期权（IV crush 风险）。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 58.86,
+      "after_hours_source": "CNBC 12/18 盘后",
+      "support": [55.8, 54.62, 54.87],
+      "resistance": [58.88, 60.19, 62.5],
+      "notes": "现货收 $58.80（低 $55.80，高 $58.88）；无 12/20 公司新稿。假设 3 股、止损至 12/18 低、目标仅至 $61.50，最大风险约 $9 但盈亏比约 0.9<1.5，不满足硬门槛。",
+      "technique_basis": "Pivot 待周一确认 — 周末仅观察"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "after_hours_price": 141.77,
+      "after_hours_source": "CNBC 12/18 盘后",
+      "notes": "收 $141.22（低 $134.57）；三连阳反弹但仍需周一有量确认。周日不设日内单。",
+      "technique_basis": "Investing.com 2026-12-17 超跌反弹需宏观共振 — 周末未采用"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "notes": "收 $677.90（低 $663.33）。1 股以 12/18 全日波幅止损风险远超 $20。假设上周 QQQ 条件单已止损，现金记 $991.67。"
+    }
+  ],
+  "final_recommendation": "休市空仓",
+  "final_recommendation_detail": "今日不可交易。维持空仓；不预挂周一无条件委托。",
+  "follow_up": [
+    "下周一（12/21）22:30 北京冬令时开盘；09:00 再出《今晚操作早报》。",
+    "关注 MU 出口管制/中国需求指引对 SOXX 的周一盘前定价。",
+    "今日未找到高置信度技巧匹配，建议以常规风控框架执行。"
+  ],
+  "pdt_reminder": "账户 <$25,000：5 个交易日内最多 3 次日内交易；假设近 5 日成交型日内 1 次（上周 QQQ 条件单），日内另有预算但需先满足 RR。",
+  "email_sent_to": "omitted-public-repo",
+  "email_sent_at": "2026-12-20T01:10:00Z",
+  "status": "closed_no_trade",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "confidence": "高",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}

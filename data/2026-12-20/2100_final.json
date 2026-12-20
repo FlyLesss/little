@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-20",
+  "slot": "2100",
+  "generated_at_beijing": "2026-12-20T21:00:00+08:00",
+  "report_type": "market_closed_sunday",
+  "account_principal_usd": 1000,
+  "assumed_cash_usd": 991.67,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周日美股现货休市；「开盘前最终建议」档确认：今晚不开仓、不设执行价。",
+  "market_overview": {
+    "last_cash_session": "2026-12-18",
+    "sp500_close": 7301.33,
+    "nasdaq_close": 24888.18,
+    "nq_futures_snapshot": 28118.25,
+    "es_futures_snapshot": 7372.0,
+    "qqq_close": 677.9,
+    "soxx_close": 148.74,
+    "vix_close": 17.39,
+    "us10y_pct": 4.979,
+    "dxy_snapshot": 106.441,
+    "tech_sentiment": "指数三连阳后恐惧指数回落；存储链受 MU 指引扰动。周末期货价仅供周一盘前对照，不构成交易触发。"
+  },
+  "events_today": [],
+  "events_tomorrow_and_week": [
+    "2026-12-21（周一）下一现货时段；北京时间 22:30 开盘（冬令时）。",
+    "2026-12-22 盘前 PAYX 财报（FlashAlpha / OptionsSkew 隐含波动偏大，小账户不买期权）。",
+    "2026-12-24 美股提前收盘；12/25 圣诞节休市。"
+  ],
+  "technique_research": [
+    {
+      "name": "超跌反弹需催化剂 + RSI 拐头（非盲买）",
+      "source": "Investing.com, 2026-12-17（MSTR 盘前案例）",
+      "principle": "RSI 近 30 叠加宏观 risk-on 与个股催化剂时可出现反抽，但高 beta 标的波动大。",
+      "applicable": "no",
+      "notes": "周日无法验证盘前成交量；未采用为 NVDA/INTC 预设做多。"
+    },
+    {
+      "name": "RSI 上穿 30 日内策略统计劣势",
+      "source": "SEPT Investing, 2026-12-14",
+      "principle": "单纯 RSI<30 买回测期望为负，需额外确认。",
+      "applicable": "filter_only",
+      "notes": "周一若出现超卖反抽，仍须先算止损股数与 RR≥1.5。"
+    },
+    {
+      "name": "财报 IV crush / 不买裸长腿",
+      "source": "Hollow Point Trading, 2026-12-10（COST 范例）；EWO Trader, 2026-12-09",
+      "principle": "事件前后 IV 崩塌可抹去方向正确时的期权价值；小账户仅禁止买入期权已覆盖。",
+      "applicable": "options_block",
+      "notes": "12/22 PAYX 前不买 QQQ/SOXX/个股期权。"
+    },
+    {
+      "name": "MU 指引扰动半导体风险偏好",
+      "source": "Reuters / Investing.com, 2026-12-18",
+      "principle": "龙头存储财报对出口管制与中国需求的评论会压制短线 semiconductor beta。",
+      "applicable": "filter_only",
+      "notes": "SOXX 周五仅 +0.1% 而大盘更强；周一先看盘前 SOXX/NVDA 相对强弱再定候选。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "休市且临近 PAYX 财报；IV crush 风险下禁止买入 Call/Put。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 58.86,
+      "support": [55.8, 54.62],
+      "resistance": [58.88, 60.19, 62.5],
+      "news": "无 12/20 Intel 公司新稿；12/18 现货收涨 0.36%，全日波动仍大（低 $55.80）。",
+      "notes": "强制分析行。周末无盘前/盘后新成交（引用 12/18 收盘 $58.80 与 CNBC 盘后 $58.86）。3 股、止损 $55.80、目标 $61.50 时 RR≈0.9，不满足 1.5。",
+      "technique_basis": "依据：Pivot 待确认（Trading Plan Club，常规）。不适用：周日休市无成交量确认。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收 $141.22，区间低 $134.57。1 股以日内低止损风险约 $6.65 但目标需明确阻力；周末不设执行价。",
+      "technique_basis": "Reuters 2026-12-18 MU 链情绪 — 周一观察 SOXX 相对强弱"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "notes": "收 $677.90；假设现金 $991.67。1 股按 12/18 波幅止损风险>$20。"
+    }
+  ],
+  "final_recommendation": "休市空仓",
+  "final_recommendation_detail": "最终建议：空仓观望（非交易日）。不设买入价、卖出价、止损价、股数。预测盈利基准 $0。",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "confidence": "高",
+  "follow_up": [
+    "12/21 09:00 早报：用盘前有量报价重算 RR 与 PDT。",
+    "12/22 PAYX 财报：仅作事件观察，不买期权。",
+    "若检索技巧与周一盘前环境不匹配，在邮件中维持「常规风控框架」。"
+  ],
+  "pdt_reminder": "近 5 日假设成交型日内 1 次；再开日内需确认未触及 PDT 第 4 次。",
+  "email_sent_to": "omitted-public-repo",
+  "email_sent_at": "2026-12-20T13:08:00Z",
+  "status": "closed_no_trade",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
