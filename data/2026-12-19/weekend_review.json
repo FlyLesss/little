@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-19",
+  "slot": "weekend_review",
+  "generated_at_beijing": "2026-12-19T09:00:00+08:00",
+  "report_type": "weekend_review",
+  "account_principal_usd": 1000,
+  "hypothetical_cash_usd": 991.67,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "week_in_review": {
+    "period": "2026-12-15 至 2026-12-18（美东）",
+    "recommendation_slots": 8,
+    "highlights": [
+      "周二 PPI 偏热后大盘先行探底，周三至周五三连阳；纳指周涨约 5.51%（The Market Hour, 2026-12-19）。",
+      "12/15 21:00 条件性 QQQ 轻仓 @637/止损 628.67：若盘前触发且日内止损，假设亏损约 $8.33。",
+      "12/17–12/18 INTC GTC 限价回踩未成交（现价高于挂单区）；MU 财报后指引谨慎，周五跌约 6.2%。"
+    ],
+    "hypothetical_pnl_usd": -8.33,
+    "pdt_day_trades_assumed": 1,
+    "weekly_index_change": {
+      "SPX_pct": 3.33,
+      "NDX_pct": 5.51,
+      "source": "themarkethour.com, 2026-12-19"
+    }
+  },
+  "last_cash_session_close": {
+    "date": "2026-12-18",
+    "SPX": 7301.33,
+    "NDX": 24888.18,
+    "QQQ": 677.9,
+    "NVDA": 141.22,
+    "INTC": 58.8,
+    "SOXX": 148.74,
+    "VIX": 17.39,
+    "US10Y_pct": 4.985,
+    "source": "Yahoo Finance daily, verified 2026-12-20"
+  },
+  "next_week_calendar": [
+    "2026-12-21 周一：标普/纳指100 季调再平衡生效（Premarket Letter, 2026-12-19）。",
+    "2026-12-22 10:00 ET 12 月消费者信心；盘前 PAYX 财报（Paychex IR, 2026-12-22 09:30 ET 电话会）。",
+    "2026-12-23 08:30 ET Q3 GDP 终值、11 月 PCE 等数据簇（Morningstar, 2026-12-18）。",
+    "2026-12-24 13:00 ET 美股提前收盘；12/25 圣诞休市。"
+  ],
+  "final_recommendation": "周末观望空仓",
+  "predicted_profit": 0,
+  "status": "closed_no_trade",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-19T01:02:00Z",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
