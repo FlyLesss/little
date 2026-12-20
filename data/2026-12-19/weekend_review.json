@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-19",
+  "slot": "weekend_review",
+  "generated_at_beijing": "2026-12-19T09:00:00+08:00",
+  "account_principal_usd": 1000,
+  "assumed_cash_usd": 991.67,
+  "period": "2026-12-15 至 2026-12-18",
+  "recommendation_slots": 8,
+  "hypothetical_pnl_usd": -8.33,
+  "hypothetical_pnl_detail": "1 档 QQQ 条件单假设触发止损约 -8.33；其余档观望/GTC 未成交假设为 0。",
+  "actual_trades": 0,
+  "pdt_day_trades_last_5_days_assumed": 1,
+  "week_close_snapshot": {
+    "sp500": 7301.33,
+    "qqq": 677.9,
+    "nvda": 141.22,
+    "intc": 58.8,
+    "soxx": 148.74,
+    "vix": 17.39,
+    "source": "Yahoo Finance 2026-12-18 RTH"
+  },
+  "highlights": [
+    "12/15–12/18 指数强劲反弹，VIX 从高位回落至 17 附近。",
+    "12/18 MU 财报后存储链情绪波动，SOXX 全日涨幅受限。",
+    "全周无满足「最大风险 ≤ $20 且盈亏比 ≥ 1.5:1」的日内挂单建议。"
+  ],
+  "next_week_calendar": [
+    "2026-12-21 周一 现货恢复",
+    "2026-12-22 盘前 PAYX 财报",
+    "2026-12-24 提前收盘",
+    "2026-12-25 圣诞节休市"
+  ],
+  "focus_tickers": ["QQQ", "NVDA", "INTC", "SOXX", "MU"],
+  "final_recommendation": "周末空仓观望",
+  "email_sent_to": "omitted-public-repo",
+  "status": "weekend_review"
+}

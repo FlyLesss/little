@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-20,2100,SESSION,,,,,,0,0,closed_no_trade,高,周日休市,12/21盘前重估,0,0,,closed_no_trade,周日21:00确认无执行价,omitted-public-repo,2026-12-20T13:08:00Z
+2026-12-20,2100,INTC,watch,,,,,0,0,watch,低,无,周一枢轴确认,0,0,,mandatory_row,收58.80盘后代引58.86 CNBC,omitted-public-repo,
+2026-12-20,2100,NVDA,watch,,,,,0,0,watch,低,MU指引扰动存储,周一相对强弱,0,0,,closed_no_trade,收141.22,omitted-public-repo,
+2026-12-20,2100,QQQ,watch,,,,,0,0,avoid_trading_today,低,假日周,假设现金991.67,0,0,,closed_no_trade,收677.90,omitted-public-repo,
