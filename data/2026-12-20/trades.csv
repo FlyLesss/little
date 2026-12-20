@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-20,0900,MARKET,flat,,,,,0,0,closed_market,高,周日现货休市,周一09:00早报,0,0,,no_trade,Sunday cash market closed,leehotpot@outlook.com,2026-12-20T01:10:00Z
+2026-12-20,0900,INTC,watch,,,,,0,0,watch,低,无,支撑55.8阻力58.88,0,0,,no_trade,强制分析行RR不足,leehotpot@outlook.com,2026-12-20T01:10:00Z
+2026-12-20,0900,QQQ,watch,,,,,0,0,avoid,低,无,假日周流动性,0,0,,no_trade,休市不交易,leehotpot@outlook.com,2026-12-20T01:10:00Z
+2026-12-20,0900,NVDA,watch,,,,,0,0,watch,低,无,145/160阻力观察,0,0,,no_trade,风险RR不达标,leehotpot@outlook.com,2026-12-20T01:10:00Z

@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-20",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-20T09:00:00+08:00",
+  "report_type": "market_closed_sunday",
+  "account_principal_usd": 1000,
+  "hypothetical_cash_usd": 991.67,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "closed",
+  "market_status_reason": "周日美股现货休市；上一现货日为 2026-12-18（周五，三巫日与四重 witching 后常规收盘）。",
+  "market_overview": {
+    "last_cash_session": "2026-12-18",
+    "sp500_close": 7301.33,
+    "sp500_change_pct_session": 1.46,
+    "nasdaq_close": 24888.18,
+    "nasdaq_change_pct_session": 1.92,
+    "qqq_close": 677.9,
+    "qqq_high": 678.0,
+    "qqq_low": 663.33,
+    "soxx_close": 148.74,
+    "nvda_close": 141.22,
+    "intc_close": 58.8,
+    "vix_close": 17.39,
+    "us10y_pct": 4.985,
+    "tech_sentiment": "三连阳后 VIX 回落至 17 附近，半导体分化（MU 跌、NVDA 涨）；圣诞缩短交易周将至，流动性偏薄。",
+    "data_sources": [
+      "Yahoo Finance daily bars, pulled 2026-12-20 UTC",
+      "GNOUP AI Trade Report, 2026-12-18",
+      "Premarket Letter week-ahead, 2026-12-19"
+    ]
+  },
+  "week_in_review_note": "完整周末复盘已于 2026-12-19（周六）发送；见 data/2026-12-19/weekend_review.json。",
+  "technique_research": [
+    {
+      "name": "假日周不追延伸突破（Monk Mode / 缩量）",
+      "source": "GNOUP AI Trade Report, 2026-12-18",
+      "principle": "三连阳后扩展龙头 RSI 偏高，圣诞周成交量趋薄，追突破胜率下降。",
+      "applicable": "filter_only",
+      "notes": "ANET/AVGO RSI 约 67–68 仅作减仓语境；小账户周日不挂单，周一盘前有量再评。"
+    },
+    {
+      "name": "NQ 枢轴回踩（Pivot 27,880）",
+      "source": "Trading Plan Club, 2026-12-19",
+      "principle": "周五结算高于 Pivot 时，周一常态为先回踩 Pivot 再买反弹；跌破 Pivot S1 则短线结构转弱。",
+      "applicable": "filter_only",
+      "notes": "指数期货层级；映射 QQQ 需等周一盘前价，周日不给出执行价。"
+    },
+    {
+      "name": "周三 PCE/GDP 数据簇前缩仓",
+      "source": "Premarket Letter / Morningstar, 2026-12-18–19",
+      "principle": "宏观数据集中发布日波动放大；假日周前机构常降风险敞口。",
+      "applicable": "yes_context",
+      "notes": "适用于整周仓位上限思维，非具体 K 线形态。"
+    }
+  ],
+  "technique_match_summary": "休市日无法匹配可执行日内形态；周一开盘前需重检索盘前 catalyst。今日未找到高置信度技巧匹配→可执行挂单，建议以常规风控框架执行。",
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "休市；圣诞缩短周 + 事件前 IV 环境不明，继续禁止买入期权（含 QQQ/SOXX）。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": null,
+      "support": [55.8, 55.65, 54.62],
+      "resistance": [58.88, 60.0, 62.0],
+      "notes": "周五收 $58.80（高 $58.88，低 $55.80）。无周日公司新稿；板块受 MU 指引情绪扰动。3 股、若用周五低点作止损、目标仅至周五高，RR 约 0.05，不满足 1.5。",
+      "technique_basis": "Tradingpedia/此前 INTC 回踩框架 — 周日仅观察，周一 GTC 需用盘前价重算"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid_trading_today",
+      "notes": "休市。收 $677.90；1 股若以周五振幅近似 1×ATR（~$14.7）止损风险仍易逼近 $15–20 上限，且假日周跳空风险高。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收 $141.22（低 $134.57）；周线反弹强但上方 145/160 阻力区（Stream Reducer 技术面综述, 2026-12-19）距收盘近，小账户 1 股止损距离×股数难同时满足 RR≥1.5 与风险≤$20。"
+    }
+  ],
+  "final_recommendation": "休市空仓",
+  "final_recommendation_detail": "今日不可交易。维持空仓；不预挂周一限价单。假设现金 $991.67（若 12/15 条件 QQQ 单触发并止损）。今晚 21:00 仍为周日休市档，不改为交易计划。",
+  "next_week_focus": [
+    "2026-12-21（周一）22:30 北京冬令时开盘；季调再平衡 passive 流（Premarket Letter, 2026-12-19）。",
+    "2026-12-22 盘前 PAYX、10:00 ET 消费者信心。",
+    "2026-12-23 08:30 ET GDP 终值 + PCE 等。",
+    "2026-12-24 13:00 ET 提前收盘；12/25 休市。",
+    "关注 NVDA/半导体是否与 MU 指引分化延续。"
+  ],
+  "follow_up": [
+    "周一 09:00 再出《今晚美股操作早报》，用有量盘前价与当日检索技巧重算候选表。",
+    "未采用 Gap-and-Go/Kicker 周末预挂：无成交量确认。",
+    "PDT：近 5 日假设成交型日内 1 次（QQQ 条件止损情景）；再开仓前确认是否接近 3 次上限。"
+  ],
+  "pdt_reminder": "账户 < $25,000：5 个交易日内最多 3 次日内交易；请避免第 4 次日内交易。",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "status": "closed_no_trade",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-20T01:10:00Z",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
