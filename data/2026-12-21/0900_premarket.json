@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-21",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-21T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 991.67,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open_tonight",
+  "market_status_reason": "美东 2026-12-21（周一）为现货交易日；冬令时北京时间 22:30 开盘。写稿时美东仍为周日晚间，周一 04:00 ET 盘前尚未开始。",
+  "market_overview": {
+    "last_cash_session_yahoo": "2026-12-18",
+    "sp500_close_reuters_ref": 7301.33,
+    "sp500_change_pct_session": 1.46,
+    "nasdaq_composite_close_reuters_ref": 24888.18,
+    "nasdaq_change_pct_session": 1.92,
+    "nq_futures_last": 28100.25,
+    "es_futures_last": 7378.25,
+    "qqq_close": 677.9,
+    "spy_close": 727.39,
+    "soxx_close": 148.74,
+    "vix_close": 17.39,
+    "us10y_pct": 4.979,
+    "dxy_close": 106.277,
+    "tech_sentiment": "三连阳反弹后 VIX 回落至 17.39；圣诞短周临近，年末流动性变薄，广度仍弱（AgentMarts 广度综合分 25.9）。"
+  },
+  "overnight_recap": {
+    "summary": "上一现货日（Yahoo 最后一根日线 2026-12-18）三大指数延续反弹：SPY 收 727.39（+1.15%），QQQ 677.90（+1.57%），纳指期货日线收 28120 一带。NVDA +2.50% 收 141.22，AMD +1.12%，MU -6.22% 拖累半导体情绪。INTC 收 58.80（+0.36%）贴近整数阻力。VIX 收 17.39（单日约 -14.7%）。周日夜间 CME 指数期货小幅横盘：NQ 约 28100、ES 约 7378（yfinance 2026-12-20 19:54 ET）。",
+    "sources": ["Reuters 2026-12-19", "Tiger Brokers Closing Bell 2026-12-19", "yfinance 2026-12-21 校验"]
+  },
+  "technique_research": [
+    {
+      "name": "SPX 7300 Call Wall + 正 Gamma 震荡上沿",
+      "source": "AgentMarts, 2026-12-21",
+      "principle": "现货收在 7300 Call Wall 附近时，做市商正 gamma 倾向压制趋势突破，默认区间震荡而非追跳空。",
+      "applicable": "filter_only",
+      "notes": "适用于 tonight 默认不做开盘第一跳追高；需等回踩 725（SPY）或 675（QQQ）再评估。"
+    },
+    {
+      "name": "圣诞短周流动性收缩 + 周三核心 PCE 门禁",
+      "source": "TradingKey, 2026-12-21",
+      "principle": "假期缩短交易窗、成交量下滑会放大假突破；重大宏观（核心 PCE）前宜缩小仓位或观望。",
+      "applicable": "yes",
+      "notes": "采纳为今日默认空仓；PCE 前不追逐 +$30 目标仓位。"
+    },
+    {
+      "name": "SPY 枢轴突破回踩（719.97）",
+      "source": "Littlebird Trading, 2026-12-18",
+      "principle": "昨日	session 突破 719.97 枢轴并收于 727 上方，多头结构需回踩枢轴区守住才适合日内回踩多单。",
+      "applicable": "conditional",
+      "notes": "初步支撑观察 725.40；未回踩到位前不挂单。"
+    },
+    {
+      "name": "高开不追 / 连阳后不追第一根",
+      "source": "仓库 2026-12-18 采纳惯例 + 淘股吧 2026-12-18",
+      "principle": "大幅跳空或三连阳后直接开盘追多，盈亏比与假突破率对小账户不利。",
+      "applicable": "yes",
+      "notes": "拒绝 NVDA/META 开盘追多草案。"
+    },
+    {
+      "name": "Resistance Breakout（META）",
+      "source": "Trendora, 2026-12-21",
+      "principle": "放量突破阻力延续上行。",
+      "applicable": "no",
+      "notes": "META 现价约 712，1 股目标利润不足以覆盖研究目标且仓位>F1000 才够盈利；未采用。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "禁止卖出期权；明日 PAYX 财报 IV 偏高（FlashAlpha 预期隐含波动 crush 约 -6.1%），且本账户规则在财报前一日不买期权。"
+  },
+  "events_today": [
+    "2026-12-21（周一）美东：宏观大项偏淡；圣诞短周（12/24 美东 13:00 提前收盘，12/25 休市）。",
+    "2026-12-22（周二）盘前：Paychex (PAYX) 财报 BMO；KB Home (KBH) 盘后。",
+    "2026-12-24（周三）盘前：市场预期关注核心 PCE（AgentMarts / TradingKey 周历）。",
+    "行业：MU 指引/export 管控余波（Reuters 2026-12-19）；NVDA 中国 H200 许可报道仍在信息流中（TipRanks 2025-12 档，未见到 12/21 公司新稿）。"
+  ],
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": null,
+      "support": [56.61, 55.14, 51.13],
+      "resistance": [60.0, 63.92, 65.0],
+      "notes": "上一收 $58.80（高 $58.88，低 $55.80）。盘前/盘后：写稿时无周一盘前报价。新闻：12/21 媒体回顾 Intel Q4 指引偏弱（EPS $0.25、毛利率约 38%）及以色列工厂事故影响（GMT EIGHT 2026-12-21）；无当日公司新财报。Motley Fool 2026-12-19 指三日板块反弹但 Intel 无新数据、估值仍偏高。",
+      "technique_basis": "TradingPedia 2026-12-15 熊市结构/51 支撑簇 — 仅深回踩观察；未采用 Kicker 做多（无利空反转确认）。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "条件性多（未启用）",
+      "entry_price": 140.5,
+      "exit_price": 146.5,
+      "stop_loss": 137.0,
+      "take_profit": 146.5,
+      "shares": 5,
+      "position_size": 702.5,
+      "predicted_profit": 30.0,
+      "risk_usd": 17.5,
+      "risk_reward": 1.71,
+      "confidence": "低",
+      "recommendation": "watch_conditional",
+      "notes": "纸面满足风险≤20 且 RR≥1.5，但因「连阳后不追开盘」+ 圣诞周流动性过滤，09:00 不预挂。仅当盘中有量回踩 139.5–140.5 且守 137 止损框架再考虑；21:00 用真实盘前重算。",
+      "technique_basis": "Littlebird 2026-12-18 枢轴回踩框架 + AgentMarts 2026-12-21 NVDA 阻力 143.77/146.32；未采用 Gap-and-Go。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid",
+      "notes": "收 677.90。1 股纪律止损（至 670.51）风险可接受但预测盈利远低于 $30；整数股下无法同时满足账户本金与目标盈利。",
+      "technique_basis": "AgentMarts 2026-12-21 QQQ 压力 681.93/690 — _watch 突破需量能。"
+    },
+    {
+      "ticker": "SOXX",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收 148.74；MU 负面指引压制半导体情绪，5 股 1×ATR 止损风险> $20。",
+      "technique_basis": "Reuters 2026-12-19 MU 指引过滤 — 不追半导体开盘强度。"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "默认空仓。无任何可在 09:00 直接挂单的标的同时通过：最大风险 ≤ $20、盈亏比 ≥ 1.5:1、圣诞短周/PCE 前流动性过滤、以及「不追开盘」纪律。NVDA 条件草案仅供 21:00 盘前复核。",
+  "follow_up": [
+    "21:00 开盘前最终建议：用 04:00–09:00 ET 盘前价、VWAP、成交量重算股数。",
+    "关注 SPY 725.40 / QQQ 675.47 回踩与 SPX 7300 站稳与否。",
+    "12/22 PAYX 盘前财报：小账户不做 PAYX 期权；观察其对 QQQ 波动外溢。",
+    "未采用 Trendora META 突破（成本高）；未采用空谈 Gap-and-Go。"
+  ],
+  "pdt_reminder": "账户 < $25,000：5 个交易日内最多 3 次日内交易。假设近 5 日成交型日内 1 次（12/15 QQQ 条件单故事）；今日若交易仍须避免第 4 次。",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "confidence": "中",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-21T01:08:00Z",
+  "status": "watch_no_trade",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
