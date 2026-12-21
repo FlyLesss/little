@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-21,2100,INTC,watch,,,55.80,60.19,0,0,watch,低,GPU订单+众院芯片法案,回踩57.50再评,0,,,no_trade,盘前58.46未满足入场,leehotpot@outlook.com,2026-12-21T13:10:00Z
+2026-12-21,2100,NVDA,avoid_chase,145.50,151.41,141.12,151.41,4,582.00,avoid_chase,低,芯片法案+亚洲芯片走强,回踩141.12或突破151.41,23.64,,1.35,no_trade,RR<1.5且供应区不追,leehotpot@outlook.com,2026-12-21T13:10:00Z
+2026-12-21,2100,GOOGL,watch,,,,,0,0,watch,低,Gemini Helium跳空,等回踩VWAP,0,,,no_trade,缺口不追,leehotpot@outlook.com,2026-12-21T13:10:00Z
+2026-12-21,2100,QQQ,watch,,,,,0,0,watch,低,圣诞短周低量,观察指数量能,0,,,no_trade,1股止损常超20美元,leehotpot@outlook.com,2026-12-21T13:10:00Z
