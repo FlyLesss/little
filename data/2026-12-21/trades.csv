@@ -1,0 +1,6 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-21,0900,MARKET,flat,,,,,0,0,watch_no_trade,中,圣诞短周+周一现货,21:00最终建议,0,0,,no_trade,默认空仓,leehotpot@outlook.com,2026-12-21T01:08:00Z
+2026-12-21,0900,INTC,watch,,,,,0,0,watch,中低,指引回顾无新财报,支撑56.61,0,0,,no_trade,强制行观望,leehotpot@outlook.com,2026-12-21T01:08:00Z
+2026-12-21,0900,NVDA,long,140.50,146.50,137.00,146.50,5,702.50,watch_conditional,低,MU余波,仅回踩启用,30,0,1.71,conditional,09:00不挂单,leehotpot@outlook.com,2026-12-21T01:08:00Z
+2026-12-21,0900,QQQ,watch,,,,,0,0,avoid,低,7300 gamma,回踩675,0,0,,no_trade,1股目标不足,leehotpot@outlook.com,2026-12-21T01:08:00Z
+2026-12-21,0900,SOXX,watch,,,,,0,0,watch,低,半导体情绪,观察148支撑,0,0,,no_trade,ATR止损超标,leehotpot@outlook.com,2026-12-21T01:08:00Z
