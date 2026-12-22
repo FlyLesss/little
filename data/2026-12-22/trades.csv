@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-22,2100,INTC,conditional_long,56.35,59.85,55.33,59.85,3,169.05,conditional_long_gtc,中低,出口管制+中国客户意向,GTC成交才有效,10.50,,3.43,conditional_only,现价约56.86不追价,leehotpot@outlook.com,2026-12-22T13:12:00Z
+2026-12-22,2100,NVDA,avoid_chase,134.31,138.75,131.88,138.75,3,402.93,avoid_chase,低,芯片法案跳空,等5分钟企稳,13.32,,1.83,no_trade,技巧禁止追第一跳,leehotpot@outlook.com,2026-12-22T13:12:00Z
+2026-12-22,2100,QQQ,watch,,,,,0,0,watch,低,板块分化,现货量能,0,,,no_trade,1股止损易超20美元,leehotpot@outlook.com,2026-12-22T13:12:00Z
+2026-12-22,2100,AMD,watch,,,,,0,0,watch,低,芯片普跌,同NVDA逻辑,0,,,no_trade,无合规挂单,leehotpot@outlook.com,2026-12-22T13:12:00Z

@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-21",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-21T09:00:00+08:00",
+  "generated_at_utc": "2026-12-21T01:08:00Z",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "assumed_cash_usd": 991.67,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open_today",
+  "last_trading_session": "2026-12-18",
+  "market_open_beijing": "2026-12-21T22:30:00+08:00",
+  "market_overview": {
+    "sp500_close": 7301.33,
+    "sp500_change_pct_session": 1.46,
+    "nasdaq_close": 24888.18,
+    "nasdaq_change_pct_session": null,
+    "nq_futures_indicative": 28100,
+    "es_futures_indicative": 7378,
+    "qqq_close": 677.9,
+    "soxx_close": 148.74,
+    "spy_close": 727.39,
+    "vix_close": 17.39,
+    "us10y_pct": 4.979,
+    "dxy_close": null,
+    "tech_sentiment": "圣诞短周；上一现货日三大指数反弹，盘前尚未开始（美东周一清晨）。默认以震荡上试 7,300 与周三 PCE 为本周主线，小账户仍以风控硬门槛为先。"
+  },
+  "events_today": [
+    "美东 12/21 无重大宏观数据（圣诞短周）",
+    "众议院拟表决参议院通过的中国芯片出口管制法案组合（Roll Call / ETF.net，2026-12-21）",
+    "盘前头条：GOOGL 发布 Gemini Helium 引发科技股情绪回暖（媒体转述，2026-12-21）",
+    "12/22 BMO：PAYX 财报；12/23 08:30 ET 核心 PCE 等（FXEmpire，2026-12-20）",
+    "12/24 美东 13:00 提前收盘；12/25 圣诞节休市"
+  ],
+  "technique_research": [
+    {
+      "name": "7,300 Call Wall / 正 Gamma 震荡",
+      "source": "AgentMarts, 2026-12-21",
+      "principle": "标普收在 7,300 put/call 重叠区，gamma 翻转位 7,155 上方时默认震荡上试而非趋势突破。",
+      "applicable": "filter_only",
+      "notes": "用于拒绝追第一根开盘 K 线；需等盘前有量再评。"
+    },
+    {
+      "name": "圣诞短周低量 / 杠铃配置",
+      "source": "TradingKey, 2026-12-21",
+      "principle": "假期周流动性下滑，机构年终调仓放大盘中波动；不强行套用反转形态。",
+      "applicable": "yes_risk_framework",
+      "notes": "采纳为仓位与止损纪律，不单独作为买入信号。"
+    },
+    {
+      "name": "枢轴回踩等待",
+      "source": "Littlebird / 内部早报框架, 2026-12-21",
+      "principle": "先定支撑回踩与止损，再算股数；无回踩不追。",
+      "applicable": "yes",
+      "notes": "NVDA 条件 5 股 RR≈1.71 仅为数学演示，早盘不预挂。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "PAYX 12/22 BMO 前 IV 偏高（EarningsWatcher 估 ±8% 隐含波动）；账户禁止财报前一日买入期权，严禁卖出期权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": null,
+      "support": [55.8, 57.68, 54.87],
+      "resistance": [58.88, 60.19, 62.5],
+      "notes": "上一现货收 $58.80（低 $55.80，高 $58.88）。早盘盘前未开，无当日盘前价。Crescent Island GPU 约 $22 亿订单为情绪背景（Calcalistech，2026-12-20），但未形成可执行 RR。",
+      "technique_basis": "TradingKey 2026-12-21 低量周过滤 + JournalArta 62.50 阻力观察 — 不挂单"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": 141.22,
+      "exit_price": 151.41,
+      "stop_loss": 136.62,
+      "take_profit": 151.41,
+      "shares": 5,
+      "position_size": 706.1,
+      "predicted_profit": 50.95,
+      "risk_usd": 23.0,
+      "risk_reward": 1.71,
+      "confidence": "低",
+      "recommendation": "conditional_no_order",
+      "premarket_price": null,
+      "notes": "数学条件：仅当回踩周五收附近且 1 股风险可控时 RR 可达 1.71；5 股止损至 $136.62 风险约 $23>$20，不满足账户硬约束，早盘不挂。",
+      "technique_basis": "AgentMarts 7300 gamma 过滤 — 条件单不预挂"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "notes": "收 $677.90；1 股×典型 ATR 止损风险常 >$20，小账户仅观察。"
+    }
+  ],
+  "final_recommendation": "观望，默认空仓",
+  "final_recommendation_detail": "盘前未开始前不做追价计划；21:00 档用有量盘前价再确认。",
+  "follow_up": ["21:00 开盘前最终建议", "众议院芯片法案表决", "周三 PCE"],
+  "pdt_reminder": "账户 <$25,000：近 5 日成交型日内约 1 次；今日若日内平仓仍须计入 PDT。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-21T01:14:00Z",
+  "status": "premarket_watch",
+  "predicted_profit": 0,
+  "actual_profit": null,
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}

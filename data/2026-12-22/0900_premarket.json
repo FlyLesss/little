@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-22",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-22T09:00:00+08:00",
+  "generated_at_utc": "2026-12-22T01:10:00Z",
+  "report_type": "premarket",
+  "account_principal_usd": 1000,
+  "assumed_cash_usd": 991.67,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_open_beijing": "2026-12-22T22:30:00+08:00",
+  "last_trading_session": "2026-12-21",
+  "recommendation": "观望，默认空仓",
+  "confidence": "中偏低",
+  "predicted_profit": 0,
+  "status": "no_trade",
+  "pdt_note": "假设现金约 $991.67；近 5 个交易日成交型日内约 1 次。圣诞短周不宜为 +$30 目标强行开仓。",
+  "market_overview": {
+    "spx_close": 7349.16,
+    "ixic_close": 25017.28,
+    "qqq_close": 677.99,
+    "nvda_close": 141.44,
+    "intc_close": 59.2,
+    "soxx_close": 147.52,
+    "vix_close": 17.0,
+    "us10y_pct": 5.01,
+    "nasdaq100_futures_level_indicative": 28144,
+    "sp500_futures_level_indicative": 7414,
+    "tech_sentiment": "前一日现货涨破 7300 后偏强；盘前尚未开，须防 12/22 PAYX 财报与芯片出口法案表决外溢，短周低量。"
+  },
+  "events_today": [
+    "众议院已通过参议院芯片/AI 对华出口管制法案，待总统签署（Reuters / Yahoo，2026-12-22 盘前发酵）",
+    "10:00 ET Conference Board 消费者信心指数（Last Guard，2026-12-22）",
+    "BMO PAYX 二财季（earnings-watcher，隐含波动 ±8.4%）",
+    "12/24 美股提前收市（圣诞短周）"
+  ],
+  "technique_research": [
+    {
+      "name": "圣诞短周盘整不新开仓",
+      "source": "Followin / 综合风控，2026-12-22",
+      "principle": "假期周成交量萎缩时，突破可信度下降，优先保住 PDT 与单日亏损额度。",
+      "applicable": "yes_risk_framework",
+      "notes": "支持默认空仓。"
+    },
+    {
+      "name": "枢轴位背景过滤",
+      "source": "Borearis，2026-12-22",
+      "principle": "价格远离日线枢轴且事件密集时，只用支撑阻力过滤追价，不用作逆势猜底。",
+      "applicable": "filter_only",
+      "notes": "INTC 枢轴约 57.83；盘前未给出可验证价。"
+    },
+    {
+      "name": "IV crush（PAYX）",
+      "source": "EarningsWatcher / Optionomics，2026-12-21",
+      "principle": "财报日 IV 极高，买入期权易吃 IV 压缩；小账户禁止买期权。",
+      "applicable": "options_ban",
+      "notes": "不对 QQQ/SOXX 建议期权。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "PAYX 当日 BMO，IV 处于高位分位；仅允许买入 Call/Put 且本日禁开仓。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "recommendation": "watch",
+      "confidence": "低",
+      "notes": "强制分析行；盘前未开，待晚间 21:00 用实盘前价重算。",
+      "status": "premarket_only"
+    }
+  ],
+  "final_recommendation": "观望，默认空仓",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-22T01:12:00Z",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益。"
+}
