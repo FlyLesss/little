@@ -1,0 +1,6 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-22,0900,INTC,观望,,,,,0,0,watch,低,PAYX BMO;出口管制头条,PCE 12/23复核,0,,,no_trade,强制分析-诉讼+Crescent Island新闻,leehotpot@outlook.com,2026-12-22T01:10:00Z
+2026-12-22,0900,NVDA,观望,140.2,144.2,138.4,144.2,5,701,watch_only,低,PAYX BMO,21:00盘前复核,20,0,2.22,plan_rejected,RR够但低置信+未达30目标,leehotpot@outlook.com,2026-12-22T01:10:00Z
+2026-12-22,0900,QQQ,观望,,,,,0,0,watch,低,PAYX;消费者信心,双顶形态观察,0,,,no_trade,1股无法满足目标盈利,leehotpot@outlook.com,2026-12-22T01:10:00Z
+2026-12-22,0900,SOXX,观望,146.0,149.5,143.5,149.5,6,876,reject,低,半导体偏弱,放弃RR<1.5,21,0,1.4,no_trade,盈亏比不足,leehotpot@outlook.com,2026-12-22T01:10:00Z
+2026-12-22,0900,PORTFOLIO,flat,,,,,0,0,watch,中,圣诞短周,默认空仓,0,,,no_trade,假设现金991.67,leehotpot@outlook.com,2026-12-22T01:10:00Z
