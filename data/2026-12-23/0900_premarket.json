@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-23",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-23T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "account_principal_usd": 1000,
+  "assumed_cash_usd": 991.67,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "market_status": "open_today",
+  "market_status_reason": "美东 2026-12-23（周三）现货正常交易；12/24 13:00 ET 提前收市，12/25 圣诞节休市。",
+  "market_overview": {
+    "last_cash_session": "2026-12-22",
+    "sp500_close": 7318.07,
+    "sp500_change_pct_session": -0.42,
+    "nasdaq_composite_close": 24745.98,
+    "nasdaq_change_pct_session": -1.08,
+    "dow_close": 49781.23,
+    "nq_futures_reference": 27869.0,
+    "nq_futures_change_pct_after_close": -1.09,
+    "premarket_futures_note": "财联社 2026-12-23 07:00 北京：纳指期货约 +0.4%、标普期货约 +0.16%（盘前反弹，非收盘）。",
+    "es_futures_reference": 7389.25,
+    "qqq_close": 669.19,
+    "qqq_after_hours": 670.7,
+    "soxx_close": 140.61,
+    "soxx_after_hours": 141.68,
+    "sox_index_close": 9662.64,
+    "sox_change_pct_session": -4.57,
+    "vix_close": 17.35,
+    "us10y_pct": 5.018,
+    "dxy_close": 106.127,
+    "wti_futures_usd": 84.53,
+    "tech_sentiment": "芯片出口立法（MATCH 等）+ S&P 下调 NVDA 评级拖累半导体；Mag7 相对抗跌，SOX 跌约 4.6%。圣诞短周流动性偏薄，日内以数据后确认和风控为先。"
+  },
+  "last_session_recap": {
+    "headlines": [
+      "众议院 331-0 通过对华先进芯片出口收紧法案，送交总统签署（CNBC / Reuters）。",
+      "S&P Global 将 NVDA 长期信用评级由 AA 下调至 AA-，展望负面（治理与出口合规调查）。",
+      "NVDA 收跌 4.60% 至 134.93；INTC 收跌 3.94% 至 56.87，同日媒体称中国巨头对 Crescent Island 芯片意向超 200 万颗（Reuters/Benzinga）。"
+    ],
+    "index_moves": "终止纳指四连涨；标普 -0.42%，纳指 -1.08%，道指基本持平。"
+  },
+  "events_today": {
+    "us_eastern_date": "2026-12-23",
+    "macro": [
+      {"time_et": "08:30", "event": "Personal Income and Outlays（11 月）含核心 PCE"},
+      {"time_et": "08:30", "event": "GDP Third Estimate（2026 Q3）"},
+      {"time_et": "08:30", "event": "Durable Goods / 初请失业金（当周）"},
+      {"time_et": "10:00", "event": "New Residential Sales（11 月）"},
+      {"time_et": "10:30", "event": "EIA 原油库存"}
+    ],
+    "earnings_notable": [
+      "盘前：CTAS、GIS、PAYX（小/中盘，非本 Agent 科技核心池主力）",
+      "无标普 500 成分股必选财报（Quant500 2026-12-22）"
+    ],
+    "calendar_notes": "12/24 美东 13:00 提前收市；12/25 休市。"
+  },
+  "technique_research": [
+    {
+      "name": "宏观发布后 5–15 分钟门禁",
+      "source": "PropTraderz NQ Daily Trade Plan, 2026-12-23",
+      "principle": "8:30 核心 PCE/GDP/耐用品等同框公布时，首 5 分钟不新开仓；9:30 后等 15 分钟观察接受/否决价位。",
+      "applicable": "yes",
+      "notes": "圣诞短周 + 单日多指标叠加，适用全账户；今晚 21:00 用盘前实价重算。"
+    },
+    {
+      "name": "Pivot Bull 27850–27880 接受框架",
+      "source": "PropTraderz, 2026-12-23",
+      "principle": "NQ 自 27577 失败下破后收回，收盘在 Pivot Bull；多头需 30 分钟收上 27880 并回测持稳，方看 27965/27995。",
+      "applicable": "filter_only",
+      "notes": "映射到 QQQ/NVDA 时需等开盘成交量；不在 27750–27820 choke 区内追价。"
+    },
+    {
+      "name": "立法冲击后「不追第一跳」",
+      "source": "Hollow Point / Samuel & Co 语境（12/22 芯片立法日延续）",
+      "principle": "政策跳空日避免开盘 15 分钟内追涨杀跌，优先等 ORB 或支撑回收。",
+      "applicable": "yes",
+      "notes": "NVDA/INTC/SOXX 均适用；与 PCE 门禁叠加后，早盘默认不挂单。"
+    },
+    {
+      "name": "INTC 56.35 回收 + 59.35 天花板",
+      "source": "ArcisTrade.tech, 2026-12-22",
+      "principle": "坏消息与 $22B 中国意向并存；收盘守 56.35 则反弹结构仍在，上档 58.80–59.35。",
+      "applicable": "conditional",
+      "notes": "仅作条件多单模板，须 30 分钟站稳；出口法不确定性未消散。"
+    },
+    {
+      "name": "NVDA 20 日均线 138.68 阻力过滤",
+      "source": "TradingView JavanshirAcademy / TickerLevels, 2026-12-22",
+      "principle": "收盘跌回 20 日线下且 RSI<50，反弹第一目标在 138.68；未收复前不追多。",
+      "applicable": "filter_only",
+      "notes": "盘前约 136 一带，距阻力近、距支撑 134.57 亦近，盈亏比易失真。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "当日 8:30 核心 PCE 等宏观事件；半导体政策波动仍在；仅买入 Call/Put 且权利金≤$20 的约束下，IV 环境不适合新开仓。财报前一日 IV 过高不买期权——本日非科技权重股财报前一日，但宏观 IV 风险仍高。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "条件多",
+      "entry_price": 56.35,
+      "exit_price": 59.85,
+      "stop_loss": 55.33,
+      "take_profit": 59.85,
+      "shares": 3,
+      "position_size": 169.05,
+      "predicted_profit": 10.5,
+      "risk_usd": 3.06,
+      "risk_reward": 3.43,
+      "confidence": "中偏低",
+      "recommendation": "conditional_watch",
+      "premarket_price": 56.83,
+      "after_hours_price": 56.87,
+      "support": [55.32, 56.35, 54.6],
+      "resistance": [58.8, 59.35, 63.5],
+      "notes": "强制分析：12/22 收 56.87（低 55.44）；盘前参考约 56.8。新闻：出口法收紧 vs 中国 AI 芯片意向；政策未落地前波动大。",
+      "technique_basis": "ArcisTrade 2026-12-22 56.35 回收 + PropTraderz 宏观门禁——仅 30 分钟收复后考虑，不预挂市价追"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": 135.95,
+      "after_hours_price": 135.68,
+      "support": [134.57, 133.89, 130.0],
+      "resistance": [138.68, 141.18, 145.93],
+      "notes": "12/22 收 134.93；评级下调+出口法案。数学上 4 股 @134.57 止 133.0 目标 138.46 可达 RR≈2.5，但 PCE+政策日不执行。",
+      "technique_basis": "TickerLevels/TradingView 2026-12-22 20 日线过滤 + 立法日不追第一跳"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 670.7,
+      "support": [663.36, 670.0],
+      "resistance": [677.99, 681.6],
+      "notes": "12/22 收 669.19（低 663.36）。1 股典型日内 ATR 止损常 >$20，不满足小账户硬约束。",
+      "technique_basis": "Borearis 2026-12-23 SPX 7281 转折仅作指数背景，不对 QQQ 追单"
+    },
+    {
+      "ticker": "SOXX",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 141.68,
+      "support": [138.11, 140.0],
+      "resistance": [147.52, 148.42],
+      "notes": "12/22 收 140.61（-4.68%）。板块政策冲击余波；杠杆 ETF 不在候选。",
+      "technique_basis": "GNOUP 2026-12-22 SOX -4.57% 收盘综述——板块回避早盘追单"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 478.75,
+      "support": [],
+      "resistance": [],
+      "notes": "12/22 收 475.64（-5.80%）。高价股 1 股止损距离过大，放弃。",
+      "technique_basis": "同半导体立法冲击过滤"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "默认空仓，不预挂市价单。假设现金约 $991.67；研究目标 +$30 仅为筛选阈值，非收益承诺。今夜 21:00（冬令时开盘前）用 04:00 后盘前实价复核；若仍无「风险≤$20 且盈亏比≥1.5」且通过 PCE 后 15 分钟门禁的标的，继续空仓。INTC 条件模板（56.35/55.33/59.85×3 股）仅供教育，成交前须人工确认。",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "confidence": "中偏低",
+  "follow_up": [
+    "21:00 开盘前最终建议：读取 QQQ/NVDA/INTC 盘前价、期货与 VIX。",
+    "8:30 ET PCE 公布后观察 QQQ 是否守 663–670 带、NVDA 是否守 134.57。",
+    "周四 13:00 ET 提前收市——午后不新开日内仓。",
+    "未将 Gap-and-Go 用于今日：盘前期指反弹但前日芯片跳空余波与宏观同框，来源质量不足以高置信匹配。"
+  ],
+  "pdt_reminder": "账户 < $25,000：5 个交易日内最多 3 次日内交易；假设近 5 日已用 1 次，今日仍应避免为试探而消耗第 2、3 次。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-23T01:12:00Z",
+  "status": "premarket_watch_flat",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}
