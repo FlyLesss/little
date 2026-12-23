@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-23,2100,INTC,watch,,,,,0,0,watch,中,PCE+芯片出口法案,China订单与政策三线,0,,,no_trade,强制分析-盘前56.27,omitted-public-repo,2026-12-23T13:10:00Z
+2026-12-23,2100,NVDA,watch,,,131.50,143.50,0,0,avoid,低,PCE+半导体政策,134.11 pivot,0,,2.0_paper_only,纸上合规但不执行,omitted-public-repo,2026-12-23T13:10:00Z
+2026-12-23,2100,SOXX,watch,,,,,0,0,avoid,低,板块大跌后反弹未确认,SOXX盘前139.44,0,,,no_trade,,omitted-public-repo,2026-12-23T13:10:00Z
+2026-12-23,2100,QQQ,watch,,,,,0,0,avoid,中,PCE宏观日,低于50日均线,0,,,no_trade,1股盈利空间不足,omitted-public-repo,2026-12-23T13:10:00Z
