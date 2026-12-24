@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-24",
+  "slot": "0900",
+  "generated_at_beijing": "2026-12-24T09:00:00+08:00",
+  "report_type": "premarket_morning",
+  "session_note": "美东 2026-12-24 平安夜半日市：现货 09:30–13:00 ET（北京时间约 22:30–次日 02:00）；次日 12/25 全日休市。",
+  "account_principal_usd": 1000,
+  "assumed_cash_usd": 991.67,
+  "daily_target_profit_usd": 30,
+  "max_daily_loss_usd": 30,
+  "pdt_day_trades_last_5_days": 1,
+  "market_overview": {
+    "last_cash_session": "2026-12-23",
+    "sp500_close": 7378.44,
+    "sp500_change_pct_session": 0.82,
+    "nasdaq_close": 25028.96,
+    "nasdaq_change_pct_session": 1.14,
+    "dow_close": 50106.46,
+    "nq_futures_last": 28104.0,
+    "nq_futures_change_context": "Globex 盘前薄量，较 12/23 期货收 28142.50 附近持平略软",
+    "es_futures_last": 7443.25,
+    "qqq_close": 677.26,
+    "qqq_session_high": 677.74,
+    "qqq_session_low": 666.4,
+    "spy_close": 734.44,
+    "soxx_close": 143.13,
+    "soxx_previous_close": 140.61,
+    "vix_close": 15.68,
+    "vix_change_pct_session": -9.63,
+    "us10y_pct": 5.028,
+    "dxy_close": 106.33,
+    "wti_futures_usd": 81.16,
+    "tech_sentiment": "PCE 偏热但风险资产走强；芯片反弹（NVDA +4.36%）；VIX 回落至年内低位区间，情绪偏暖但平安夜流动性将显著变薄。"
+  },
+  "overnight_recap": {
+    "headlines": [
+      "12/23 核心 PCE 年率约 3.4% 达三年高位，市场仍收涨（TheStreet / MTC Desk 2026-12-23）。",
+      "尾盘消息称美中贸易休战拟延长六个月至 2027 年 7 月，助力风险偏好（FNNews / TheStreet 2026-12-23）。",
+      "NVDA 收涨 +4.36% 至 140.81；半导体板块跟随反弹。",
+      "INTC +1.99% 至 58.00，Reuters 报道中国大厂对 Crescent Island AI 芯片意向，但出口管制法案不确定性仍存（Investing.com / Benzinga 2026-12-23）。"
+    ],
+    "previous_agent_stance": "12/23 21:00 档为观望空仓，未预挂；12/22 可选 INTC GTC 已在 PCE 窗口撤回。"
+  },
+  "events_today": {
+    "us_eastern_date": "2026-12-24",
+    "calendar": [
+      {
+        "time_et": "08:30",
+        "event": "初请失业金（周至 12/19）及续请",
+        "note": "前周初请 181K（12/23 同捆宏观日已公布部分劳动力数据）；假日会话反应或放大波动但难持续。"
+      },
+      {
+        "time_et": "10:30",
+        "event": "EIA 天然气库存",
+        "note": "对大盘科技股影响次要。"
+      },
+      {
+        "time_et": "13:00",
+        "event": "NYSE / Nasdaq 提前收市",
+        "note": "期权 eligible 约 13:15 ET 收；当日有效时间压缩。"
+      }
+    ],
+    "earnings": "无美股科技蓝筹财报（Earnings Whispers / EarningsToday 显示 12/24 零发布；TheStreet Pro 无确认大件）。"
+  },
+  "technique_research": [
+    {
+      "name": "平安夜半日市「枢轴区间震荡」框架",
+      "source": "StrongBuy Analytics，2026-12-23",
+      "principle": "基准情景 45% 概率在 SPY/QQQ 供给 pivot 与 S1/R1 间拉锯；ATR14 参考 SPY 约 $12.27、QQQ 约 $15.52，但半日时长打折。",
+      "applicable": "filter",
+      "notes": "仅作观察区间：SPY pivot 732.07 / R1 737.18 / S1 729.32；QQQ pivot 673.80 / R1 681.20 / S1 669.86。不预挂突破单。"
+    },
+    {
+      "name": "假日流动性：自有催化剂个股快进快出",
+      "source": "Prebell，2026-12-23",
+      "principle": "指数类产品盘前量缩时，优先个股催化剂且需守住 VWAP/前高；指数宽幅突破需放量确认。",
+      "applicable": "partial",
+      "notes": "本账户本金 $1000 且禁追 MP 等高波动小盘；对 QQQ/NVDA 仅作过滤，不执行。"
+    },
+    {
+      "name": "1 小时双底（标普）",
+      "source": "Borearis，2026-12-24",
+      "principle": "颈线 7340.5、目标 7395.6、失效 7282.3。",
+      "applicable": "no",
+      "notes": "半日市成交量通常较全日缩短约 24%，形态确认可靠性下降；未采用为进场依据。"
+    }
+  ],
+  "options_recommendation": {
+    "recommendation": "none",
+    "reason": "VIX 15.68 低位并非禁止买入期权的条件，但半日有效交易时间过短、theta 消耗快；当日无科技蓝筹财报故无 IV crush 议题。维持每日最多 1 笔、权利金≤$20、仅买 Call/Put 的硬约束下本档不建议期权。"
+  },
+  "candidates": [
+    {
+      "ticker": "INTC",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 57.55,
+      "support": [55.36, 55.44, 54.55],
+      "resistance": [58.38, 60.19, 62.5],
+      "notes": "昨收 58.00（开 55.94，高 58.38，低 55.36）；盘后约 57.55（-0.78%）。EMA20 约 57.7，刚站上但低于 50 日均线。若强行用 3 股、止损 55.44、半日现实目标 59.0，盈亏比约 0.73<1.5；乐观目标 61.0 虽 RR≈1.7 但半日市不具高置信度。",
+      "technique_basis": "Reuters 中国 AI 芯片叙事（Investing.com 2026-12-23）+ 出口管制法案不确定性（Benzinga 2026-12-23）→ 仅跟踪，不挂单。"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 139.8,
+      "support": [133.61, 136.51, 134.82],
+      "resistance": [141.33, 145.93],
+      "notes": "昨收 140.81（+4.36%）；盘后约 139.80。理论回踩多 139.8/止损 136.5/目标 143.8 仅 1 股 RR≈1.21。追在 140.5 上方 RR 更差。ATR14≈7.69，2 股 1×ATR 止损风险>$15。",
+      "technique_basis": "StrongBuy Analytics 2026-12-23：半日低置信突破环境 — 过滤追涨。"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "中低",
+      "recommendation": "watch",
+      "premarket_price": null,
+      "after_hours_price": 677.71,
+      "support": [669.86, 666.4, 673.8],
+      "resistance": [681.2, 681.6],
+      "notes": "昨收 677.26，已贴近前高 677.74。条件模板：回踩 672.0/止损 669.86/目标 681.2（1 股 RR≈4.3）需深回踩，半日未必给到；现价追入则风险收益不达标。",
+      "technique_basis": "StrongBuy Analytics pivot 框架 — 条件单不预挂，默认空仓。"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "观望",
+      "entry_price": null,
+      "exit_price": null,
+      "stop_loss": null,
+      "take_profit": null,
+      "shares": 0,
+      "position_size": 0,
+      "predicted_profit": 0,
+      "risk_usd": 0,
+      "risk_reward": null,
+      "confidence": "低",
+      "recommendation": "avoid",
+      "notes": "昨收约 53.72。7 股×止损 2.0≈$14 风险时 RR 约 1.25<1.5；杠杆 ETF 半日滑点风险高。",
+      "technique_basis": "本 Agent 杠杆 ETF 硬阈值：止损距离×股数≤$15 且 RR≥1.5 双满足才候选 — 未满足。"
+    }
+  ],
+  "final_recommendation": "观望",
+  "final_recommendation_detail": "平安夜半日市 + 昨夜普涨后追价盈亏比普遍<1.5 或目标不现实。默认空仓，不预挂。21:00 档用 04:00 ET 盘前价再评估初请反应。",
+  "predicted_profit": 0,
+  "actual_profit": 0,
+  "follow_up": [
+    "关注 08:30 ET 初请是否引发美债收益率上冲并拖累 QQQ。",
+    "NVDA 能否守住 133.61（12/23 低）与盘后 139.8 区域。",
+    "INTC 58.38 能否在半日放量突破；出口管制头条是否升级。",
+    "12/25 全日休市；12/26 起恢复正常时段。",
+    "Borearis 双底未采用原因：半日薄量；若 21:00 看到放量守住 SPY>732 再讨论条件模板。"
+  ],
+  "pdt_reminder": "账户 <$25,000：近 5 个交易日内约 1 次日内交易记录（假设账户）；半日市仍计入日内规则，避免为凑 +$30 目标强行第 4 次日内。",
+  "email_sent_to": "leehotpot@outlook.com",
+  "email_sent_at": "2026-12-24T01:05:00Z",
+  "status": "no_trade_watch",
+  "risk_disclaimer": "仅供研究参考，不构成投资建议，不承诺收益，可能产生亏损。"
+}

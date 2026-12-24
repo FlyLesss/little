@@ -1,0 +1,5 @@
+date,slot,ticker,direction,entry_price,exit_price,stop_loss,take_profit,shares,position_size,recommendation,confidence,events_today,follow_up,predicted_profit,actual_profit,risk_reward,status,notes,email_sent_to,email_sent_at
+2026-12-24,0900,MARKET,flat,,,,,0,0,watch_half_day,中低,08:30初请;13:00提前收市,21:00盘前复核,0,0,,no_trade,平安夜半日流动性薄,leehotpot@outlook.com,2026-12-24T01:05:00Z
+2026-12-24,0900,INTC,flat,,,,,0,0,watch,低,出口管制与中国AI芯片头条,58.38突破再评估,0,0,,no_trade,强制分析行-RR不达标,leehotpot@outlook.com,2026-12-24T01:05:00Z
+2026-12-24,0900,NVDA,flat,,,,,0,0,watch,低,芯片反弹,133.61支撑,0,0,,no_trade,RR约1.21,leehotpot@outlook.com,2026-12-24T01:05:00Z
+2026-12-24,0900,QQQ,flat,,,,,0,0,watch,中低,无蓝筹财报,672回踩条件模板,0,0,,no_trade,不预挂,leehotpot@outlook.com,2026-12-24T01:05:00Z
